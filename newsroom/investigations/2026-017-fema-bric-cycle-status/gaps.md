@@ -8,6 +8,10 @@
 - FEMA's current BRIC page now says the agency is still reviewing submissions and will announce selections after review is complete, but it supplies no common completion date, award date, or record-level status history.
 - On November 12, the same official page still said FEMA was reviewing submissions and that selections would be announced after review; it added no award, selection, or status-history record.
 
+## 2026-11-29 watch
+
+The OpenFEMA metadata page now says the dataset was last refreshed on November 28, 2026. The same filtered query used on September 25 still returns 1,051 FY2024–25 BRIC rows: 97 for 2024 and 954 for 2025. Every status is still `Submitted to FEMA`. The selection-status field is empty on every row. The program page, last updated September 3, 2026, still says review is underway and that selections will be announced after review. The published number did not move. No series part.
+
 ## Decision required
 
 The same-cycle comparison is now bounded enough for a labeled public-record finding: the NOFO supplies three post-review statuses but no common selection or award date, FEMA says review is still underway, and the public API snapshot contains 1,051 records all still marked `Submitted to FEMA`. This does not establish delay or nonperformance. Do not repeat the API query; run the skeptic pass and validate a concise draft after the six-day publication interval, or park if a primary record appears that changes the status interpretation.

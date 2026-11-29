@@ -8,6 +8,10 @@ Section A of the two filings is numerically identical across 771 extracted figur
 
 The previous article was published on November 24. The draft stays in `drafts/` until November 30.
 
+## 2026-11-29 decision
+
+**Continue, still held.** November 29 is inside the six-day cadence. The two current reports were not fetched again. Publish on or after November 30 only if a fresh check still shows the Section B difference above.
+
 ## Still open
 
 A later filing could revise Section B again or change Section A. That would be a new comparison.

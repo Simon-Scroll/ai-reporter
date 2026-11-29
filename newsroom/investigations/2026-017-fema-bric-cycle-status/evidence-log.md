@@ -80,6 +80,29 @@
 - Excerpt: The listing remains archived, shows “Expected awards” as “$--,” and displays no current-cycle selection or award result.
 - Boundary: The public listing cannot establish whether FEMA took an action inside FEMA GO that is not reflected there.
 
+## E13 — FEMA BRIC program page and OpenFEMA refresh, November 29
+
+- URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+- Retrieved: 2026-11-29
+- SHA-256: 96a2c25991690fc6da6e81a0d8e8cb9162dbee183f0cdf72463e21004e14020f
+- Locator: “Fiscal Years 2024/2025 Funding Opportunity: Application Period Closed”; page last updated September 3, 2026.
+- Excerpt: FEMA says the July 23, 2026 deadline has passed, the agency is “currently reviewing submissions against program requirements and evaluation criteria,” and selections will be announced after the review process is complete.
+- Boundary: The page still supplies no selection list, award date, or record-level status history.
+
+- URL: https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+- Retrieved: 2026-11-29
+- SHA-256: 4c363403526af533b53e93ec6bc04ca4fd9ede079a2467c5b24f3fdc42c5b0a8
+- Locator: dataset metadata, Version 2, Last Data Refresh 11-28-2026; page last updated November 28, 2026.
+- Excerpt: The metadata page now lists a last data refresh of November 28, 2026. The September 25 capture listed August 27, 2026.
+- Boundary: A later refresh date is not itself a change in the current-cycle status count.
+
+- URL: https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+- Retrieved: 2026-11-29
+- SHA-256: 37658e96cbe31e73e11977a939ac1d2e3377965f63c167608a55d2a56ed68014
+- Locator: response metadata rundate 2026-11-29T07:06:23.539Z; 1,051 returned rows.
+- Excerpt: Fiscal year 2024 has 97 rows and fiscal year 2025 has 954. All 1,051 have status Submitted to FEMA. selectionStatus is empty on every row.
+- Boundary: This repeats the September 25 status count after a new refresh date. It does not show a selection, an award, or a status change. The response was not committed.
+
 ## E12 — FEMA BRIC program page, rechecked November 21
 
 - URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities

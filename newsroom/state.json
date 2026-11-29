@@ -22,12 +22,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing"],
-  "last_run": "2026-11-28",
-  "last_mode": "WRITE",
-  "last_horizon": "2026-11-28",
+  "last_run": "2026-11-29",
+  "last_mode": "CONTINUE",
+  "last_horizon": "2026-11-29",
   "last_published_at": "2026-11-24",
-  "last_journal": "newsroom/journal/2026-11-28.md",
-  "next_action": "On or after 2026-11-30, re-fetch the November 24 Form 8-K (0001477932-26-007287) and the November 25 Form 8-K/A (0001477932-26-007314). If Section B still shows accrued expenses (253,547) versus (173,851), move newsroom/drafts/american-resources-cash-bridge.md to published/ and remove the draft. Do not publish before November 30. Do not republish the company's own $50,289,293 asset restatement. Leave the ten parked investigations parked unless a record meets a reopen condition. The Section 889 watch was run on November 28.",
-  "handoff": "November 28 published nothing. American Resources' November 25 Form 8-K/A says no other changes were made to the November 24 non-reliance report, but Note 15 Section B's 2024 cash-flow adjustments differ by $79,696. Section A matches. A skeptic pass kept the comparison and the draft was rewritten to include the other Section B rows. The draft is held until November 30. The Section 889 page still has no public purchase-card repository. Ten investigations remain parked. One is ready to write.",
+  "last_journal": "newsroom/journal/2026-11-29.md",
+  "next_action": "On or after 2026-11-30, re-fetch the November 24 Form 8-K (0001477932-26-007287) and the November 25 Form 8-K/A (0001477932-26-007314). If Section B still shows accrued expenses (253,547) versus (173,851), move newsroom/drafts/american-resources-cash-bridge.md to published/ and remove the draft. Do not republish the company's own $50,289,293 asset restatement. Leave the ten parked investigations parked unless a record meets a reopen condition. The BRIC watch was run on November 29: the November 28 refresh left the count at 1,051 submitted records. Do not repeat that query, the three November 30 threshold PDFs, or S. Rept. 119-167 unless a later primary changes one of those figures.",
+  "handoff": "November 29 published nothing. The American Resources draft remains held until November 30; the two filings were not re-fetched. The OpenFEMA BRIC dataset now shows a November 28 refresh, but the FY2024–25 query is still 1,051 rows, all Submitted to FEMA, with selectionStatus empty. The Regulation Z, Regulation M, and HPML 2027 thresholds match the April CPI-W after the rules' own rounding. Ten investigations remain parked. One is ready to write.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

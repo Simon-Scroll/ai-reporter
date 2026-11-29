@@ -1,9 +1,9 @@
 id: 2026-017-fema-bric-cycle-status
 opened: 2026-09-25
-updated: 2026-11-21
+updated: 2026-11-29
 status: published
 mode: PUBLISH
-next_action: Watch for a distinct official current-cycle selection, award, or status-history record before considering a follow-up; do not repeat the unchanged OpenFEMA API query.
+next_action: The November 28, 2026 data refresh left the FY2024–25 BRIC count at 1,051 records, all status Submitted to FEMA, with selectionStatus empty. Watch for a selection announcement or a later refresh that changes that count or status. Do not repeat the November 29 API query or the program-page retrieval without that signal.
 hypothesis: "After the July 23, 2026 deadline, FEMA's live OpenFEMA records show 1,051 FY2024–25 BRIC records all still marked Submitted to FEMA, while FEMA described the redesigned cycle as intended to move money faster. The NOFO supplies post-review statuses but leaves selection and award dates to vary by award, so the public record may show a measurable status boundary without establishing delay."
 series: null
 part: null

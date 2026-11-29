@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-15",
-  "generated_at": "2026-11-15T08:01:44.434Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:02:03.551Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 25,
+      "count": 23,
       "new": 0,
       "error": null
     },
@@ -21,20 +21,26 @@
       "error": null
     },
     {
+      "name": "doj-oig",
+      "count": 10,
+      "new": 0,
+      "error": null
+    },
+    {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 0,
+      "new": 5,
       "error": null
     },
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 2,
+      "new": 0,
       "error": null
     },
     {
-      "name": "uk-legislation",
-      "count": 20,
+      "name": "fda-enforcement",
+      "count": 22,
       "new": 0,
       "error": null
     }

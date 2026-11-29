@@ -1,0 +1,51 @@
+date: 2026-11-29
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation and ten parked at the start
+ingest:
+  ran: true
+  result: November 29 horizon created; 20 new Federal Register items and 5 new committee reports; SEC, GAO, DOJ OIG, courts, and FDA had nothing new
+  horizon: newsroom/horizon/2026-11-29/
+thread_decisions:
+  - id: 2026-031-american-resources-cash-bridge
+    decision: continue
+    reason: draft already written; held for the six-day cadence; the two filings were not re-fetched a day early
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-017-fema-bric-cycle-status
+    decision: remain_published
+    reason: dataset refresh date moved to November 28; the 1,051 submitted-status count did not
+investigations:
+  - 2026-031-american-resources-cash-bridge
+  - 2026-017-fema-bric-cycle-status
+research:
+  primary_documents:
+    - https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24346.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24345.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24344.pdf
+    - https://api.bls.gov/publicAPI/v1/timeseries/data/CWUR0000SA0?startyear=2025&endyear=2026
+    - https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+    - https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+    - https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+    - https://www.govinfo.gov/content/pkg/CRPT-119srpt167/pdf/CRPT-119srpt167.pdf
+  result: threshold rules match the April CPI-W after the stated rounding; BRIC status count unchanged; hurricane-aircraft figures are a proposal for later years
+publication:
+  published: false
+  files: []
+  reason: held cash-bridge draft waits until 2026-11-30; no second measured gap
+validation:
+  run: false
+  result: no article moved to published
+journal:
+  - newsroom/journal/2026-11-29.md
+desk_notes:
+  - newsroom/desk/2026-11-29-r1.md
+no_binaries_committed: true

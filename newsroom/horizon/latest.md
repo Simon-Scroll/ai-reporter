@@ -1,114 +1,114 @@
-# Horizon brief — 2026-11-28
+# Horizon brief — 2026-11-29
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-14 new of 23 since 2026-11-27.
+0 new of 23 since 2026-11-28.
 
-- NEW · **8-K - HeartSciences Inc. (0001468492) (Filer)**
+- **8-K - HeartSciences Inc. (0001468492) (Filer)**
   - when: 2026-11-27T17:27:09-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1468492/000121390026124612/0001213900-26-124612-index.htm
   - Filed: 2026-11-27 AccNo: 0001213900-26-124612 Size: 243 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer)**
+- **8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer)**
   - when: 2026-11-27T17:26:47-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1023994/000121390026124611/0001213900-26-124611-index.htm
   - Filed: 2026-11-27 AccNo: 0001213900-26-124611 Size: 198 KB Item 3.02: Unregistered Sales of Equity Securities
-- NEW · **8-K - Flyte Aviation, Inc. (0001716621) (Filer)**
+- **8-K - Flyte Aviation, Inc. (0001716621) (Filer)**
   - when: 2026-11-27T17:15:48-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1716621/000143774926038392/0001437749-26-038392-index.htm
   - Filed: 2026-11-27 AccNo: 0001437749-26-038392 Size: 407 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - ICAHN ENTERPRISES L.P. (0000813762) (Filer)**
+- **8-K - ICAHN ENTERPRISES L.P. (0000813762) (Filer)**
   - when: 2026-11-27T17:15:20-05:00
   - url: https://www.sec.gov/Archives/edgar/data/813762/000110465926132525/0001104659-26-132525-index.htm
   - Filed: 2026-11-27 AccNo: 0001104659-26-132525 Size: 197 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
-- NEW · **8-K - Sentinel Holdings Ltd. (0000889353) (Filer)**
+- **8-K - Sentinel Holdings Ltd. (0000889353) (Filer)**
   - when: 2026-11-27T17:10:27-05:00
   - url: https://www.sec.gov/Archives/edgar/data/889353/000109690626001913/0001096906-26-001913-index.htm
   - Filed: 2026-11-27 AccNo: 0001096906-26-001913 Size: 132 KB Item 1.02: Termination of a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Q/C TECHNOLOGIES, INC. (0001321834) (Filer)**
+- **8-K - Q/C TECHNOLOGIES, INC. (0001321834) (Filer)**
   - when: 2026-11-27T17:08:17-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1321834/000149315226054517/0001493152-26-054517-index.htm
   - Filed: 2026-11-27 AccNo: 0001493152-26-054517 Size: 204 KB Item 5.08: Shareholder Nominations Pursuant to Exchange Act Rule 14a-11
-- NEW · **8-K - Moleculin Biotech, Inc. (0001659617) (Filer)**
+- **8-K - Moleculin Biotech, Inc. (0001659617) (Filer)**
   - when: 2026-11-27T17:00:31-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1659617/000143774926038383/0001437749-26-038383-index.htm
   - Filed: 2026-11-27 AccNo: 0001437749-26-038383 Size: 5 MB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Summit Healthcare REIT, Inc (0001310383) (Filer)**
+- **8-K - Summit Healthcare REIT, Inc (0001310383) (Filer)**
   - when: 2026-11-27T16:59:56-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1310383/000110465926132515/0001104659-26-132515-index.htm
   - Filed: 2026-11-27 AccNo: 0001104659-26-132515 Size: 232 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - T. Rowe Price OHA Select Private Credit Fund (0001901164) (Filer)**
+- **8-K - T. Rowe Price OHA Select Private Credit Fund (0001901164) (Filer)**
   - when: 2026-11-27T16:59:50-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1901164/000114036126045898/0001140361-26-045898-index.htm
   - Filed: 2026-11-27 AccNo: 0001140361-26-045898 Size: 169 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K12B - Everli Global Holdings Inc. (0002016221) (Filer)**
+- **8-K12B - Everli Global Holdings Inc. (0002016221) (Filer)**
   - when: 2026-11-27T16:50:31-05:00
   - url: https://www.sec.gov/Archives/edgar/data/2016221/000121390026124598/0001213900-26-124598-index.htm
   - Filed: 2026-11-27 AccNo: 0001213900-26-124598 Size: 2 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certai
-- NEW · **8-K - GULF RESOURCES, INC. (0000885462) (Filer)**
+- **8-K - GULF RESOURCES, INC. (0000885462) (Filer)**
   - when: 2026-11-27T16:45:12-05:00
   - url: https://www.sec.gov/Archives/edgar/data/885462/000149315226054508/0001493152-26-054508-index.htm
   - Filed: 2026-11-27 AccNo: 0001493152-26-054508 Size: 339 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - 60 DEGREES PHARMACEUTICALS, INC. (0001946563) (Filer)**
+- **8-K - 60 DEGREES PHARMACEUTICALS, INC. (0001946563) (Filer)**
   - when: 2026-11-27T16:39:18-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/0001213900-26-124592-index.htm
   - Filed: 2026-11-27 AccNo: 0001213900-26-124592 Size: 243 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 7.01: Regulation FD Disclosure
 
 ## federal-register
-0 new of 20 since 2026-11-27.
+20 new of 20 since 2026-11-28.
 
-- **Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous
-  - Executive Office of the President — Presidential Document
-- **Sunshine Act Meetings**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24202/sunshine-act-meetings
-  - Securities and Exchange Commission — Notice
-- **Lake Providence Port Commission-Feeder Line Application-Line of Delta Southern Railroad Located in East Carroll and Madison Parishes, LA**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24165/lake-providence-port-commission-feeder-line-application-line-of-delta-southern-railroad-located-in
-  - Surface Transportation Board — Notice
-- **Permits; Foreign Fishing**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24164/permits-foreign-fishing
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — NMFS publishes for public review and comment information regarding a permit application for transshipment of farmed salmon from aquaculture operations in Maine waters to processing plants in Canada by Canadian flagged vessels. The application for a transshipment permit is submitted under provisions of the Magnuson-Stevens Fishery Conservation and Management Act (Magnuson-Stevens Act). This action is necessary for NMF
-- **Notice of Proposed Information Collection Requests: IMLS Grants to States Five-Year State Plan Guidelines for State Library Administrative Agencies for Fiscal Years 2028-2032**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24163/notice-of-proposed-information-collection-requests-imls-grants-to-states-five-year-state-plan
-  - National Foundation on the Arts and the Humanities, Institute of Museum and Library Services — Notice — The Institute of Museum and Library Services (IMLS), as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre- clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act (PRA). The PRA ensures that data r
-- **Administrative Declaration of an Economic Injury Disaster for the State of Idaho**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24161/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-idaho
-  - Small Business Administration — Notice — This is notice of an Economic Injury Disaster Loan (EIDL) declaration for the state of Idaho dated November 23, 2026. Incident: Big Rock Fire, Flooding, and Debris Flow.
-- **Enhanced-Use Lease (EUL) of Department of Veterans Affairs (VA) Real Property at the Clement J. Zablocki VA Medical Center, Milwaukee, Wisconsin**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24160/enhanced-use-lease-eul-of-department-of-veterans-affairs-va-real-property-at-the-clement-j-zablocki
-  - Veterans Affairs Department — Notice — The purpose of this Federal Register notice is to provide the public with notice that the Secretary of Veterans Affairs intends to enter into an EUL of the Ward Memorial Hall Theater, Governor's Mansion, and Chapel on approximately 4.76 acres of underutilized land on the campus of the Clement J. Zablocki VA Medical Center.
-- **Agency Information Collection Activities; Proposed Collection; Comment Request; Extension**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24159/agency-information-collection-activities-proposed-collection-comment-request-extension
-  - Federal Trade Commission — Notice — In accordance with the Paperwork Reduction Act of 1995 ("PRA"), the Federal Trade Commission ("FTC" or "Commission") is seeking public comment on its proposal to extend for an additional three years the information collection requirements contained in the contained in the agency's Business Opportunity Rule ("Rule"). The current clearance expires on February 28, 2027.
-- **Information Collection: Suspicious Activity Reporting Using the Protective Web Server**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24158/information-collection-suspicious-activity-reporting-using-the-protective-web-server
-  - Nuclear Regulatory Commission — Notice — The U.S. Nuclear Regulatory Commission (NRC) has recently submitted a request for renewal of an existing collection of information to the Office of Management and Budget (OMB) for review. The information collection is entitled, "Suspicious Activity Reporting Using the Protective Web Server."
-- **Notice of Request for Extension of Currently Approved Information Collection**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24157/notice-of-request-for-extension-of-currently-approved-information-collection
-  - Agriculture Department, Foreign Agricultural Service, Commodity Credit Corporation — Notice — In accordance with the Paperwork Reduction Act of 1995, this notice announces the Foreign Agricultural Service's (FAS) and Commodity Credit Corporation's (CCC) intention to request an extension from the Office of Management and Budget (OMB) for a currently approved information collection process in support of the Foreign Market Development (FMD) Program and the Market Access Program (MAP).
-- **Fisheries of the Exclusive Economic Zone Off Alaska; Bering Sea and Aleutian Islands Management Area; 2026 Cost Recovery Fee Notice for the Western Alaska Community Development Quota and Trawl Limited Access Privilege Programs**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24156/fisheries-of-the-exclusive-economic-zone-off-alaska-bering-sea-and-aleutian-islands-management-area
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — NMFS publishes the 2026 standard prices and fee percentages for cost recovery for the Amendment 80 Program, the American Fisheries Act (AFA) Program, the Aleutian Islands Pollock (AIP) Program, and the Western Alaska Community Development Quota (CDQ) Program in the Bering Sea Aleutian Islands (BSAI) management area. The fee percentages for 2026 are 0.94 percent for the Amendment 80 Program, 0.46 percent for the AFA i
-- **Polytetramethylene Ether Glycol (PTMEG) From China, South Korea, Taiwan, and Vietnam; Scheduling of the Final Phase of Antidumping Duty Investigations; Correction**
-  - when: 2026-11-27
-  - url: https://www.federalregister.gov/documents/2026/11/27/2026-24155/polytetramethylene-ether-glycol-ptmeg-from-china-south-korea-taiwan-and-vietnam-scheduling-of-the
-  - International Trade Commission — Notice — Corrections are made to the date the prehearing report will be placed on the nonpublic record; the deadline to request to appear at the hearing; the date of the prehearing conference; and the deadline for filing prehearing briefs.
+- NEW · **Truth in Lending (Regulation Z)**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z
+  - Federal Reserve System, Consumer Financial Protection Bureau — Rule — The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consu
+- NEW · **Consumer Leasing (Regulation M)**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m
+  - Federal Reserve System, Consumer Financial Protection Bureau — Rule — The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index fo
+- NEW · **Appraisals for Higher-Priced Mortgage Loans Exemption Threshold**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold
+  - Treasury Department, Comptroller of the Currency, Federal Reserve System, Consumer Financial Protection Bureau — Rule — The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for "higher-risk mortgages," termed "higher-priced mortgage loans" or "HPMLs" in the agencies' regulations. The regulations provide that
+- NEW · **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24323/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24322/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24321/notice-of-intended-repatriation-university-of-california-berkeley-berkeley-ca
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of California, Berkeley intends to repatriate certain cultural items that meet the definition of sacred objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Intended Repatriation: Fowler Museum at University of California Los Angeles, Los Angeles, CA**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24320/notice-of-intended-repatriation-fowler-museum-at-university-of-california-los-angeles-los-angeles-ca
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Fowler Museum at University of California Los Angeles (UCLA) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24319/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24318/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Inventory Completion: U.S. Department of the Interior, Bureau of Reclamation, California-Great Basin Region, Sacramento, CA**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24317/notice-of-inventory-completion-us-department-of-the-interior-bureau-of-reclamation-california-great
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the U.S. Department of the Interior, Bureau of Reclamation, California--Great Basin Region (Bureau of Reclamation) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in
+- NEW · **Notice of Intended Repatriation: Museum of the Grand Prairie, Mahomet, IL**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24316/notice-of-intended-repatriation-museum-of-the-grand-prairie-mahomet-il
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Museum of the Grand Prairie (MGP) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
+- NEW · **Notice of Intended Repatriation: Rochester Museum & Science Center, Rochester, NY**
+  - when: 2026-11-30
+  - url: https://www.federalregister.gov/documents/2026/11/30/2026-24315/notice-of-intended-repatriation-rochester-museum-and-science-center-rochester-ny
+  - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Rochester Museum & Science Center (RMSC) intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
 
 ## gao
-0 new of 20 since 2026-11-27.
+0 new of 20 since 2026-11-28.
 
 - **Medicare: Out-of-Pocket Costs and Other Factors Can Affect Use of Services for Cardiovascular Disease Prevention**
   - when: Mon, 23 Nov 2026 07:13:29 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found In 2025, the Department of Defense (DOD) Acting Assistant Secretary of Defense for Sustainment testified that DOD had a shortage of several key munitions. DOD has taken steps to improve its munitions inventory shortages by, among other things, establishing munitions working groups focused on identifying ways to increase munition production. The 2026 conflict with Iran has heightened the importance of addressing munitions stockpile and industrial base challenges. Examples of Depa
 
 ## doj-oig
-0 new of 10 since 2026-11-27.
+0 new of 10 since 2026-11-28.
 
 - **Audit of the Federal Prison Industries, Inc. Annual Financial Statements Fiscal Year 2026**
   - when: Tue, 24 Nov 2026 17:15:10 +0000
@@ -216,8 +216,33 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - DOJ OIG Releases Compendium Highlighting Oversight of Crime Victims Programs mbarnes Tue, 11/10/2026 - 10:20 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of an interactive compendium highlighting 11 years of OIG oversight activities supported by the Crime Victims Fund (CVF). Through its oversight work, the OIG has helped to improve services and support for victims of crime, strengthen transparency and accountability in government spending, and
 
 ## govinfo-crpt
-0 new of 20 since 2026-11-27.
+5 new of 20 since 2026-11-28.
 
+- NEW · **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
+  - when: 2026-11-20
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt167
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt167/pdf/CRPT-119srpt167.pdf
+  - Committee on Commerce, Science, and Transportation
+- NEW · **H. Rept. 119-884 — DC REJECTING OPPRESSIVE AUTOMOTIVE DRIVING SURCHARGES ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt884
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt884/pdf/CRPT-119hrpt884.pdf
+  - Committee on Oversight and Government Reform
+- NEW · **H. Rept. 119-879 — LESS BUREAUCRACY, BETTER FAMILY ENGAGEMENT ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt879
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt879/pdf/CRPT-119hrpt879.pdf
+  - Committee on Education and Workforce
+- NEW · **H. Rept. 119-883 — STOP DC CAPITAL AUTHORITARIAN MOTORVEHICLE ENFORCEMENT AND RESTORATION OF AUTONOMY ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt883
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt883/pdf/CRPT-119hrpt883.pdf
+  - Committee on Oversight and Government Reform
+- NEW · **H. Rept. 119-880 — LESS BUREAUCRACY, BETTER WORKFORCE DEVELOPMENT ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt880
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt880/pdf/CRPT-119hrpt880.pdf
+  - Committee on Education and Workforce
 - **S. Rept. 119-165 — AGE OF FRAUD: THE GLOBAL RISE IN SCAMS TARGETING AMERICA&apos;S SENIORS**
   - when: 2026-11-18
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt165
@@ -252,34 +277,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt159
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt159/pdf/CRPT-119srpt159.pdf
   - Committee on Commerce, Science, and Transportation
-- **H. Rept. 119-874 — DEPARTMENT OF ENERGY NUCLEAR TRANSPARENCY ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt874
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt874/pdf/CRPT-119hrpt874.pdf
-  - Committee on Energy and Commerce
-- **H. Rept. 119-871 — NUCLEAR REFUEL (RECYCLING EFFICIENT FUELS UTILIZING EXPEDITED LICENSING) ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt871
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt871/pdf/CRPT-119hrpt871.pdf
-  - Committee on Energy and Commerce
-- **H. Rept. 119-876 — NRC STAFF PAY ALIGNMENT ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt876
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt876/pdf/CRPT-119hrpt876.pdf
-  - Committee on Energy and Commerce
-- **H. Rept. 119-870 — LESS BUREAUCRACY, BETTER FOREIGN MEDICAL ACCREDITATION ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt870
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/pdf/CRPT-119hrpt870.pdf
-  - Committee on Education and Workforce
-- **H. Rept. 119-851 — CYBERSECURITY FOR SMALL BUSINESSES ACT OF 2026**
-  - when: 2026-10-13
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt851
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt851/pdf/CRPT-119hrpt851.pdf
-  - Committee on Small Business
 
 ## courtlistener
-0 new of 20 since 2026-11-27.
+0 new of 20 since 2026-11-28.
 
 - **United States v. Woolridge**
   - when: 2026-11-25T00:00:00-08:00
@@ -331,7 +331,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA AMERICAN BROADCASTING COMPANIES, INC., et al., Plaintiffs, v. Civil Action No. 26 - 2902 (LLA) FEDERAL COMMUNICATIONS COMMISSION, et al., Defendants. MEMORANDUM OPINION Plaintiffs—American Broadcasting Companies, Inc. (“ABC”), its indirect Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-11-27.
+0 new of 22 since 2026-11-28.
 
 - **[DRUG Class II] ORL Labs LLC — D-0176-2027**
   - when: 2026-11-18
