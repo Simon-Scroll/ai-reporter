@@ -1,11 +1,11 @@
 ---
-title: "American Resources reprinted its 2024 cash bridge $79,696 lower and said nothing else changed"
+title: "American Resources changed a 2024 cash line by $79,696 and said nothing else changed"
 slug: american-resources-cash-bridge
 date: 2026-11-30
 dek: "The November 25 amendment says it only corrects a reference. In that same filing, the 2024 cash-flow adjustment for accrued expenses is $(173,851), against $(253,547) the day before. Operating cash and the net change move by the same $79,696."
 finding: "American Resources' Form 8-K/A says no other changes were made to the November 24 filing, but Note 15 Section B changes the 2024 accrued-expenses cash adjustment from $(253,547) to $(173,851), and the operating-cash and net-change lines move by the same $79,696."
 stakes: "The cash bridge attached to a non-reliance notice changed by $79,696 the next day, in an amendment that says the original filing was otherwise unchanged."
-status: draft
+status: published
 finding_type: discrepancy
 language: en
 investigation_id: 2026-031-american-resources-cash-bridge
@@ -34,17 +34,20 @@ claims:
   - id: C8
     text: "The November 24 Item 4.02 says the 2025 Form 10-K, the 2024 Form 10-K/A filed October 24, 2025, and three 2025 Forms 10-Q should no longer be relied on. The amendment's Item 4.02 omits the 2024 Form 10-K/A from that sentence. Note 15's introduction changes the 2024 amendment's filing date from October 25, 2024 to October 24, 2025."
     source_ids: [orig, amend]
+  - id: C9
+    text: "The November 24 Form 8-K, Note 15 Section B, prints accrued expenses of (173,851) on the December 31, 2024 balance-sheet adjustments, reference 4, and prints a loss from continuing operations of (384,739) and a loss from discontinued operations of 134,835. The cash-flow accrued-expenses line in that same filing is reference 7."
+    source_ids: [orig]
 disclosure: true
 sources:
   - id: orig
     type: filing
     url: https://www.sec.gov/Archives/edgar/data/1590715/000147793226007287/arec_8k.htm
-    retrieved: 2026-11-28
-    locator: "Accession 0001477932-26-007287, filed 2026-11-24. Item 4.02; Note 15 introduction; Section B statement of operations and Statement of Cash Flows – December 31, 2024, Adjustments column; Section A total-assets row and 2024 cash-flow accrued-expenses row."
+    retrieved: 2026-11-30
+    locator: "Accession 0001477932-26-007287, filed 2026-11-24. Item 4.02; Note 15 introduction; Section B balance sheet, statement of operations, and Statement of Cash Flows – December 31, 2024, Adjustments column; Section A total-assets row and 2024 cash-flow accrued-expenses row."
   - id: amend
     type: filing
     url: https://www.sec.gov/Archives/edgar/data/1590715/000147793226007314/arec_8ka.htm
-    retrieved: 2026-11-28
+    retrieved: 2026-11-30
     locator: "Accession 0001477932-26-007314, filed 2026-11-25. Explanatory Note; Item 4.02; Note 15 introduction; Section B statement of operations and Statement of Cash Flows – December 31, 2024, Adjustments column; Section A 2024 cash-flow accrued-expenses row."
   - id: tenka
     type: filing
@@ -72,6 +75,8 @@ sources:
 | Net change in cash from continuing operations | (460,466) | (380,770) | 79,696 |
 | Cash, cash equivalents, and restricted cash | (380,770) | (380,770) | 0 |
 
+The November 24 section already carried three of those amended figures on other tables. The balance sheet prints accrued expenses of $(173,851), reference 4. The statement of operations prints a loss from continuing operations of $(384,739) and a loss from discontinued operations of $134,835. The cash-flow accrued-expenses line, the one that changed, is reference 7. (C9)
+
 ## Other rows in the same section
 
 **Fact.** The cash column is not the only numeric change. In the Section B statement of operations, interest expense and total other income (expense) print as $(65,627) on November 24 and as $65,627 in the amendment. (C7)
@@ -97,6 +102,8 @@ A reader who used the November 24 bridge has a cash adjustment the company repla
 Section A already carried the company's 2025 asset restatement: $168,907,706 as previously reported, an adjustment of $(50,289,293), and $118,618,413 as restated. That block remains in the amendment. It is the company's reconciliation. (C6)
 
 The two cash lines in the November 24 column have different labels, one "from continuing operations" and one for cash, cash equivalents, and restricted cash. The filings do not say those two lines must be equal. The $79,696 is the change between the filings, not a company statement that the first bridge failed to add.
+
+The records do not say the cash-flow change was a copy of the balance-sheet and operations rows already in the November 24 filing. Those rows use reference 4 for accrued expenses. The cash-flow line uses reference 7. (C9)
 
 The records do not show why the figures changed. They do not show a change in the Section A cash-flow statement. The $1 between $(173,851) and $(173,852) is the gap between Section B and Section A of the amendment. (C5)
 

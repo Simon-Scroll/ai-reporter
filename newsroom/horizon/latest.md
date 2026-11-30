@@ -1,10 +1,10 @@
-# Horizon brief — 2026-11-29
+# Horizon brief — 2026-11-30
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 23 since 2026-11-28.
+0 new of 23 since 2026-11-29.
 
 - **8-K - HeartSciences Inc. (0001468492) (Filer)**
   - when: 2026-11-27T17:27:09-05:00
@@ -56,59 +56,59 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Filed: 2026-11-27 AccNo: 0001213900-26-124592 Size: 243 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 7.01: Regulation FD Disclosure
 
 ## federal-register
-20 new of 20 since 2026-11-28.
+0 new of 20 since 2026-11-29.
 
-- NEW · **Truth in Lending (Regulation Z)**
+- **Truth in Lending (Regulation Z)**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z
   - Federal Reserve System, Consumer Financial Protection Bureau — Rule — The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar threshold for exempt consumer credit transactions be adjusted annually by the annual percentage increase in the Consu
-- NEW · **Consumer Leasing (Regulation M)**
+- **Consumer Leasing (Regulation M)**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m
   - Federal Reserve System, Consumer Financial Protection Bureau — Rule — The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold for exempt consumer leases be adjusted annually by the annual percentage increase in the Consumer Price Index fo
-- NEW · **Appraisals for Higher-Priced Mortgage Loans Exemption Threshold**
+- **Appraisals for Higher-Priced Mortgage Loans Exemption Threshold**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold
   - Treasury Department, Comptroller of the Currency, Federal Reserve System, Consumer Financial Protection Bureau — Rule — The OCC, the Board, and the Bureau are finalizing amendments to the official interpretations for their regulations that implement section 129H of the Truth in Lending Act (TILA). Section 129H of TILA establishes special appraisal requirements for "higher-risk mortgages," termed "higher-priced mortgage loans" or "HPMLs" in the agencies' regulations. The regulations provide that
-- NEW · **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
+- **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24323/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
+- **Notice of Inventory Completion: University of Cincinnati, Cincinnati, OH**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24322/notice-of-inventory-completion-university-of-cincinnati-cincinnati-oh
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Cincinnati (UC) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA**
+- **Notice of Intended Repatriation: University of California, Berkeley, Berkeley, CA**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24321/notice-of-intended-repatriation-university-of-california-berkeley-berkeley-ca
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of California, Berkeley intends to repatriate certain cultural items that meet the definition of sacred objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Intended Repatriation: Fowler Museum at University of California Los Angeles, Los Angeles, CA**
+- **Notice of Intended Repatriation: Fowler Museum at University of California Los Angeles, Los Angeles, CA**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24320/notice-of-intended-repatriation-fowler-museum-at-university-of-california-los-angeles-los-angeles-ca
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Fowler Museum at University of California Los Angeles (UCLA) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
+- **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24319/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
+- **Notice of Inventory Completion: University of Pennsylvania Museum of Archaeology and Anthropology, Philadelphia, PA**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24318/notice-of-inventory-completion-university-of-pennsylvania-museum-of-archaeology-and-anthropology
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the University of Pennsylvania Museum of Archaeology and Anthropology (Penn Museum) has completed an inventory of human remains and has determined that there is a cultural affiliation between the human remains and Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Inventory Completion: U.S. Department of the Interior, Bureau of Reclamation, California-Great Basin Region, Sacramento, CA**
+- **Notice of Inventory Completion: U.S. Department of the Interior, Bureau of Reclamation, California-Great Basin Region, Sacramento, CA**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24317/notice-of-inventory-completion-us-department-of-the-interior-bureau-of-reclamation-california-great
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the U.S. Department of the Interior, Bureau of Reclamation, California--Great Basin Region (Bureau of Reclamation) has completed an inventory of human remains and associated funerary objects and has determined that there is a cultural affiliation between the human remains and associated funerary objects and Indian Tribes or Native Hawaiian organizations in
-- NEW · **Notice of Intended Repatriation: Museum of the Grand Prairie, Mahomet, IL**
+- **Notice of Intended Repatriation: Museum of the Grand Prairie, Mahomet, IL**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24316/notice-of-intended-repatriation-museum-of-the-grand-prairie-mahomet-il
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Museum of the Grand Prairie (MGP) intends to repatriate certain cultural items that meet the definition of objects of cultural patrimony and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
-- NEW · **Notice of Intended Repatriation: Rochester Museum & Science Center, Rochester, NY**
+- **Notice of Intended Repatriation: Rochester Museum & Science Center, Rochester, NY**
   - when: 2026-11-30
   - url: https://www.federalregister.gov/documents/2026/11/30/2026-24315/notice-of-intended-repatriation-rochester-museum-and-science-center-rochester-ny
   - Interior Department, National Park Service — Notice — In accordance with the Native American Graves Protection and Repatriation Act (NAGPRA), the Rochester Museum & Science Center (RMSC) intends to repatriate certain cultural items that meet the definition of unassociated funerary objects and that have a cultural affiliation with the Indian Tribes or Native Hawaiian organizations in this notice.
 
 ## gao
-0 new of 20 since 2026-11-28.
+0 new of 20 since 2026-11-29.
 
 - **Medicare: Out-of-Pocket Costs and Other Factors Can Affect Use of Services for Cardiovascular Disease Prevention**
   - when: Mon, 23 Nov 2026 07:13:29 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found In 2025, the Department of Defense (DOD) Acting Assistant Secretary of Defense for Sustainment testified that DOD had a shortage of several key munitions. DOD has taken steps to improve its munitions inventory shortages by, among other things, establishing munitions working groups focused on identifying ways to increase munition production. The 2026 conflict with Iran has heightened the importance of addressing munitions stockpile and industrial base challenges. Examples of Depa
 
 ## doj-oig
-0 new of 10 since 2026-11-28.
+0 new of 10 since 2026-11-29.
 
 - **Audit of the Federal Prison Industries, Inc. Annual Financial Statements Fiscal Year 2026**
   - when: Tue, 24 Nov 2026 17:15:10 +0000
@@ -216,37 +216,37 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - DOJ OIG Releases Compendium Highlighting Oversight of Crime Victims Programs mbarnes Tue, 11/10/2026 - 10:20 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of an interactive compendium highlighting 11 years of OIG oversight activities supported by the Crime Victims Fund (CVF). Through its oversight work, the OIG has helped to improve services and support for victims of crime, strengthen transparency and accountability in government spending, and
 
 ## govinfo-crpt
-5 new of 20 since 2026-11-28.
+0 new of 20 since 2026-11-29.
 
-- NEW · **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
+- **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
   - when: 2026-11-20
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt167
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt167/pdf/CRPT-119srpt167.pdf
   - Committee on Commerce, Science, and Transportation
-- NEW · **H. Rept. 119-884 — DC REJECTING OPPRESSIVE AUTOMOTIVE DRIVING SURCHARGES ACT**
-  - when: 2026-11-17
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt884
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt884/pdf/CRPT-119hrpt884.pdf
-  - Committee on Oversight and Government Reform
-- NEW · **H. Rept. 119-879 — LESS BUREAUCRACY, BETTER FAMILY ENGAGEMENT ACT**
-  - when: 2026-11-17
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt879
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt879/pdf/CRPT-119hrpt879.pdf
-  - Committee on Education and Workforce
-- NEW · **H. Rept. 119-883 — STOP DC CAPITAL AUTHORITARIAN MOTORVEHICLE ENFORCEMENT AND RESTORATION OF AUTONOMY ACT**
-  - when: 2026-11-17
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt883
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt883/pdf/CRPT-119hrpt883.pdf
-  - Committee on Oversight and Government Reform
-- NEW · **H. Rept. 119-880 — LESS BUREAUCRACY, BETTER WORKFORCE DEVELOPMENT ACT**
-  - when: 2026-11-17
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt880
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt880/pdf/CRPT-119hrpt880.pdf
-  - Committee on Education and Workforce
 - **S. Rept. 119-165 — AGE OF FRAUD: THE GLOBAL RISE IN SCAMS TARGETING AMERICA&apos;S SENIORS**
   - when: 2026-11-18
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt165
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt165/pdf/CRPT-119srpt165.pdf
+- **H. Rept. 119-884 — DC REJECTING OPPRESSIVE AUTOMOTIVE DRIVING SURCHARGES ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt884
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt884/pdf/CRPT-119hrpt884.pdf
+  - Committee on Oversight and Government Reform
+- **H. Rept. 119-879 — LESS BUREAUCRACY, BETTER FAMILY ENGAGEMENT ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt879
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt879/pdf/CRPT-119hrpt879.pdf
+  - Committee on Education and Workforce
+- **H. Rept. 119-883 — STOP DC CAPITAL AUTHORITARIAN MOTORVEHICLE ENFORCEMENT AND RESTORATION OF AUTONOMY ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt883
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt883/pdf/CRPT-119hrpt883.pdf
+  - Committee on Oversight and Government Reform
+- **H. Rept. 119-880 — LESS BUREAUCRACY, BETTER WORKFORCE DEVELOPMENT ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt880
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt880/pdf/CRPT-119hrpt880.pdf
+  - Committee on Education and Workforce
 - **S. Rept. 119-164 — STOP THE SCROLL ACT OF 2026**
   - when: 2026-11-17
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt164
@@ -279,8 +279,12 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-0 new of 20 since 2026-11-28.
+1 new of 20 since 2026-11-29.
 
+- NEW · **United Auburn Indian Community of the Auburn Rancheria v. United States Department of the Interior**
+  - when: 2026-11-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11111508/united-auburn-indian-community-of-the-auburn-rancheria-v-united-states/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA YOCHA DEHE WINTUN NATION, et al., Plaintiffs, v. Case No. 1:25-cv-00867 (TNM) UNITED STATES DEPARTMENT OF THE INTERIOR, et al., Defendants. UNITED AUBURN INDIAN COMMUNITY OF THE AUBURN RANCHERIA, Plaintiff, Case No. 1:25-cv-00873 Original document
 - **United States v. Woolridge**
   - when: 2026-11-25T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11072594/united-states-v-woolridge/
@@ -325,13 +329,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - when: 2026-11-25T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11072574/eccles-v-omalley/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA TANISHA E., Plaintiff, v. Case No. 24-cv-3228-MJS FRANK BISIGNANO, Commissioner of Social Security, Defendant. ORDER For the reasons stated in the accompanying Memorandum Opinion, the Court ORDERS the Plaintiff’s motion for judgment of Original document
-- **American Broadcasting Companies, Inc. v. Federal Communications Commission**
-  - when: 2026-11-25T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11072590/american-broadcasting-companies-inc-v-federal-communications-commission/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA AMERICAN BROADCASTING COMPANIES, INC., et al., Plaintiffs, v. Civil Action No. 26 - 2902 (LLA) FEDERAL COMMUNICATIONS COMMISSION, et al., Defendants. MEMORANDUM OPINION Plaintiffs—American Broadcasting Companies, Inc. (“ABC”), its indirect Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-11-28.
+0 new of 22 since 2026-11-29.
 
 - **[DRUG Class II] ORL Labs LLC — D-0176-2027**
   - when: 2026-11-18

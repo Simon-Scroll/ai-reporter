@@ -51,6 +51,10 @@ Continue and write a draft. The same-object test now passes for the Pearl Harbor
 
 Continue without repeating yesterday's source fetches. The 2026-10-04 primary-document horizon supplied no new enacted authorization or directed SIOP cost-and-timeline report, while the same-object comparison remains written and the only current publication brake is the six-day cadence. Recheck the official authorization/report record and rerun skeptic review and validation on or after October 6.
 
+## Decision — 2026-11-30
+
+Remain published; no series part. The GovInfo bill-status file for H.R. 8800, updated 2026-11-18, still lists the latest action as received in the Senate on September 14, 2026. S. 4784's own latest floor action is still the July 27, 2026 motion to proceed. USAspending still reports $3,071,394,028.15 obligated on P-209 and $3,298,431,328.15 for base and all options, with a performance end of September 30, 2027 and a last-modified date of June 17, 2026. S.Amdt. 7021, submitted November 16, 2026, is recorded on S. 4784 without a purpose statement. Congress.gov returned 403 for the amendment page, and GovInfo had no package at `BILLS-119samdt7021is`. None of those records changes the published $507 million line or the $3.071 billion obligation.
+
 ## Decision — 2026-10-05
 
 Continue without repeating unchanged source fetches. The 2026-10-05 horizon supplied no new enacted authorization or directed SIOP cost-and-timeline report, and the existing same-object comparison remains a bounded, validated draft. The draft stays unpublished until the cadence permits publication; the next run should check the official authorization/report record and rerun the adversarial review before any publication decision.

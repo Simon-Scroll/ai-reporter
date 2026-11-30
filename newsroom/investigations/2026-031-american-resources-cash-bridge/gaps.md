@@ -12,6 +12,12 @@ The previous article was published on November 24. The draft stays in `drafts/` 
 
 **Continue, still held.** November 29 is inside the six-day cadence. The two current reports were not fetched again. Publish on or after November 30 only if a fresh check still shows the Section B difference above.
 
+## 2026-11-30 decision
+
+**Publish.** A fresh retrieval of both current reports still prints Section B accrued expenses of (253,547) on November 24 and (173,851) on November 25. The explanatory note still says no other changes were made. The same-object test still passes. The November 27 Form 10-Q, accession 0001477932-26-007325, does not contain 253,547 or 173,851. No later filing revises the column.
+
+The published text now says the November 24 balance sheet already printed (173,851), reference 4, and the statement of operations already printed (384,739) and 134,835. The changed cash-flow line is reference 7. The headline does not call the change "lower."
+
 ## Still open
 
-A later filing could revise Section B again or change Section A. That would be a new comparison.
+A later filing could revise Section B again. That would be a new comparison, not a rewrite of this one.

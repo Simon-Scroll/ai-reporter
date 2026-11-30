@@ -35,3 +35,7 @@ No PDF or data dump is stored in the repository.
 - `evidence/2026-10-06-navfac-peo-ie.md` — the current NAVFAC PEO Infrastructure and Expeditionary page reports $6.3 billion in ongoing construction, design, planning, and environmental work and describes SIOP cost, schedule, and risk governance without publishing a reconciled full-program baseline.
 
 The fresh Congress.gov and NAVFAC checks found no enacted FY2027 authorization or completed directed NAVFAC/NAVSEA cost-and-timeline report. No PDF or data dump is stored in the repository.
+
+## 2026-11-30
+
+- `evidence/2026-11-30-siop-watch.md` — H.R. 8800 is still received in the Senate, S. 4784 is still at a July 27 motion to proceed, and the P-209 obligation is still $3,071,394,028.15.
