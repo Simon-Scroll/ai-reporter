@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The October 2, 2026 FDA-posted announcement names Trader Joe's Organic Mixed Berry Blend 12 oz, UPC 00977654, lot 6 051 01, best before February 20, 2028."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "That announcement names Great Value Organic Triple Berry Blend lots 6 031 01 and 6 041 01, best if used by January 31, 2028 and February 10, 2028, and Great Value Organic Blueberries lots 6 019 01, 6 040 01, and 6 163 01, best if used by January 19, 2028, February 9, 2028, and June 12, 2028."
+    status: supported
+    evidence: [E1]
+  - id: C3
+    type: fact
+    text: "openFDA recall H-0225-2027, event 100037, Class I, report date 20261125, describes the product as Tader Joe's Organic Mixed Berry Blend, UPC 00977654, and gives code Lot 6 031 01, best if used by January 31, 2028."
+    status: supported
+    evidence: [E2]
+  - id: C4
+    type: fact
+    text: "openFDA recall H-0224-2027 gives Great Value Organic Triple Berry Blend lot 6 031 01, best if used by January 31, 2028, and lot 6 041 01, best if used by February 10, 2028. Recall H-0223-2027 gives the three blueberry lots and dates named in the October 2 announcement."
+    status: supported
+    evidence: [E2]
+  - id: C5
+    type: fact
+    text: "The September 3, 2026 FDA-posted expansion prints the lot code 6040 01-6 for Great Value Organic Triple Berry Blend. That exact string does not appear in the October 2 lot list or in the event 100037 code fields read on December 1."
+    status: supported
+    evidence: [E1, E2, E3]
+  - id: C6
+    type: fact
+    text: "The October 2 announcement says the Trader Joe's product was shipped to select stores in 26 named states and the District of Columbia. Each event 100037 row says the distribution pattern is Nationwide."
+    status: supported
+    evidence: [E1, E2]
+  - id: C7
+    type: inference
+    text: "Withdrawn 2026-12-01 after skeptic review. The repeated quantity string does not by itself prove an unpublished case split or that summing the three rows triple-counts physical cases."
+    status: withdrawn
+    evidence: [E2]

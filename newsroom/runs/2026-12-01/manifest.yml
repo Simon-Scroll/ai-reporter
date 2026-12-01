@@ -1,0 +1,49 @@
+date: 2026-12-01
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation and ten parked at the start; Section 503 watch was due
+ingest:
+  ran: true
+  result: December 1 horizon created; 18 new SEC filings, 20 new Federal Register items, 4 new GAO reports, 15 new opinions, 22 new FDA recalls
+  horizon: newsroom/horizon/2026-12-01/
+thread_decisions:
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-019-dol-section-503-oversight
+    decision: remain_published
+    reason: Federal Register search since November 23 found no Section 503 implementation record
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: same-object lot mismatch on UPC 00977654; draft held for the six-day cadence; quantity split withdrawn after skeptic review
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-019-dol-section-503-oversight
+research:
+  primary_documents:
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-01/pdf/2026-24365.pdf
+    - https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program
+    - https://www.gao.gov/assets/gao-27-109239.pdf
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic
+    - https://api.fda.gov/food/enforcement.json?search=event_id:100037&limit=5
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recall-include-one-lot-great-value-frozen-organic-triple
+  result: Harvest Fuel rates match across the Federal Register and the FSA release; berry lot codes do not match across the October 2 notice and openFDA event 100037
+publication:
+  published: false
+  files: []
+  reason: cadence after the November 30 article; draft held in drafts/ until 2026-12-06
+validation:
+  run: true
+  result: npm run validate passed on newsroom/drafts/trader-joes-berry-lot.md
+journal:
+  - newsroom/journal/2026-12-01.md
+desk_notes:
+  - newsroom/desk/2026-12-01-r1.md
+no_binaries_committed: true
