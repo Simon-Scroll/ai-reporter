@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-02 decision
+
+**Continue, hold.** The draft is already written. Today is December 2. The six-day cadence after the November 30 article does not open until December 6. The October 2 announcement and event 100037 were not fetched again.
+
 ## 2026-12-01 decision
 
 **Continue, then write, hold publication.** The same-object test passes for Trader Joe's Organic Mixed Berry Blend, 12 oz, UPC 00977654. The October 2 announcement and recall H-0225-2027 name different lots and different best-by dates. The Great Value lots in the same event match the announcement. The six-day cadence after the November 30 article does not open until December 6.

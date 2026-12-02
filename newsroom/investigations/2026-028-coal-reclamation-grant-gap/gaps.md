@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-02 watch
+
+**Remain published. No series part.** The grants page still links the FY2026 Title V regulatory distribution table at `/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf`, the file used in the published comparison. No FY2027 Title V table is linked. The FY2026 AML fee-based file and the FY2026 IIJA AML file are on the same page and are different programs. They were not used to retest the Title V recommendation-to-distribution comparison.
+
 ## Decision — 2026-11-14
 
 **Continue, then write.** The first six-year draft repeated GAO's national endpoint trend and overstated the tables as money received. The adversarial review killed that framing. A revised calculation sums the Kentucky, Pennsylvania, and West Virginia rows across all six OSMRE tables and finds $40,415,895 of summed annual recommendation-to-distribution-designation differences, or 57.7% of the six-table difference. The article labels this as a desk calculation, states that final totals cite congressional appropriations, and does not infer a shortfall, debt, misuse, or operational harm.

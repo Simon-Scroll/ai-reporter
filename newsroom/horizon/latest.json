@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:05:29.304Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:02:27.633Z",
   "sources": [
     {
       "name": "sec-edgar",
       "count": 28,
-      "new": 18,
+      "new": 14,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 20,
+      "new": 0,
       "error": null
     },
     {
       "name": "gao",
       "count": 20,
-      "new": 4,
+      "new": 2,
       "error": null
     },
     {
@@ -29,19 +29,19 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 0,
+      "new": 2,
       "error": null
     },
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 15,
+      "new": 17,
       "error": null
     },
     {
       "name": "fda-enforcement",
       "count": 22,
-      "new": 22,
+      "new": 0,
       "error": null
     }
   ]

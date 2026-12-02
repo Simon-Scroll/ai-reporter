@@ -1,0 +1,53 @@
+date: 2026-12-02
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation and ten parked at the start; coal-grant watch was due
+ingest:
+  ran: true
+  result: December 2 horizon created; 14 new SEC filings, 2 new GAO reports, 2 new committee reports, 17 new opinions
+  horizon: newsroom/horizon/2026-12-02/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: comparison already written; held for the six-day cadence; FDA records not re-fetched
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-028-coal-reclamation-grant-gap
+    decision: remain_published
+    reason: grants page still links the same FY2026 Title V table; no FY2027 Title V table
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-028-coal-reclamation-grant-gap
+research:
+  primary_documents:
+    - https://www.osmre.gov/resources/grants-resources
+    - https://www.sec.gov/Archives/edgar/data/314808/000114036126046401/ef20086777_8k.htm
+    - https://www.sec.gov/Archives/edgar/data/1451505/000110465926133435/tm2630816d3_8k.htm
+    - https://www.sec.gov/Archives/edgar/data/1451505/000110465926133435/tm2630816d3_ex99-1.htm
+    - https://www.sec.gov/Archives/edgar/data/314808/000031480826000155/val-20260930.htm
+    - https://www.sec.gov/Archives/edgar/data/1451505/000145150526000085/rig-20260930x10q.htm
+    - https://www.gao.gov/assets/gao-27-109041.pdf
+    - https://www.gao.gov/assets/gao-27-108672.pdf
+    - https://files.consumerfinance.gov/f/documents/cfpb_semi-annual-report_spring-2025.pdf
+    - https://www.sec.gov/Archives/edgar/data/1571776/000114036126046404/ef20086957_ex99-1.htm
+  result: merger share and fleet counts reproduce; CFPB examination counts match the semi-annual report; dismissal and order lists use stated windows; no new investigation opened
+publication:
+  published: false
+  files: []
+  reason: cadence after the November 30 article; berry draft remains in drafts/ until 2026-12-06; no second same-object gap
+validation:
+  run: false
+  result: no draft was edited and nothing was copied to published/
+journal:
+  - newsroom/journal/2026-12-02.md
+desk_notes:
+  - newsroom/desk/2026-12-02-r1.md
+no_binaries_committed: true
