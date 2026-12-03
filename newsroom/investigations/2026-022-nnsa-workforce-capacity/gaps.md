@@ -8,6 +8,10 @@
 - NNSA's 2024 Year in Review says a Strategic Workforce Plan exists through FY 2031, but the public record reviewed here does not provide that plan's headcount schedule or a direct crosswalk to the 2,003-FTE FY2026 request.
 - The Savannah River contract workforce-plan requirements describe contractor staffing and skills, not the federal workforce denominator. The FY2025 Stockpile Stewardship and Management Plan confirms that federal and management-and-operating workforces are distinct.
 
+## 2026-12-03 watch
+
+The NNSA documents page, last updated October 8, 2026, still lists the Enterprise Blueprint, the Stockpile Stewardship Management Plan, and the Prevent, Counter, and Respond plan. The recent-budget-proposals page, last updated June 11, 2026, still ends at the FY2027 budget. No later Federal Salaries and Expenses book, and no note explaining the FY2025 enacted restatement of 1,995 versus 1,967, or headquarters 1,431 versus 1,375. The two FSE volumes were not fetched again. No series part.
+
 ## 2026-11-24
 
 A draft that subtracted the FY2026 request (2,003 FTEs and $555,000,000) from the FY2026 enacted column (1,846 FTEs and $525,000,000) failed review. Those are different stages, and the office rows are not a stable definition because these books restate FY2025 in both directions. That subtraction was not published.

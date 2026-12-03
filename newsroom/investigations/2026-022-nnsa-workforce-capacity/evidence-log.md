@@ -73,3 +73,21 @@
 - Locator: results.appropriations, results.balance_brought_forward, results.budget_authority
 - Captured excerpt: appropriations 525000000.0; balance_brought_forward 24384119.79; budget_authority 549384119.79.
 - Why it matters: Context for the FY2026 appropriation. Not the FY2025 finding.
+
+## E11 — NNSA documents page, December 3 watch
+
+- URL: https://www.energy.gov/nnsa/nnsa-documents
+- Retrieved: 2026-12-03
+- sha256: 5dc92f6c46602d2e84aedb94a29680ae0d41c42813cb79f809acdc514b9b699b
+- Locator: the three document entries and “This was last updated October 8, 2026.”
+- Captured excerpt: The page lists the Enterprise Blueprint, the Stockpile Stewardship Management Plan, and Prevent, Counter, and Respond. It does not list a later FSE justification or an explanation of the FY2025 enacted restatement.
+- Why it matters: Due watch. No new book, so the published comparison is unchanged.
+
+## E12 — NNSA recent budget proposals, December 3 watch
+
+- URL: https://www.energy.gov/nnsa/recent-budget-proposals
+- Retrieved: 2026-12-03
+- sha256: afb315943db5d44c549806cdc3adc8bf49aaa897d7efde90c133cb0ab9530c2f
+- Locator: the year list and “This was last updated June 11, 2026.”
+- Captured excerpt: The list begins with FY2027 Budget and ends with FY2015 Budget. No FY2028 budget is linked.
+- Why it matters: Confirms the documents page is not hiding a newer budget year. No series part.

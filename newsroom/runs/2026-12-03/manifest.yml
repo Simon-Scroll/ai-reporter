@@ -1,0 +1,50 @@
+date: 2026-12-03
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation and ten parked at the start; NNSA staffing watch was due
+ingest:
+  ran: true
+  result: December 3 horizon created; 14 new SEC filings, 20 new Federal Register items, 1 new DOJ OIG audit, 9 new opinions
+  horizon: newsroom/horizon/2026-12-03/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: comparison already written; held for the six-day cadence; FDA records not re-fetched
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-022-nnsa-workforce-capacity
+    decision: remain_published
+    reason: documents page and budget list add no later FSE book and no note on the FY2025 enacted restatement
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-022-nnsa-workforce-capacity
+research:
+  primary_documents:
+    - https://www.energy.gov/nnsa/nnsa-documents
+    - https://www.energy.gov/nnsa/recent-budget-proposals
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24427.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24399.pdf
+    - https://www.fisheries.noaa.gov/action/2027-2028-alaska-groundfish-harvest-specifications
+    - https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24248.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24434.pdf
+  result: NNSA watch unchanged; BSAI OFL, ABC, and TAC totals reproduce; comment dates belong to two dockets; no new investigation opened
+publication:
+  published: false
+  files: []
+  reason: cadence after the November 30 article; berry draft remains in drafts/ until 2026-12-06; no second same-object gap
+validation:
+  run: false
+  result: no draft was edited and nothing was copied to published/
+journal:
+  - newsroom/journal/2026-12-03.md
+desk_notes:
+  - newsroom/desk/2026-12-03-r1.md
+no_binaries_committed: true
