@@ -1,6 +1,6 @@
 id: 2026-032-trader-joes-berry-lot
 opened: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-04
 status: ready-to-write
 mode: WRITE
 next_action: "Hold the draft until 2026-12-06. On or after that date, re-fetch the October 2 FDA-posted announcement and openFDA event 100037. Publish only if Trader Joe's Organic Mixed Berry Blend, UPC 00977654, is still lot 6 051 01 and February 20, 2028 on the announcement and lot 6 031 01 and January 31, 2028 on recall H-0225-2027. Do not republish the shared 25,549-case string as a separate finding. Do not repeat the Harvest Fuel rate comparison, the DOE DRP salary sum, or the Section 503 Federal Register search unless a new primary appears."

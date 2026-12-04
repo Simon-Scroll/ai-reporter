@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-04 decision
+
+**Continue, hold.** The draft is already written. Today is December 4. The six-day cadence after the November 30 article does not open until December 6. The October 2 announcement and event 100037 were not fetched again.
+
 ## 2026-12-03 decision
 
 **Continue, hold.** The draft is already written. Today is December 3. The six-day cadence after the November 30 article does not open until December 6. The October 2 announcement and event 100037 were not fetched again.

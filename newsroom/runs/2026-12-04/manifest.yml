@@ -1,0 +1,50 @@
+date: 2026-12-04
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation and ten parked at the start; BLM ownership watch was due
+ingest:
+  ran: true
+  result: December 4 horizon created; 12 new SEC filings, 20 new Federal Register items, 8 new GAO products, 1 new committee report, 19 new opinions
+  horizon: newsroom/horizon/2026-12-04/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: comparison already written; held for the six-day cadence; FDA records not re-fetched
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-023-critical-minerals-ownership-data-boundary
+    decision: remain_published
+    reason: Federal Register search since November 25 found no BLM claimant-ownership crosswalk
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: same-object test passed for the 2023 Missouri nonroad nitrogen-oxide cell; draft written and held
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-023-critical-minerals-ownership-data-boundary
+research:
+  primary_documents:
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24690.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24689.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24677.pdf
+  result: ozone inventories do not share the 2023 Missouri nonroad nitrogen-oxide cell; Education footnote markers were not a document count; BLM watch unchanged
+publication:
+  published: false
+  files: []
+  reason: cadence after the November 30 article; berry draft remains first in line for 2026-12-06; ozone draft held so the two articles do not publish the same day
+validation:
+  run: true
+  result: npm run validate passed on newsroom/drafts/st-louis-ozone-nonroad-baseline.md
+journal:
+  - newsroom/journal/2026-12-04.md
+desk_notes:
+  - newsroom/desk/2026-12-04-r1.md
+no_binaries_committed: true

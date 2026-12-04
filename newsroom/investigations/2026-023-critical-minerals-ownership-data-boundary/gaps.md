@@ -8,6 +8,10 @@
 - Foreign-parent ownership was determined by GAO from company, state, SEC, and commercial records; that does not mean MLRS itself contains the ownership chain.
 - The GAO samples are nongeneralizable. No company may be named as unqualified, foreign-controlled, or a national-security concern without a primary record that supports the exact statement.
 
+## 2026-12-04 watch
+
+**Remain published.** A Federal Register search for BLM mining claimant ownership since November 25 returned no documents. Fourteen Bureau of Land Management documents in that window are plats, land sales, council nominations, a minerals cost-recovery fee adjustment, a shooting closure, a withdrawal extension, and oil and gas lease reinstatements. None adds a citizenship or parent-ownership field. The November 16 layer-count query was not repeated.
+
 ## Decision required
 
 The same-object test now passes for a bounded finding: the GAO reports and the BLM layer concern BLM hardrock mining claimant/operator records, and the BLM record supplies a reproducible case/operator/commodity join while omitting the ownership and citizenship fields central to the GAO comparisons. Draft the labeled gap after the cadence brake clears; do not name a company as ineligible or foreign-controlled. Park only if a later review shows the layer is not a relevant MLRS population, and do not repeat the failed NRS/MLRS paths or unchanged ArcGIS queries.

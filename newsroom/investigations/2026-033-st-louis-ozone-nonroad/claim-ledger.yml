@@ -1,0 +1,56 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The Illinois proposal, 91 FR 79626, document 2026-24690, docket EPA-R05-OAR-2025-4182, proposes to redesignate the Illinois portion of the St. Louis area to attainment for the 2015 ozone standard and to approve a maintenance plan through 2037. Comments must be received on or before January 4, 2027."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The Missouri proposal, 91 FR 79608, document 2026-24689, docket EPA-R07-OAR-2026-8054, proposes to redesignate the Missouri portion of the same area and to approve a maintenance plan through 2037. Comments must be received on or before January 4, 2027."
+    status: supported
+    evidence: [E2]
+  - id: C3
+    type: fact
+    text: "In the Illinois proposal's Table 2 and in the Missouri rows of Table 3, 2023 nonroad nitrogen oxides for the Missouri portion are 11.56 tons per ozone-season day. Table 2's area-wide 2023 nonroad cell is 19.40 and the area-wide 2023 nitrogen-oxide total is 130.19. The text says area nitrogen oxides decreased by 94.05 tons per ozone-season day from 2017 to 2023."
+    status: supported
+    evidence: [E1]
+  - id: C4
+    type: fact
+    text: "In the Illinois proposal's Table 3, the area-wide 2023 nonroad nitrogen-oxide cell is 29.10 and the area-wide 2023 total is 139.89. Illinois nonroad nitrogen oxides in 2023 are 7.84. The Missouri nonroad row in that table is still 11.56, then 18.93 in 2030 and 18.79 in 2037, a printed net change of +7.23. The text says area nitrogen oxides are projected to decrease by 42.67 tons per ozone-season day from 2023 to 2037."
+    status: supported
+    evidence: [E1]
+  - id: C5
+    type: fact
+    text: "In the Missouri proposal's Table 2 and Table 3, 2023 nonroad nitrogen oxides for the Missouri portion are 21.3 tons per ozone-season day, then 18.9 in 2030 and 18.8 in 2037, a printed net change of -2.5. The 2023 Missouri-portion nitrogen-oxide total is 105.1 and the 2023 area-wide total is 139.5. The text says area nitrogen oxides decreased by 79.5 tons per ozone-season day from 2017 to 2023 and by 41.5 from 2023 to 2037."
+    status: supported
+    evidence: [E2]
+  - id: C6
+    type: fact
+    text: "The Illinois proposal says 2023 nonroad emissions were obtained from EPA's 2022v2 platform. That sentence does not say the platform supplied the Missouri rows. The Missouri proposal says Missouri used MOVES5 defaults for its 2017 and 2023 nonroad inventories, for a typical weekday in July, and that the Illinois portion of the inventory was provided by the Illinois EPA."
+    status: supported
+    evidence: [E1, E2]
+  - id: C7
+    type: fact
+    text: "Both proposals print the same 2023-2025 ozone design values for the listed monitors. The highest design value in each table is 0.070 ppm. The 2023 on-road nitrogen-oxide and VOC figures for the Missouri portion are 31.24 and 20.76 in the Illinois proposal and 31.2 and 20.8 in the Missouri proposal."
+    status: supported
+    evidence: [E1, E2]
+  - id: C8
+    type: fact
+    text: "The Missouri proposal says 2030 and 2037 Missouri point-source VOC totals include banked emission credits of 3.1 and 2.4 tons per day, and that those credits are not in the 2023 inventory. The Illinois proposal's Missouri point-source VOC row is 9.58 in 2023, 9.52 in 2030, and 9.51 in 2037."
+    status: supported
+    evidence: [E1, E2]
+  - id: C9
+    type: fact
+    text: "The Illinois proposal's 2017 Missouri on-road row is 73.65 tons per ozone-season day of nitrogen oxides and 34.36 of VOC. The Missouri proposal's 2017 Missouri on-road row is 68.9 and 22.1. The 2017 Missouri nonroad nitrogen-oxide row is 26.74 in the Illinois proposal and 26.7 in the Missouri proposal."
+    status: supported
+    evidence: [E1, E2]
+  - id: C10
+    type: inference
+    text: "29.10 minus 7.84 is 21.26, which rounds to the 21.3 in the Missouri proposal. 29.10 minus 19.40 is 9.70, the same gap as 139.89 minus 130.19. 21.3 minus 11.56 is 9.74. 105.1 minus 95.78 is 9.32. 47.83 rounded to one decimal is 47.8, not 47.4."
+    status: supported
+    evidence: [E1, E2]
+  - id: C11
+    type: fact
+    text: "The Illinois proposal's 2023 Missouri point-source nitrogen oxides are 47.83 tons per ozone-season day. The Missouri proposal's figure for that cell is 47.4. The 2023 Missouri-portion nitrogen-oxide totals are 95.78 and 105.1."
+    status: supported
+    evidence: [E1, E2]
