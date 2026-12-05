@@ -1,0 +1,41 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The Form 10-K filed July 28, 2026, accession 0001193125-26-321135, for the year ended April 30, 2026, states on its cover that 381,067,318 shares of common stock were outstanding as of July 27, 2026. A later sentence states that 381,067,318 shares of common stock were outstanding as of the date of that annual report."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The same Form 10-K states that the arrangement issued 223,252,749 shares of common stock to the Sweetwater investors, 153,957,874 shares of common stock to shareholders of Uranium Royalty Corp. (Canada), and that ExchangeCo issued 3,856,695 Exchangeable Shares which may be exchanged for the company's common stock on a 1:1 basis."
+    status: supported
+    evidence: [E1]
+  - id: C3
+    type: fact
+    text: "The Form 10-Q filed September 14, 2026, accession 0001193125-26-390681, for the quarter ended July 31, 2026, states on its cover that the registrant had 377,210,623 shares of common stock as of September 14, 2026. The balance sheet as at July 31, 2026 states 377,210,623 shares of common stock issued and outstanding and 3,856,695 exchangeable shares issued and outstanding."
+    status: supported
+    evidence: [E2]
+  - id: C4
+    type: fact
+    text: "In the Form 10-Q statement of changes in equity, the line 'Exchange of common shares for exchangeable shares' shows (3,856,695) in the common-stock share column and 3,856,695 in the exchangeable-share column. The July 31, 2026 balance row shows 377,210,623 common shares and 3,856,695 exchangeable shares. The common-share additions printed above that exchange line are an April 30 balance of 146,592,507, option exercises of 233,051, Sweetwater shares of 223,252,749, and UEC subscription-receipt shares of 10,989,011."
+    status: supported
+    evidence: [E2]
+  - id: C5
+    type: fact
+    text: "Note 3 of the Form 10-Q says that immediately following the closing, former URC shareholders owned approximately 41.4 percent of the company's outstanding common shares, entities affiliated with Orion Resource Partners (USA) LP and OTPP owned approximately 42.7 percent and 15.9 percent, and the Sweetwater Investors collectively owned approximately 58.6 percent of the outstanding common shares."
+    status: supported
+    evidence: [E2]
+  - id: C6
+    type: fact
+    text: "Amendment No. 1 on Form 10-K/A, filed August 28, 2026, accession 0001493152-26-040580, states that 381,067,318 shares of common stock were outstanding as of August 28, 2026, and that ownership percentages are determined based on 381,067,318 shares of Common Stock outstanding as of that date. The table lists Orion Resource Partners (USA) LP at 162,586,241 shares and 42.7 percent, the Ontario Teachers' Pension Plan Board at 60,666,508 shares and 15.9 percent, and Uranium Energy Corp. at 28,967,375 shares and 7.6 percent."
+    status: supported
+    evidence: [E3]
+  - id: C7
+    type: fact
+    text: "Amendment No. 2 on Form 10-K/A, filed December 4, 2026, accession 0001493152-26-055321, states that 377,213,978 shares of common stock were outstanding as of December 1, 2026. Its explanatory note says the cover was updated to the latest practicable date, that Part III refers to Amendment No. 1, and that the consolidated financial statements are unchanged. The Form 10-Q/A filed the same day, accession 0001493152-26-055324, repeats the December 1 count of 377,213,978 and says it contains no financial statements and does not otherwise change the original quarterly report."
+    status: supported
+    evidence: [E4]
+  - id: C8
+    type: inference
+    text: "377,210,623 plus 3,856,695 equals 381,067,318. 223,252,749 plus 153,957,874 equals 377,210,623. 162,586,241 plus 60,666,508 equals 223,252,749. 146,592,507 plus 233,051 plus 223,252,749 plus 10,989,011 equals 381,067,318, and subtracting 3,856,695 equals 377,210,623. 162,586,241 divided by 381,067,318 is 42.666 percent, which rounds to the printed 42.7 percent. Divided by 377,210,623 it is 43.102 percent, which rounds to 43.1 percent. The OTPP row is 15.920 percent of 381,067,318 and 16.083 percent of 377,210,623. The Uranium Energy row is 7.602 percent and 7.679 percent. 153,957,874 plus 3,856,695, divided by 381,067,318, is 41.414 percent. 153,957,874 divided by 377,210,623 is 40.815 percent. 223,252,749 divided by 381,067,318 is 58.586 percent, and divided by 377,210,623 is 59.185 percent. 377,213,978 minus 377,210,623 is 3,355."
+    status: supported
+    evidence: [E1, E2, E3, E4]

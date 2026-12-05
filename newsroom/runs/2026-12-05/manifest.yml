@@ -1,0 +1,58 @@
+date: 2026-12-05
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write investigations and ten parked at the start; NIH foreign-interference watch was due
+ingest:
+  ran: true
+  result: December 5 horizon created; 17 new SEC filings, 3 new committee reports, 20 new opinions
+  horizon: newsroom/horizon/2026-12-05/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: comparison already written; held for the six-day cadence; FDA records not re-fetched
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: comparison already written; held so it does not publish on the berry day; Federal Register PDFs not re-fetched
+  - id: 2026-034-uranium-royalty-common-count
+    decision: kill
+    reason: 381,067,318 and 377,210,623 are the common-plus-exchangeable count and the common count after the exchange line the filings already print
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-024-nih-foreign-interference-data-continuity
+    decision: remain_published
+    reason: data page still 273 contacted cases through June 12, 2026; notices index unchanged
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-034-uranium-royalty-common-count
+  - 2026-024-nih-foreign-interference-data-continuity
+research:
+  primary_documents:
+    - https://www.sec.gov/Archives/edgar/data/2143673/000119312526321135/uroy-20260430.htm
+    - https://www.sec.gov/Archives/edgar/data/2143673/000149315226040580/form10-ka.htm
+    - https://www.sec.gov/Archives/edgar/data/2143673/000119312526390681/uroy-20260731.htm
+    - https://www.sec.gov/Archives/edgar/data/2143673/000149315226055321/form10-ka.htm
+    - https://www.sec.gov/Archives/edgar/data/2143673/000149315226055324/form10-qa.htm
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/fi-data
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports
+  result: share figures reconcile on the exchangeable-share line; NIH watch unchanged; property-stage sentences in the December amendment do not settle on one count
+publication:
+  published: false
+  files: []
+  reason: cadence after the November 30 article; berry draft remains first in line for 2026-12-06; ozone draft held; uranium comparison killed
+validation:
+  run: true
+  result: npm run validate passed on the uranium draft before the skeptic kill; the draft was then deleted and was not published
+journal:
+  - newsroom/journal/2026-12-05.md
+desk_notes:
+  - newsroom/desk/2026-12-05-r1.md
+no_binaries_committed: true

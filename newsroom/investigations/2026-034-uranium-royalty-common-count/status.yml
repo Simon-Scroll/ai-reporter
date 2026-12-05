@@ -1,0 +1,11 @@
+id: 2026-034-uranium-royalty-common-count
+opened: 2026-12-05
+updated: 2026-12-05
+status: killed
+mode: CONTINUE
+next_action: "Do not reopen without a new hypothesis and a new first document. Do not republish 381,067,318 versus 377,210,623. The July 28 Form 10-K describes that larger figure as common shares or common share equivalents, and the September 14 Form 10-Q equity statement already subtracts 3,856,695 from common stock onto the exchangeable-share line. A question about whether the August 28 beneficial-ownership denominator followed Rule 13d-3 would need a separate primary, such as a Schedule 13D or an SEC comment letter, and was not opened."
+hypothesis: "Killed 2026-12-05. The 381,067,318 and 377,210,623 figures are the same closing count before and after the exchangeable-share line the company already prints. They are not an unexplained difference in common stock outstanding."
+last_decision: kill
+series: null
+part: null
+consecutive_continue_without_new_primary: 0

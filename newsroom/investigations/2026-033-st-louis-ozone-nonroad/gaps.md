@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-05 decision
+
+**Continue, hold.** The draft is already written. Today is December 5. The two Federal Register PDFs were not fetched. This draft does not publish on the same day as the berry-lot article.
+
 ## 2026-12-04 decision
 
 **Continue, write, hold publication.** The same-object test passes for 2023 nonroad nitrogen oxides in the Missouri portion of the St. Louis 2015 ozone nonattainment area, in tons per ozone-season day. The Illinois proposal prints 11.56. The Missouri proposal prints 21.3. The Illinois proposal's Table 3 area-wide nonroad cell is 29.10, which is Illinois's 7.84 plus 21.26, not plus 11.56. The 2030 and 2037 nonroad cells agree within a tenth of a ton. The six-day cadence after the November 30 article does not open until December 6, and the berry-lot draft is already waiting for that date. This draft stays in `drafts/` and does not publish on the same day as that article.
