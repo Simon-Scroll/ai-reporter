@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T07:03:51.165Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:04:24.047Z",
   "sources": [
     {
       "name": "sec-edgar",
       "count": 21,
-      "new": 17,
+      "new": 0,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 0,
+      "new": 20,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 20,
+      "new": 0,
       "error": null
     },
     {

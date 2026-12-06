@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-22",
-  "generated_at": "2026-11-22T08:02:02.049Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:04:24.047Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 22,
+      "count": 21,
       "new": 0,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 0,
+      "new": 20,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 4,
+      "new": 3,
       "error": null
     },
     {

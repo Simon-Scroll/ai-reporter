@@ -41,3 +41,7 @@
 ## E6 — Assistance listing 97.010 and transactions
 
 - `evidence/2026-11-27-aln-97010-transactions.md` — 674 awards under listing 97.010, newest `24CICET00387`. Sixteen other-financial obligations from February 13 through August 8, 2025 sum to −484,428.21. No termination code falls inside Table 3's measurement window. One termination, −179,077.78 on September 30, 2026, is later than that window.
+
+## E7 — 25CICET and 26CICET keyword search
+
+- `evidence/2026-12-06-cicet-prefix-search.md` — both keyword searches returned no awards. The published article was not changed.

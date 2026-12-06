@@ -21,9 +21,14 @@ claims:
     evidence: [E2]
   - id: C5
     type: fact
-    text: "The September 3, 2026 FDA-posted expansion prints the lot code 6040 01-6 for Great Value Organic Triple Berry Blend. That exact string does not appear in the October 2 lot list or in the event 100037 code fields read on December 1."
+    text: "FDA's outbreak investigation page, current update October 5, 2026, names Trader Joe's Organic Mixed Berry Blend 12-oz, lot code 6 051 01, best before February 20, 2028. That update does not name lot 6 031 01 for the Trader Joe's product. It says the outbreak was declared over on September 21, 2026, and that no new illnesses have been reported since the outbreak ended."
     status: supported
-    evidence: [E1, E2, E3]
+    evidence: [E4]
+  - id: C5-september-string
+    type: fact
+    text: "Withdrawn from the published piece on 2026-12-06. The September FDA page is a company announcement dated September 2 and an FDA post dated September 3. It prints lot 6040 01-6 and February 9, 2028 for Great Value Organic Triple Berry Blend. That string is not the Trader Joe's comparison. Enforcement row H-1380-2026 prints Lot 6 040 01-6 for a triple-berry product. July records already print 60401 and Lot 6040 01 for a blueberry lot, so the spacing difference was not treated as a separate finding."
+    status: withdrawn
+    evidence: [E3, E5]
   - id: C6
     type: fact
     text: "The October 2 announcement says the Trader Joe's product was shipped to select stores in 26 named states and the District of Columbia. Each event 100037 row says the distribution pattern is Nationwide."
@@ -31,6 +36,11 @@ claims:
     evidence: [E1, E2]
   - id: C7
     type: inference
-    text: "Withdrawn 2026-12-01 after skeptic review. The repeated quantity string does not by itself prove an unpublished case split or that summing the three rows triple-counts physical cases."
+    text: "Withdrawn 2026-12-01 after skeptic review. The repeated quantity string does not by itself prove an unpublished case split or that summing the three rows triple-counts physical cases. The published article uses C8 for the December 6 enforcement search. This id is not in the article."
     status: withdrawn
     evidence: [E2]
+  - id: C8
+    type: fact
+    text: "The openFDA responses retrieved on December 6 say to assume results are unvalidated, and the food-enforcement file's last_updated field is 2026-11-25. A code_info search for 6 051 returned no matches. A recalling-firm search returned five rows, and none of those code_info fields contains 6 051."
+    status: supported
+    evidence: [E2, E5]

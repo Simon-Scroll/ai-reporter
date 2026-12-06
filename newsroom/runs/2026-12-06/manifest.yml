@@ -1,0 +1,55 @@
+date: 2026-12-06
+mode: PUBLISH
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write investigations and ten parked at the start; berry draft due today
+ingest:
+  ran: true
+  result: December 6 horizon created; twenty new Federal Register items and three new committee reports; SEC, GAO, DOJ OIG, courts, and FDA enforcement had nothing new
+  horizon: newsroom/horizon/2026-12-06/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: continue
+    reason: cadence day; re-fetched both FDA records; lots still disagree; outbreak update agrees with the shopper notice; published after skeptic text fixes
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; do not publish on the berry day; PDFs not re-fetched; next check on or after December 12
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-014-dhs-grant-review
+    decision: remain_published
+    reason: 25CICET and 26CICET keyword searches returned no awards
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-014-dhs-grant-review
+research:
+  primary_documents:
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic
+    - https://api.fda.gov/food/enforcement.json?search=event_id:100037&limit=5
+    - https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-e-coli-o145h28-frozen-blueberries-july-2026
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-initiates-recall-frozen-greenwise-organic-iqf-blueberries-due
+    - https://api.fda.gov/food/enforcement.json?search=recalling_firm:%22Frutas+y+Hortalizas%22&limit=20
+    - https://api.fda.gov/food/enforcement.json?search=code_info:%226+051%22&limit=5
+    - https://api.usaspending.gov/api/v2/search/spending_by_award/
+  result: berry lot discrepancy confirmed and published; ozone draft held; no 25CICET or 26CICET award
+publication:
+  published: true
+  files:
+    - newsroom/published/trader-joes-berry-lot.md
+  reason: same UPC still carries two lots after a same-day search; cadence was six days; skeptic fixes applied
+validation:
+  run: true
+  result: npm run validate and npm run validate:all passed
+journal:
+  - newsroom/journal/2026-12-06.md
+desk_notes:
+  - newsroom/desk/2026-12-06-r1.md
+no_binaries_committed: true

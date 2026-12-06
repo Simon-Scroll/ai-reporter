@@ -1,9 +1,9 @@
 id: 2026-014-dhs-grant-review
 opened: 2026-09-18
-updated: 2026-11-27
+updated: 2026-12-06
 status: published
 mode: PUBLISH
-next_action: Wait for a new primary that shows a 25CICET or 26CICET award, or termination-coded deobligations that can be summed against the $2,342,498 figure. Do not repeat the 97.010 award rollup, the 22-award transaction pull, or the Citizenship keyword query without that new record.
+next_action: "Watch for a new primary that shows a 25CICET or 26CICET award, or termination-coded deobligations that can be summed against the $2,342,498 figure. On 2026-12-06 a USAspending keyword search for 25CICET and for 26CICET, DHS awarding agency, grant types 02, 03, 04, 05, F001, and F002, dates 2024-10-01 through 2026-12-06, returned no awards. Do not repeat that keyword search, the 97.010 award rollup, the 22-award transaction pull, or the Citizenship keyword query without a new record."
 hypothesis: "DHS's 2025 grant review left a reproducible gap between component-level termination accounting and the public award records used to audit it, while FEMA's 2026 rolling-termination process may repeat the same weakness without a documented lessons-learned control."
 series: null
 part: null
