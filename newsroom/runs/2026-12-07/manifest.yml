@@ -1,0 +1,56 @@
+date: 2026-12-07
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation held until December 12, and ten parked
+ingest:
+  ran: true
+  result: December 7 horizon created; one new court opinion; SEC, Federal Register, GAO, DOJ OIG, committee reports, and FDA enforcement had nothing new
+  horizon: newsroom/horizon/2026-12-07/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; cadence does not open until December 12; PDFs not re-fetched
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-016-section-889-information-gap
+    decision: remain_published
+    reason: RFO FAR Part 4 still has no public searchable purchase-card repository
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-016-section-889-information-gap
+research:
+  primary_documents:
+    - https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24792.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2024-12-06/pdf/2024-27834.pdf
+    - https://www.bls.gov/news.release/archives/cpi_11102026.htm
+    - https://www.bls.gov/news.release/archives/cpi_10242025.htm
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24735.pdf
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/07/2026-24735.txt
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24774.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2025-12-09/pdf/2025-22354.pdf
+    - https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_8k.htm
+    - https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_ex1001.htm
+    - https://www.sec.gov/Archives/edgar/data/1100682/000095010324017767/dp222024_8k.htm
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24773.pdf
+  result: royalty rates reproduce; credit amendment matches the 8-K; safety-zone years sit in one rule; no new investigation
+publication:
+  published: false
+  files: []
+  reason: ozone draft is inside the six-day cadence; tested comparisons did not clear the two-primary test
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-07.md
+desk_notes:
+  - newsroom/desk/2026-12-07-r1.md
+no_binaries_committed: true

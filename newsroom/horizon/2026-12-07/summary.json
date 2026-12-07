@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-23",
-  "generated_at": "2026-11-23T07:00:49.972Z",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:05:40.765Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 22,
+      "count": 21,
       "new": 0,
       "error": null
     },
@@ -35,7 +35,7 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 2,
+      "new": 1,
       "error": null
     },
     {

@@ -1,10 +1,10 @@
-# Horizon brief — 2026-12-06
+# Horizon brief — 2026-12-07
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 21 since 2026-12-05.
+0 new of 21 since 2026-12-06.
 
 - **8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer)**
   - when: 2026-12-04T17:28:59-05:00
@@ -56,59 +56,59 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Filed: 2026-12-04 AccNo: 0001193125-26-488538 Size: 152 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-20 new of 20 since 2026-12-05.
+0 new of 20 since 2026-12-06.
 
-- NEW · **Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports**
+- **Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two
   - Homeland Security Department, U.S. Customs and Border Protection — Rule — This document amends U.S. Customs and Border Protection (CBP) regulations by revising the list of user fee airports. This document amends CBP's regulations to reflect the designation of user fee status for the Waterbury-Oxford Airport in Oxford, Connecticut, and the termination of user fee status for the Greater Binghamton Airport in Johnson City, New York, and Ithaca Tompkins Regional Airport in Ithaca, New York.
-- NEW · **Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License**
+- **Cost of Living Adjustment to Royalty Rates for Webcaster Statutory License**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24792/cost-of-living-adjustment-to-royalty-rates-for-webcaster-statutory-license
   - Library of Congress, Copyright Royalty Board — Rule — The Copyright Royalty Judges ("Judges") announce cost of living adjustments ("COLAs") in the royalty rates that commercial and noncommercial noninteractive webcasters pay for eligible transmissions pursuant to the statutory licenses for the public performance of and for the making of ephemeral reproductions of sound recordings.
-- NEW · **Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities**
+- **Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24791/notice-of-proposals-to-engage-in-or-to-acquire-companies-engaged-in-permissible-nonbanking
   - Federal Reserve System — Notice
-- NEW · **Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company**
+- **Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24790/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company
   - Federal Reserve System — Notice
-- NEW · **Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Kansas**
+- **Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Kansas**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24789/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-kansas
   - Small Business Administration — Notice — This is notice of the Presidential declaration of a major disaster for Public Assistance Only for the state of KANSAS (FEMA-4958- DR), dated December 1, 2026. Incident: Severe Storms and Straight-line Winds.
-- NEW · **Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Washington**
+- **Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Washington**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24788/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-washington
   - Small Business Administration — Notice — This is notice of the Presidential declaration of a major disaster for Public Assistance only for the state of Washington (FEMA- 4959-DR), dated December 1, 2026. Incident: Wildfires.
-- NEW · **Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests**
+- **Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Request for Comment; Annual Motor Vehicle and Child Restraint Compliance Information Requests**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24787/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for
   - Transportation Department, National Highway Traffic Safety Administration — Notice — In compliance with the Paperwork Reduction Act of 1995 (PRA), this notice announces that the Information Collection Request (ICR) summarized below will be submitted to the Office of Management and Budget (OMB) for review and approval. The ICR describes the nature of the information collection and its expected burden. This document describes a collection of information for which NHTSA intends to seek OMB approval
-- NEW · **Sunshine Act Meetings**
+- **Sunshine Act Meetings**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24786/sunshine-act-meetings
   - Nuclear Regulatory Commission — Notice
-- NEW · **Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species**
+- **Endangered and Threatened Wildlife and Plants; Initiation of 5-Year Reviews of Seven Northeastern Species**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24785/endangered-and-threatened-wildlife-and-plants-initiation-of-5-year-reviews-of-seven-northeastern
   - Interior Department, Fish and Wildlife Service — Notice — We, the U.S. Fish and Wildlife Service, are initiating 5-year status reviews under the Endangered Species Act, as amended, for seven northeastern species. A 5-year status review is based on the best scientific and commercial data available at the time of the review. We ask the public to submit to us at any time any new information relevant to the status of any of the species listed in this notice or their habitats.
-- NEW · **Notice of Public Meeting of the West Virginia Advisory Committee to the U.S. Commission on Civil Rights**
+- **Notice of Public Meeting of the West Virginia Advisory Committee to the U.S. Commission on Civil Rights**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24784/notice-of-public-meeting-of-the-west-virginia-advisory-committee-to-the-us-commission-on-civil
   - Civil Rights Commission — Notice — Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the West Virginia Advisory Committee (Committee) to the U.S. Commission on Civil Rights will hold a public business meeting via Zoom. The purpose of the meeting will be for the Committee to discuss and consider topics of study. No final vote on a topic will be taken at this meeting, but
-- NEW · **Agency Information Collection Activity: Description of Materials**
+- **Agency Information Collection Activity: Description of Materials**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24782/agency-information-collection-activity-description-of-materials
   - Veterans Affairs Department — Notice — Veterans Benefits Administration (VBA), Department of Veterans Affairs (VA), is announcing an opportunity for public comment on the proposed collection of certain information by the agency. Under the Paperwork Reduction Act (PRA) of 1995, Federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension of a currently approved collection, and allow 60 days for public
-- NEW · **FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests**
+- **FFP Missouri 2, LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests**
   - when: 2026-12-07
   - url: https://www.federalregister.gov/documents/2026/12/07/2026-24781/ffp-missouri-2-llc-notice-of-request-for-extension-of-time-to-commence-and-complete-construction
   - Energy Department, Federal Energy Regulatory Commission — Notice
 
 ## gao
-0 new of 20 since 2026-12-05.
+0 new of 20 since 2026-12-06.
 
 - **Science & Tech Spotlight: Moon Mining**
   - when: Thu, 03 Dec 2026 07:30:06 -0500
@@ -172,7 +172,7 @@ Appropriate Medical Care**
   - What GAO Found Within the Department of Defense (DOD), the Office of the Under Secretary of Defense, Comptroller (Comptroller) leads financial and fraud risk management. However, GAO found limitations in management organizational structures and authority to provide long-term, department-wide leadership, affecting support for the warfighter and military readiness. Elements Needed for Successful Financial and Fraud Risk Management Financial management: In 2026, DOD embarked on a new financial
 
 ## doj-oig
-0 new of 10 since 2026-12-05.
+0 new of 10 since 2026-12-06.
 
 - **Audit of the Office of Justice Programs National Institute of Justice Research and Evaluation on Trafficking in Persons Program Grant Awarded to the Urban Institute, Washington, D.C.**
   - when: Wed, 02 Dec 2026 15:00:00 +0000
@@ -216,19 +216,19 @@ Appropriate Medical Care**
   - Top Management and Performance Challenges Facing the Department of Justice - 2026 @media only screen and (min-width: px) { { height: px; } } mbarnes Tue, 11/17/2026 - 10:01 Posted Date November 17, 2026 Component Bureau of Alcohol, Tobacco, Firearms and Explosives Drug Enforcement Administration Federal Bureau of Investigation Federal Bureau of Prisons Office of Community Oriented Policing Services Office of Justice Programs Office on Violence Against Women United States Marshals Service Other C
 
 ## govinfo-crpt
-3 new of 20 since 2026-12-05.
+0 new of 20 since 2026-12-06.
 
-- NEW · **S. Rept. 119-177 — AIR TRAFFIC SITUATIONAL AWARENESS ENHANCEMENT ACT**
+- **S. Rept. 119-177 — AIR TRAFFIC SITUATIONAL AWARENESS ENHANCEMENT ACT**
   - when: 2026-12-03
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt177
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt177/pdf/CRPT-119srpt177.pdf
   - Committee on Commerce, Science, and Transportation
-- NEW · **H. Rept. 119-897 — CONTEMPT REPORT RELATED TO THE CONDUCT OF BRANDON PHILLIPS**
+- **H. Rept. 119-897 — CONTEMPT REPORT RELATED TO THE CONDUCT OF BRANDON PHILLIPS**
   - when: 2026-11-24
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt897
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt897/pdf/CRPT-119hrpt897.pdf
   - Committee on Ethics
-- NEW · **H. Rept. 119-894 — AMERICAN RESERVE MODERNIZATION ACT OF 2026**
+- **H. Rept. 119-894 — AMERICAN RESERVE MODERNIZATION ACT OF 2026**
   - when: 2026-11-24
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt894
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt894/pdf/CRPT-119hrpt894.pdf
@@ -243,14 +243,6 @@ Appropriate Medical Care**
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt891
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt891/pdf/CRPT-119hrpt891.pdf
   - Committee on Financial Services
-- **S. Rept. 119-164**
-  - when: Sat, 21 Nov 2026 12:16:00 +0000
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt164
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt164/pdf/CRPT-119srpt164.pdf
-- **H. Rept. 119-842**
-  - when: Fri, 20 Nov 2026 16:33:01 +0000
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt842
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt842/pdf/CRPT-119hrpt842.pdf
 - **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
   - when: 2026-11-20
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt167
@@ -276,10 +268,24 @@ Appropriate Medical Care**
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt887
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt887/pdf/CRPT-119hrpt887.pdf
   - Committee on Education and Workforce
+- **H. Rept. 119-884 — DC REJECTING OPPRESSIVE AUTOMOTIVE DRIVING SURCHARGES ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt884
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt884/pdf/CRPT-119hrpt884.pdf
+  - Committee on Oversight and Government Reform
+- **H. Rept. 119-879 — LESS BUREAUCRACY, BETTER FAMILY ENGAGEMENT ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt879
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt879/pdf/CRPT-119hrpt879.pdf
+  - Committee on Education and Workforce
 
 ## courtlistener
-0 new of 20 since 2026-12-05.
+1 new of 20 since 2026-12-06.
 
+- NEW · **Griffn v. Federal Emergency Management Agency**
+  - when: 2026-12-06T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11279886/griffn-v-federal-emergency-management-agency/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA INEZ GRIFFN, Plaintiff, Civil Action No. 26-761 (RDM) v. FEDERAL EMERGENCY MANAGEMENT AGENCY, et al., Defendants. MEMORANDUM OPINION AND ORDER Proceeding pro se, Plaintiff Inez Griffn filed this suit on March 2, 2026, against the Federal Original document
 - **United States v. William George Moon**
   - when: 2026-12-04T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11239430/united-states-v-william-george-moon/
@@ -324,13 +330,9 @@ Appropriate Medical Care**
   - when: 2026-12-04T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11238975/in-re-the-application-of-amgen-inc-v/
   - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 25-2193 IN RE: THE APPLICATION OF AMGEN INC. AMGEN INC., Appellant _____________________________ On Appeal from the U.S. District Court, D. Del. Judge Christopher J. Burke, No. 1:24-cv-00059 Before: RESTREPO, BIBAS, AND PHIPPS, Circuit Judges Argued: Apr. 21, 2026; Filed: Dec. 4, 2026 ___ Original document
-- **United States v. Amaya-Zeron**
-  - when: 2026-12-04T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11239491/united-states-v-amaya-zeron/
-  - Case: 24-20508 Document: 93-1 Page: 1 Date Filed: 12/04/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 24-20508 December 4, 2026 Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-05.
+0 new of 22 since 2026-12-06.
 
 - **[DRUG Class II] Advanced Cosmetic Research Laboratories, Inc. — D-0184-2027**
   - when: 2026-11-25

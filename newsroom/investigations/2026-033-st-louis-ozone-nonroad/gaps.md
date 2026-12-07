@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-07 decision
+
+**Continue, hold.** The berry-lot article is already published. This draft does not publish today. The two Federal Register PDFs were not fetched. The next check is on or after December 12.
+
 ## 2026-12-06 decision
 
 **Continue, hold.** The berry-lot article publishes today. This draft does not. The two Federal Register PDFs were not fetched. The next check is on or after December 12.
