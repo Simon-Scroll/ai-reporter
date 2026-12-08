@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The FDA-posted Once Upon a Farm announcement, company date October 30, 2026 and FDA publish date November 2, 2026, says the recall covers all lots and varieties. It lists Tractor Wheels UPCs including 810003512925 and does not contain 810003512949. It says three choking complaints were reported to FDA and that no injuries have been reported."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "openFDA recall H-0254-2027, event 100264, Class I, reports UPC 810003512949 with 859 cases of 48 bars, alongside UPC 810003512925 with 73,036 cases of 30 bars. The response says results are unvalidated. last_updated is 2026-12-02."
+    status: supported
+    evidence: [E2]
+  - id: C3
+    type: fact
+    text: "Event 100264 has eight rows. The UPCs on the other seven rows match codes printed on the announcement. 810003512949 does not."
+    status: supported
+    evidence: [E3]
+  - id: C4
+    type: inference
+    text: "859 times 48 is 41,232. 73,036 times 30 is 2,191,080."
+    status: supported
+    evidence: [E2]
+  - id: C5
+    type: fact
+    text: "FDA's November 3, 2026 advisory describes several reports of complete airway obstruction and hospital observation. It does not print a UPC and does not say that no injuries have been reported."
+    status: supported
+    evidence: [E4]
+  - id: C6
+    type: fact
+    text: "The announcement says distribution was nationwide, including Puerto Rico. Each event 100264 row lists 45 states and Puerto Rico and does not name Alaska, New Mexico, North Dakota, West Virginia, Wyoming, or the District of Columbia."
+    status: supported
+    evidence: [E1, E3]
+  - id: C7
+    type: fact
+    text: "The announcement says expired products are included and prints unexpired dates of October 30, 2026 to August 26, 2027. The enforcement code line prints that window. The advisory says all lot codes and expiration dates up to August 26, 2027."
+    status: supported
+    evidence: [E1, E2, E4]

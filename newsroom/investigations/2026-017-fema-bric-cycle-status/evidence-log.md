@@ -80,6 +80,29 @@
 - Excerpt: The listing remains archived, shows “Expected awards” as “$--,” and displays no current-cycle selection or award result.
 - Boundary: The public listing cannot establish whether FEMA took an action inside FEMA GO that is not reflected there.
 
+## E14 — FEMA BRIC program page and OpenFEMA refresh, December 8
+
+- URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+- Retrieved: 2026-12-08
+- SHA-256: 127f3b81eadc7066d73d75a7a71ea44c3187e656169dc7a8b78ad39e7163035d
+- Locator: “Fiscal Years 2024/2025 Funding Opportunity: Application Period Closed”; page last updated September 3, 2026.
+- Excerpt: FEMA says the July 23, 2026 deadline has passed, the agency is “currently reviewing submissions against program requirements and evaluation criteria,” and selections will be announced after the review process is complete. The page says $1 billion was available for the cycle.
+- Boundary: The page still supplies no selection list, award date, or record-level status history.
+
+- URL: https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+- Retrieved: 2026-12-08
+- SHA-256: 9585cf149a327a4be43801489cbff9d6f5c2e317083873d698b6cfaf3bfc0917
+- Locator: dataset metadata, Version 2, Last Data Refresh 12-07-2026; page last updated December 7, 2026.
+- Excerpt: The metadata page now lists a last data refresh of December 7, 2026. The November 29 capture listed November 28, 2026.
+- Boundary: A later refresh date is not itself a change in the current-cycle status count.
+
+- URL: https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+- Retrieved: 2026-12-08
+- SHA-256: 7bee874fc942500637761674c02113c1913c96c30da963ceabd784a97d7a5545
+- Locator: response metadata rundate 2026-12-08T07:07:03.487Z; 1,051 returned rows.
+- Excerpt: Fiscal year 2024 has 97 rows and fiscal year 2025 has 954. All 1,051 have status Submitted to FEMA. selectionStatus is empty on every row.
+- Boundary: This repeats the November 29 status count after a new refresh date. It does not show a selection, an award, or a status change. The response was not committed.
+
 ## E13 — FEMA BRIC program page and OpenFEMA refresh, November 29
 
 - URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities

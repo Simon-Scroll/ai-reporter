@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-08 decision
+
+**Continue, hold.** The comparison is already written. The berry-lot article published on December 6. Do not publish this draft before December 12, and do not re-fetch the two Federal Register PDFs today.
+
 ## 2026-12-07 decision
 
 **Continue, hold.** The berry-lot article is already published. This draft does not publish today. The two Federal Register PDFs were not fetched. The next check is on or after December 12.

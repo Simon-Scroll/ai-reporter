@@ -1,0 +1,11 @@
+id: 2026-035-tractor-wheels-upc
+opened: 2026-12-08
+updated: 2026-12-08
+status: ready-to-write
+mode: WRITE
+next_action: "Hold the draft. The St. Louis ozone draft is first for 2026-12-12. Do not publish this draft on that day. After the ozone article publishes, or if that draft is killed, the earliest date for this draft is six days after the berry-lot article only if ozone does not publish; if ozone publishes on December 12, hold this draft until 2026-12-18. Before publication, re-fetch the company announcement and recall H-0254-2027. Publish only if UPC 810003512949 and 859 cases of 48 bars are still on H-0254-2027 and that UPC is still absent from the announcement's identification list. If the announcement adds 810003512949, or the enforcement row drops it, kill the draft."
+hypothesis: "The FDA-posted Once Upon a Farm Tractor Wheels announcement and openFDA recall H-0254-2027 do not name the same variety-pack UPC for the October 30, 2026 Class I recall."
+last_decision: continue
+series: null
+part: null
+consecutive_continue_without_new_primary: 0

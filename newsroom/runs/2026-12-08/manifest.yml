@@ -1,0 +1,56 @@
+date: 2026-12-08
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one ready-to-write investigation held until December 12, and ten parked
+ingest:
+  ran: true
+  result: December 8 horizon created; 14 new SEC items, 2 new GAO reports, 8 new committee reports, 20 new opinions, 16 new FDA rows
+  horizon: newsroom/horizon/2026-12-08/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; cadence does not open until December 12; PDFs not re-fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: same-object test passed for UPC 810003512949; draft written and held behind the ozone date
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+  - id: 2026-017-fema-bric-cycle-status
+    decision: remain_published
+    reason: December 7 refresh left the FY2024-25 count at 1,051, all Submitted to FEMA
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-017-fema-bric-cycle-status
+research:
+  primary_documents:
+    - https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+    - https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+    - https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+    - https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136.txt
+    - https://www.sec.gov/Archives/edgar/data/915913/000091591326000129/alb-20260930.htm
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due
+    - https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0254-2027%22&limit=1
+    - https://api.fda.gov/food/enforcement.json?search=event_id:100264&limit=20
+    - https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-buy-or-serve-once-upon-farm-tractor-wheels-organic-toddler-soft-baked-bars
+  result: BRIC count unchanged; Kemerton charge range matches across the 8-K and the press release; Tractor Wheels UPC gap drafted and held
+publication:
+  published: false
+  files: []
+  reason: ozone draft is inside the six-day cadence and is first in line; Tractor Wheels draft is held behind it
+validation:
+  run: true
+  result: npm run validate on the Tractor Wheels draft passed; npm run validate:all passed
+journal:
+  - newsroom/journal/2026-12-08.md
+desk_notes:
+  - newsroom/desk/2026-12-08-r1.md
+no_binaries_committed: true
