@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-09 decision
+
+**Continue, hold.** The comparison is already written. It does not publish today, and it does not publish on the ozone day. If the ozone article publishes on December 15, the earliest date for this draft is December 21. If the ozone draft is killed on December 15, this check may be done on or after December 15. The announcement and the enforcement row were not fetched today.
+
 ## Skeptic, 2026-12-08
 
 A fresh subagent on claude-sonnet-5-5-medium re-fetched the announcement, H-0254-2027, and the advisory. The UPC absence, the 859-case quantity, and the arithmetic survived. The headline was rewritten so it does not say the cases are missing from the recall. The harm comparison was removed from the View. The company sentence and the advisory description stay in "What this does not prove" as different descriptions, not the finding. Response-byte hashes of the HTML pages changed between fetches. The extracted announcement text did not. The draft stays held.

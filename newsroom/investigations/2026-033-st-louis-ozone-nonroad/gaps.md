@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-09 decision
+
+**Continue, hold.** The comparison is already written. A series part on the Pearl Harbor dry-dock order publishes today. This draft is not a series follow-up, so the six-day count runs from December 9. On or after December 15, re-fetch both Federal Register PDFs and publish only if 11.56 and 21.3 are still the 2023 Missouri nonroad nitrogen-oxide cells. The PDFs were not fetched today.
+
 ## 2026-12-08 decision
 
 **Continue, hold.** The comparison is already written. The berry-lot article published on December 6. Do not publish this draft before December 12, and do not re-fetch the two Federal Register PDFs today.

@@ -1,5 +1,11 @@
 # Gaps
 
+## Decision — 2026-12-09
+
+Published series part 2. FPDS modification P00040, signed August 16, 2026, is the first of 44 modifications to set both completion dates to December 30, 2028, and it adds $180,000,000. The OICC page retrieved the same day still says September 2027. The first draft treated the page sentence and the USAspending end date as the same schedule. A skeptic rejected that join until the FPDS fields showed the date change on P00040. The published piece uses those fields. It does not treat the page's award price as the current contract value, and it does not treat the August modifications as a December event.
+
+H.R. 8800 is still received in the Senate. No series claim is made about authorization.
+
 ## Decision — 2026-10-06
 
 Continue and publish the labeled comparison. The fresh Congress.gov and NAVFAC checks found no enacted FY2027 authorization or completed directed report. NAVFAC's current PEO IE page adds a $6.3 billion ongoing-work figure and describes cost, schedule, and risk governance, but does not reconcile that figure to the FY2027 $1.8 billion headline, six construction lines, O&M equipment activity, or project-level execution measures. The same-object comparison remains bounded and reproducible; it is a traceability gap, not evidence of an overrun, delay, waste, or misconduct.

@@ -1,0 +1,55 @@
+date: 2026-12-09
+mode: PUBLISH
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held, ten parked, SIOP watch due
+ingest:
+  ran: true
+  result: December 9 horizon created; 21 new SEC items, 20 new Federal Register items, 4 new GAO products, 2 new DOJ OIG summaries, 6 new committee reports, 17 new opinions; FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-09/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest publish date moved to December 15 because a series article published today
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-018-navy-siop-cost-oversight
+    decision: continue
+    reason: weekly watch found the P-209 completion date changed on FPDS modification P00040; series part 2 published
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-018-navy-siop-cost-oversight
+research:
+  primary_documents:
+    - https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml
+    - https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml
+    - https://api.usaspending.gov/api/v2/awards/CONT_AWD_N6274223F4007_9700_N6274222D1311_9700/
+    - https://api.usaspending.gov/api/v2/transactions/
+    - https://www.fpds.gov/ezsearch/FEEDS/ATOM?s=FPDS&FEEDNAME=PUBLIC&VERSION=1.5.3&q=PIID:%22N6274223F4007%22&start=0
+    - https://pacific.navfac.navy.mil/Facilities-Engineering-Commands/OICC-Pearl-Harbor-Naval-Shipyard/
+    - https://www.gao.gov/assets/gao-27-109168.pdf
+  result: P00040 adds $180,000,000 and sets the completion date at December 30, 2028; the project page still says September 2027
+publication:
+  published: true
+  files:
+    - newsroom/published/pearl-harbor-dry-dock-december-2028.md
+  reason: series part 2; same-object completion date on task order N62742-23-F-4007; skeptic recommended publish after the FPDS fields and two citation fixes
+validation:
+  run: true
+  result: npm run validate and npm run validate:all passed
+journal:
+  - newsroom/journal/2026-12-09.md
+desk_notes:
+  - newsroom/desk/2026-12-09-r1.md
+no_binaries_committed: true

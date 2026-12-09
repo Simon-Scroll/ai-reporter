@@ -8,6 +8,8 @@ status: published
 finding_type: discrepancy
 language: en
 investigation_id: 2026-018-navy-siop-cost-oversight
+series: navy-siop
+series_part: 1
 claims:
   - id: C1
     text: "The Navy's FY2027 budget lists six named SIOP construction lines, including $507 million for Dry Dock 3 Replacement at Joint Base Pearl Harbor-Hickam, and those six lines total $1.256 billion by desk calculation."

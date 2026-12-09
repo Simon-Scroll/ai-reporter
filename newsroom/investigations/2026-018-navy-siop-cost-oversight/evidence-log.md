@@ -39,3 +39,8 @@ The fresh Congress.gov and NAVFAC checks found no enacted FY2027 authorization o
 ## 2026-11-30
 
 - `evidence/2026-11-30-siop-watch.md` — H.R. 8800 is still received in the Senate, S. 4784 is still at a July 27 motion to proceed, and the P-209 obligation is still $3,071,394,028.15.
+- `evidence/2026-12-09-usaspending-p209.md` — the December 9 award file reports $3,251,525,628.15 obligated, a base-and-all-options value of $3,478,562,928.15, and performance through December 30, 2028.
+- `evidence/2026-12-09-usaspending-p209-transactions.md` — P00040 obligates $180,000,000 on August 16, P00041 obligates $131,600 on August 19, and the 44 action obligations sum to the December 9 total.
+- `evidence/2026-12-09-fpds-p209.md` — modification 0 records $2,839,880,250.00 and September 30, 2027. P00040 is the first modification to set both completion dates to December 30, 2028, and it adds $180,000,000.
+- `evidence/2026-12-09-navfac-p209.md` — the project page still says the task order was awarded at $2,839,880,250 and that work is expected to be completed by September 2027.
+- `evidence/2026-12-09-hr8800-status.md` — H.R. 8800 is still received in the Senate. The status-file hash matches November 30.
