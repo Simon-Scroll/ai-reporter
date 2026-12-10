@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:05:03.222Z",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:05:07.191Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 22,
-      "new": 21,
+      "count": 23,
+      "new": 16,
       "error": null
     },
     {
@@ -17,7 +17,7 @@
     {
       "name": "gao",
       "count": 20,
-      "new": 4,
+      "new": 7,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 6,
+      "new": 0,
       "error": null
     },
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 17,
+      "new": 16,
       "error": null
     },
     {

@@ -1,0 +1,59 @@
+date: 2026-12-10
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held until December 15, ten parked, American Resources watch due
+ingest:
+  ran: true
+  result: December 10 horizon created; 16 new SEC items, 20 new Federal Register items, 7 new GAO products, 2 new DOJ OIG summaries, 16 new opinions; committee reports and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-10/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest date remains December 15; PDFs not fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-031-american-resources-cash-bridge
+    decision: remain_published
+    reason: December 4 Form 10-Q does not reprint Note 15 Section B; the accrued-expenses figure did not move
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-031-american-resources-cash-bridge
+research:
+  primary_documents:
+    - https://data.sec.gov/submissions/CIK0001590715.json
+    - https://www.sec.gov/Archives/edgar/data/1590715/000147793226007420/0001477932-26-007420.txt
+    - https://www.sec.gov/Archives/edgar/data/2143673/000149315226056011/0001493152-26-056011.txt
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25146.txt
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/C1-2026-24246.txt
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25135.txt
+    - https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202510&RIN=0938-AV87
+    - https://www.govinfo.gov/content/pkg/FR-2025-12-19/pdf/2025-23465.pdf
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25165.txt
+    - https://www.bls.gov/news.release/archives/cpi_05122026.htm
+    - https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/0001836875-26-000100.txt
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25157.txt
+  result: the American Resources column did not reappear; the threshold percents match the May 12 CPI release; the Medicare extension date sits inside the agenda dates; no second primary supported a new article
+publication:
+  published: false
+  files: []
+  reason: no same-object discrepancy across two primaries; ozone draft remains held until December 15
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-10.md
+desk_notes:
+  - newsroom/desk/2026-12-10-r1.md
+no_binaries_committed: true

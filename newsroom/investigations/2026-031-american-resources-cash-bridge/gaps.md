@@ -21,3 +21,7 @@ The published text now says the November 24 balance sheet already printed (173,8
 ## Still open
 
 A later filing could revise Section B again. That would be a new comparison, not a rewrite of this one.
+
+## 2026-12-10 watch
+
+The submissions list has one accession newer than November 30: Form 10-Q `0001477932-26-007420`, filed December 4, 2026, for the quarter ended June 30, 2026. It does not print 173,851, 253,547, or 79,696. Its Note 15 is subsequent events, including a special dividend, not the 2024 cash-flow adjustment column. The published figure did not move. No series part.
