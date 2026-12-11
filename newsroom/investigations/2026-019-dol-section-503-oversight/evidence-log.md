@@ -28,3 +28,7 @@ The direct DOL page requests returned HTTP 403 from this environment; the offici
 - Federal Register API, term "OFCCP", publication date on or after 2026-11-01: one document, the November 6, 2026 apprenticeship rule, document number 2026-22680. Not a Section 503 certification record.
 - Federal Register API, agency labor-department, publication date on or after 2026-11-15: no OFCCP implementation notice in the first page of results.
 - `https://www.dol.gov/newsroom/releases` returned HTTP 403. The OFCCP homepage, portal, complaint page, FAQ, compliance-assistance page, GAO report, and final rule were not retrieved again.
+
+## 2026-12-11
+
+- Federal Register API, term "Section 503 OFCCP", publication date on or after 2026-12-02: count 0. sha256 `da2496c18d4b62d9e450f89d05b53b94407df32e3812c6a8ebbc76e18afd5d37`. No Section 503 implementation record. The published finding is unchanged. The OFCCP homepage, portal, complaint page, FAQ, compliance-assistance page, GAO report, and final rule were not retrieved again.

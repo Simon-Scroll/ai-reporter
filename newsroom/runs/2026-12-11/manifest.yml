@@ -1,0 +1,64 @@
+date: 2026-12-11
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held until December 15, ten parked, Section 503 watch due
+ingest:
+  ran: true
+  result: December 11 horizon created; 13 new SEC items, 4 new GAO products, 16 new opinions; Federal Register, DOJ OIG, committee reports, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-11/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest date remains December 15; PDFs not fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-019-dol-section-503-oversight
+    decision: remain_published
+    reason: Federal Register search for Section 503 OFCCP since December 2 returned count 0
+  - id: 2026-010-dod-igsa-savings-verification
+    decision: remain_parked
+    reason: exact-phrase Federal Register search for intergovernmental support agreement since January 1 2026 returned count 0
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-019-dol-section-503-oversight
+  - 2026-010-dod-igsa-savings-verification
+research:
+  primary_documents:
+    - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26715
+    - https://www.sec.gov/files/litigation/litreleases/2026/judg26715.pdf
+    - https://www.sec.gov/Archives/edgar/data/1463208/000149315226056243/0001493152-26-056243.txt
+    - https://www.sec.gov/Archives/edgar/data/1450704/000182912626013362/0001829126-26-013362.txt
+    - https://www.sec.gov/Archives/edgar/data/1820302/000162828026078453/0001628280-26-078453.txt
+    - https://www.sec.gov/Archives/edgar/data/1083743/000149315226056244/0001493152-26-056244.txt
+    - https://www.sec.gov/Archives/edgar/data/1591890/000149315226056236/0001493152-26-056236.txt
+    - https://www.gao.gov/assets/gao-27-108862.pdf
+    - https://nsf-gov-resources.nsf.gov/files/FY-2027-NSF-Budget-Request-to-Congress.pdf
+    - https://www.gao.gov/assets/gao-27-108620.pdf
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/10/2026-25161.txt
+    - https://www.bls.gov/news.release/archives/cpi_10142026.htm
+    - https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=1997&endyear=1997
+  result: the new filings and the two GAO dollar tables reproduced their printed figures; the Section 503 and IGSA searches were empty; no second primary supported a new article
+publication:
+  published: false
+  files: []
+  reason: no same-object discrepancy across two primaries that the first document did not already state; ozone draft remains held until December 15
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-11.md
+desk_notes:
+  - newsroom/desk/2026-12-11-r1.md
+no_binaries_committed: true

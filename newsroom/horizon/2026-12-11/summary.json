@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T07:01:19.690Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:04:38.422Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 23,
-      "new": 0,
+      "count": 22,
+      "new": 13,
       "error": null
     },
     {
@@ -17,7 +17,7 @@
     {
       "name": "gao",
       "count": 20,
-      "new": 0,
+      "new": 4,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 1,
+      "new": 16,
       "error": null
     },
     {

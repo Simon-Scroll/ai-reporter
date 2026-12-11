@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-11 decision
+
+**Continue, hold.** The comparison is already written. Today is December 11. The earliest date is still December 15. The two Federal Register PDFs were not fetched.
+
 ## 2026-12-10 decision
 
 **Continue, hold.** The comparison is already written. Today is December 10. The earliest date is still December 15. The two Federal Register PDFs were not fetched.
