@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-12 decision
+
+**Continue, hold.** The comparison is already written. It does not publish today, and it does not publish on the ozone day. If the ozone article publishes on December 15, the earliest date for this draft is December 21. Today's FDA enforcement list had nothing new. The announcement and the enforcement row were not fetched.
+
 ## 2026-12-11 decision
 
 **Continue, hold.** The comparison is already written. It does not publish today, and it does not publish on the ozone day. If the ozone article publishes on December 15, the earliest date for this draft is December 21. The announcement and the enforcement row were not fetched.

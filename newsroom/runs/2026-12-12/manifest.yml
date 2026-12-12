@@ -1,0 +1,58 @@
+date: 2026-12-12
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held until December 15, ten parked, coal-grant watch due
+ingest:
+  ran: true
+  result: December 12 horizon created; 13 new SEC items, 20 new Federal Register items, 5 new GAO products, 18 new opinions; DOJ OIG, committee reports, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-12/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest date remains December 15; PDFs not fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-028-coal-reclamation-grant-gap
+    decision: remain_published
+    reason: grants page still links the FY2026 Title V table; Federal Register search for OSMRE since December 3 returned count 0
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-028-coal-reclamation-grant-gap
+research:
+  primary_documents:
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25257.txt
+    - https://www.govinfo.gov/content/pkg/USCODE-2025-title8/pdf/USCODE-2025-title8-chap12-subchapII-partII-sec1184.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25273.pdf
+    - https://www.federalregister.gov/documents/full_text/text/2024/11/12/2024-25486.txt
+    - https://www.govinfo.gov/content/pkg/FR-2023-01-12/pdf/2023-00381.pdf
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25266.txt
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/11/2026-25282.txt
+    - https://www.gao.gov/assets/gao-27-108666.pdf
+    - https://www.sec.gov/Archives/edgar/data/2016221/000121390026129013/0001213900-26-129013.txt
+    - https://www.gao.gov/assets/gao-27-900726.pdf
+    - https://www.osmre.gov/resources/grants-resources
+  result: the H-2B allocations add to 64,716; the dialysis per-session figure is the Medicare base times the stated factors; the coal Title V link is unchanged; no new investigation opened
+publication:
+  published: false
+  files: []
+  reason: no same-object discrepancy that the citing rule's operative text does not already resolve; ozone draft remains held until December 15
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-12.md
+desk_notes:
+  - newsroom/desk/2026-12-12-r1.md
+no_binaries_committed: true

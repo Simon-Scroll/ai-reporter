@@ -13,5 +13,6 @@
 | E9 | https://www.osmre.gov/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf | 2026-11-13 | totals row and footnotes 1–2 | FY2026: $80,411,307 regional recommendation; $63,700,000 final distribution; OSMRE says the final amount is authorized by Pub. L. 119-74. |
 | E10 | https://www.osmre.gov/sites/default/files/pdfs/5-100.pdf | 2026-11-13 | pp. H-1–H-2, sections 5-100-20 and 5-100-40 | OSMRE's program purpose and caveat that a distribution designates funds but does not itself award or provide them; available funds may be distributed equitably when insufficient for total needs. |
 | E11 | https://www.osmre.gov/resources/grants-resources | 2026-12-02 | Regulatory Grant Funds, 2026 link | The 2026 Title V link is still the FY2026 regulatory distribution table used in the published comparison. No FY2027 Title V table is linked. |
+| E12 | https://www.osmre.gov/resources/grants-resources | 2026-12-12 | Regulatory Grant Funds, 2026 link | The 2026 Title V link is unchanged. No FY2027 Title V table is linked. A Federal Register search for OSMRE on or after 2026-12-03 returned count 0. |
 
 No PDF or zip is stored in the repository. Only URLs, retrieval dates, locators, hashes where applicable, and short excerpts are retained in evidence records.

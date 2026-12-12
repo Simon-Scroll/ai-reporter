@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-12 watch
+
+**Remain published. No series part.** The grants-page HTML hash changed, and the 2026 Title V link did not. It is still `/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf`. No FY2027 Title V table is linked. A Federal Register search for OSMRE published on or after December 3, 2026 returned count 0. The six distribution tables were not re-fetched.
+
 ## 2026-12-02 watch
 
 **Remain published. No series part.** The grants page still links the FY2026 Title V regulatory distribution table at `/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf`, the file used in the published comparison. No FY2027 Title V table is linked. The FY2026 AML fee-based file and the FY2026 IIJA AML file are on the same page and are different programs. They were not used to retest the Title V recommendation-to-distribution comparison.
