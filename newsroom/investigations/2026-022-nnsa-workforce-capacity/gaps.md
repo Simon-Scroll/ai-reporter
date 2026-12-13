@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-13 watch
+
+The NNSA budget page, last updated March 5, 2026, still points at recent budget proposals and does not link an FY2028 book. The FY2027 congressional overview, 79 pages, states a federal staff of 1,992 FTEs for the FY2027 request on PDF page 13. That is the request figure already in the Federal Salaries and Expenses volume. The overview text does not contain 1,995 or 1,967, and it does not explain the FY2025 enacted restatement. A Federal Register search for "NNSA Federal Salaries and Expenses" published on or after December 4, 2026 returned count 0. The two FSE volumes were not fetched again. No series part.
+
 - The apparent 248-position difference is a subtraction of a FY2026 budgeted/requested FTE level from a Q2 FY2026 actual employee count; the documents do not establish that the numbers are measured on the same date or accounting basis.
 - The FY2026 request includes 38 Savannah River Operations Office FTEs transferred from DOE Environmental Management. The GAO product page does not state in its public summary whether the 1,755 actual count includes the same transferred workforce.
 - The request is a budgeted staffing level, not proof that NNSA was required to employ 2,003 people or that every vacant position impaired a mission.

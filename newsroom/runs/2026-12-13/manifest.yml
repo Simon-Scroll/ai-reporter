@@ -1,0 +1,58 @@
+date: 2026-12-13
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held until December 15, ten parked, NNSA staffing watch due
+ingest:
+  ran: true
+  result: December 13 horizon created; 20 new Federal Register items, 1 new committee report, 2 new opinions; SEC, GAO, DOJ OIG, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-13/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest date remains December 15; PDFs not fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-022-nnsa-workforce-capacity
+    decision: remain_published
+    reason: FY2027 overview repeats the 1,992 request; no FY2025 restatement note; Federal Register search since December 4 returned count 0
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: RL32418 version 295 is still the January 26, 2026 edition; maintenance table ends at FY2024
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no other reopen record
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-022-nnsa-workforce-capacity
+  - 2026-005-navy-submarine-maintenance
+research:
+  primary_documents:
+    - https://www.energy.gov/nnsa/budget
+    - https://www.energy.gov/documents/doe-fy-2027-volume-1-nnsa-overview
+    - https://www.congress.gov/crs_external_products/RL/PDF/RL32418/RL32418.295.pdf
+    - https://docs.fcc.gov/public/attachments/DA-26-1311A1.pdf
+    - https://storage.courtlistener.com/recap/gov.uscourts.paed.654506/gov.uscourts.paed.654506.15.0.pdf
+    - https://www.ussc.gov/guidelines/amendment/838
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/14/2026-25387.txt
+  result: the NNSA overview does not restate the FY2025 enacted FTEs; the submarine PDF is still the January 26 edition; the sentencing loss is 60 percent of the paid amount and the guideline points match the November 1 table; the mortgage present values match the unrounded annual sum; no new investigation opened
+publication:
+  published: false
+  files: []
+  reason: no same-object discrepancy that the citing document does not already resolve; ozone draft remains held until December 15
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-13.md
+desk_notes:
+  - newsroom/desk/2026-12-13-r1.md
+no_binaries_committed: true

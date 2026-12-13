@@ -1,5 +1,6 @@
 {
   "courtlistener": [
+    "https://www.courtlistener.com/opinion/11434638/dc-preservation-league-v-department-of-interior/",
     "https://www.courtlistener.com/opinion/11432908/sanchez-v-bonta/",
     "https://www.courtlistener.com/opinion/11433003/rafael-pons-puig-v-director-texas-service-center-us-citizenship-and/",
     "https://www.courtlistener.com/opinion/11432857/united-states-v-alan-lagunas/",
@@ -13,6 +14,7 @@
     "https://www.courtlistener.com/opinion/11432962/united-states-v-houze/",
     "https://www.courtlistener.com/opinion/11432924/rutherford-v-clements/",
     "https://www.courtlistener.com/opinion/11432768/california-department-of-motor-vehicles-v-dot/",
+    "https://www.courtlistener.com/opinion/11433178/doe-v-department-of-the-navy/",
     "https://www.courtlistener.com/opinion/11432907/state-of-arizona-v-united-states-internal-revenue-service/",
     "https://www.courtlistener.com/opinion/11432767/mark-kelly-v-pete-hegseth/",
     "https://www.courtlistener.com/opinion/11432695/shabaka-fletcher-v-verida-inc/",
@@ -417,6 +419,26 @@
     "https://www.courtlistener.com/opinion/11066429/roundtree-v-roanoke-city-dept-of-social-services/"
   ],
   "federal-register": [
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25405/sunshine-act-meetings",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25402/sunshine-act-meeting-notice",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25399/notice-of-suspension-and-initiation-of-debarment-proceeding",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25389/proposed-data-collection-submitted-for-public-comment-and-recommendations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25388/agency-forms-undergoing-paperwork-reduction-act-review",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25386/notice-of-determinations-culturally-significant-object-being-imported-for-exhibition-determinations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25384/nebraska-kansas-and-colorado-railway-llc-acquisition-exemption-bnsf-railway-company",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25383/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25382/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25381/notice-of-determinations-culturally-significant-objects-being-imported-for-exhibition-determinations",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25380/crescent-capital-bdc-inc-et-al",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25379/office-of-the-secretary-cancellation-of-meeting",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25377/privacy-act-of-1974-system-of-records",
+    "https://www.federalregister.gov/documents/2026/12/14/2026-25376/meeting-of-the-advisory-committee-meeting",
     "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
     "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
     "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
@@ -924,6 +946,7 @@
     "https://www.gao.gov/products/gao-27-108431"
   ],
   "govinfo-crpt": [
+    "https://www.govinfo.gov/app/details/CRPT-119srpt179",
     "https://www.govinfo.gov/app/details/CRPT-119srpt178",
     "https://www.govinfo.gov/app/details/CRPT-119srpt180",
     "https://www.govinfo.gov/app/details/CRPT-119srpt176",

@@ -91,3 +91,30 @@
 - Locator: the year list and “This was last updated June 11, 2026.”
 - Captured excerpt: The list begins with FY2027 Budget and ends with FY2015 Budget. No FY2028 budget is linked.
 - Why it matters: Confirms the documents page is not hiding a newer budget year. No series part.
+
+## E13 — FY2027 NNSA overview, December 13 watch
+
+- URL: https://www.energy.gov/documents/doe-fy-2027-volume-1-nnsa-overview
+- Retrieved: 2026-12-13
+- sha256: 1a92a580bb1bc16168972eef80a7e4f2528d132967de336fd39732fd7e5e8515
+- Locator: PDF page 13, "NNSA Federal Salaries and Expenses."
+- Captured excerpt: "The FY 2027 Request is for a federal staff of 1,992 FTEs." The 79-page text does not contain 1,995 or 1,967.
+- Why it matters: A volume other than the two FSE books. It repeats the FY2027 request count and does not explain the FY2025 enacted restatement. No series part.
+
+## E14 — NNSA budget page, December 13 watch
+
+- URL: https://www.energy.gov/nnsa/budget
+- Retrieved: 2026-12-13
+- sha256: 458fa44a4bbaf7868ee90ee72c41bce6bd38ba2bc6ab1e0cbe65163d6ded6123
+- Locator: "Recent Budget Proposals" and "This was last updated March 5, 2026."
+- Captured excerpt: The page points to recent budget proposals. It does not link an FY2028 book.
+- Why it matters: A page not fetched on December 3. No later justification.
+
+## E15 — Federal Register search, December 13 watch
+
+- URL: https://www.federalregister.gov/api/v1/documents.json?conditions[term]=NNSA+Federal+Salaries+and+Expenses&conditions[publication_date][gte]=2026-12-04
+- Retrieved: 2026-12-13
+- sha256: c671928f1591792ed8d8d4328ecdff0ba5159c7aa7df13eca066472f93a81b3d
+- Locator: count
+- Captured excerpt: count 0.
+- Why it matters: No gazette note explaining the FY2025 enacted FTE restatement.

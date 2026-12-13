@@ -1,9 +1,9 @@
 id: 2026-005-navy-submarine-maintenance
 opened: 2026-08-30
-updated: 2026-11-17
+updated: 2026-12-13
 status: parked
 mode: PARK
-next_action: Reopen only when a new public Navy or NAVSEA fleet-level execution record supplies a dated SSN maintenance-or-awaiting-maintenance count or stable denominator.
+next_action: Reopen only when a new public Navy or NAVSEA fleet-level execution record supplies a dated SSN maintenance-or-awaiting-maintenance count or stable denominator. Do not repeat the December 13 retrieval of RL32418 version 295, which is still the January 26, 2026 edition, or the product-page request that returned HTTP 403.
 hypothesis: "The Navy's FY2026 maintenance funding and shipyard-capacity response may not yet demonstrate recovery of the attack-submarine maintenance backlog against its stated 20% maintenance benchmark."
 series: null
 part: null

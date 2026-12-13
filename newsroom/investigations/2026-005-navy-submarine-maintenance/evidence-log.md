@@ -48,3 +48,12 @@ E1's FY2024 snapshot reports 16 of 47 SSNs, or 34%, in depot maintenance or awai
 The CRS record reports 16 of 47 SSNs in depot maintenance or awaiting depot maintenance in FY2024 (34%, rounded). CBO's April 22, 2026 testimony reports 33% of a 48-boat SSN force in or awaiting maintenance; applying that rounded share to 48 yields about 15.8 boats, consistent with roughly 16 boats but not a precise count. The two records therefore show no material reduction in the reported scale, but their denominators, dates, and provenance do not establish a Navy execution trend or causation.
 
 GAO's more-than-15,000 lost operational days in FY2016–FY2025 and projected more-than-14,000 inactive-idle days for 15 submarines in FY2026–FY2030 are a separate readiness-cost and time measure. They add context to the maintenance problem but cannot be merged with the CRS/CBO fleet-share snapshots or used as a post-FY2024 fleet percentage.
+
+## E10 — CRS RL32418 version 295, December 13 reopen check
+
+- URL: https://www.congress.gov/crs_external_products/RL/PDF/RL32418/RL32418.295.pdf
+- Retrieved: 2026-12-13
+- sha256: 1290296ae11de148258a11a1a789f5063180b63c83bb20023e84c7f4af759d82
+- Locator: PDF page 1, date line. The product page https://www.congress.gov/crs-product/RL32418 returned HTTP 403 to the document fetcher.
+- Captured excerpt: "January 26, 2026." The file is 97 pages. It is the edition already used for the FY2024 maintenance table.
+- Why it matters: The newest PDF still posted at the version-295 URL is not a later fleet count. The thread stays parked.

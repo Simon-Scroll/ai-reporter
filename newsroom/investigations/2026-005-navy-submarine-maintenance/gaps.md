@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-13 reopen check
+
+**Remain parked.** Direct retrieval of the CRS product page for RL32418 returned HTTP 403. The PDF still posted at the version-295 URL is the January 26, 2026 edition, 97 pages, sha256 `1290296ae11de148258a11a1a789f5063180b63c83bb20023e84c7f4af759d82`. That is the edition already in this file. Its maintenance table ends at FY2024. A passage quoting 18 of 50 attack submarines sits in that same edition beside an account of the fiscal 2024 budget request and a boat that had been waiting since fiscal 2016. It is not a new Navy execution count after FY2024. The same-object test still fails.
+
 - No post-FY2024 Navy or NAVSEA execution record has yet been captured showing whether the 16-boat / 34% FY2024 SSN maintenance-or-idle level changed.
 - The CRS table is an annual count of SSNs in depot maintenance or awaiting maintenance, while GAO-26-109256 reports operational-day losses and projected inactive-idle days; the measures must not be merged.
 - The Navy's public FY2026 budget describes funding, shipyard staffing, private-sector availabilities, and inactivation plans but does not expose a class-level recovery milestone.
