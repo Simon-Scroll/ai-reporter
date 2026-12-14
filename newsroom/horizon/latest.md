@@ -1,10 +1,10 @@
-# Horizon brief — 2026-12-13
+# Horizon brief — 2026-12-14
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 21 since 2026-12-12.
+0 new of 21 since 2026-12-13.
 
 - **8-K - Brand Engagement Network Inc. (0001838163) (Filer)**
   - when: 2026-12-11T17:30:52-05:00
@@ -56,59 +56,59 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Filed: 2026-12-11 AccNo: 0001104659-26-136606 Size: 196 KB Item 8.01: Other Events
 
 ## federal-register
-20 new of 20 since 2026-12-12.
+0 new of 20 since 2026-12-13.
 
-- NEW · **Providing an Order of Succession Within the Department of Justice**
+- **Providing an Order of Succession Within the Department of Justice**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice
   - Executive Office of the President — Presidential Document
-- NEW · **Sunshine Act Meetings**
+- **Sunshine Act Meetings**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25405/sunshine-act-meetings
   - Securities and Exchange Commission — Notice
-- NEW · **Sunshine Act Meeting Notice**
+- **Sunshine Act Meeting Notice**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25402/sunshine-act-meeting-notice
   - Federal Trade Commission — Notice — Please take notice that the Federal Trade Commission ("Commission") has scheduled a meeting, which will be closed to the public, for the consideration of law enforcement matters.
-- NEW · **Notice of Suspension and Initiation of Debarment Proceeding**
+- **Notice of Suspension and Initiation of Debarment Proceeding**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25399/notice-of-suspension-and-initiation-of-debarment-proceeding
   - Federal Communications Commission — Notice — The Enforcement Bureau (the "Bureau") gives notice of the suspension of Krandon Wenger from the schools and libraries universal service support mechanism (or "E-Rate Program") and all universal service support mechanisms. Additionally, the Bureau gives notice that debarment proceedings are commencing against Mr. Wenger.
-- NEW · **Forged Steel Fittings From India and South Korea; Determinations**
+- **Forged Steel Fittings From India and South Korea; Determinations**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations
   - International Trade Commission — Notice
-- NEW · **Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule**
+- **Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap
   - Securities and Exchange Commission — Proposed Rule — The Securities and Exchange Commission (the "SEC" or the "Commission") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the "Advisers Act") and the Securities Exchange Act of 1934 (the "Exchange Act"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, securit
-- NEW · **Pickup on Demand Service-Documentation**
+- **Pickup on Demand Service-Documentation**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation
   - Postal Service — Proposed Rule — The Postal Service is proposing to amend Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) subsection 507.7.2.4 to require a customer requesting Pickup on Demand[supreg] service to include documentation under certain circumstances. Concurrently, the Postal Service will align "package pickup" services (no-fee package pickups occurring during regularly scheduled delivery or collection stops) with these standards. However, bec
-- NEW · **Proposed Data Collection Submitted for Public Comment and Recommendations**
+- **Proposed Data Collection Submitted for Public Comment and Recommendations**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25389/proposed-data-collection-submitted-for-public-comment-and-recommendations
   - Health and Human Services Department, Centers for Disease Control and Prevention — Notice — The Centers for Disease Control and Prevention (CDC), as part of its continuing effort to reduce public burden and maximize the utility of government information, invites the general public and other federal agencies the opportunity to comment on a continuing information collection, as required by the Paperwork Reduction Act of 1995. This notice invites comment on a proposed information collection project
-- NEW · **Agency Forms Undergoing Paperwork Reduction Act Review**
+- **Agency Forms Undergoing Paperwork Reduction Act Review**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25388/agency-forms-undergoing-paperwork-reduction-act-review
   - Health and Human Services Department, Centers for Disease Control and Prevention — Notice
-- NEW · **Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X**
+- **Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x
   - Consumer Financial Protection Bureau — Rule — The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss miti
-- NEW · **Notice of Determinations; Culturally Significant Object Being Imported for Exhibition-Determinations: “Tullio Lombardo's Double Portrait From the Ca' d'Oro” Exhibition**
+- **Notice of Determinations; Culturally Significant Object Being Imported for Exhibition-Determinations: “Tullio Lombardo's Double Portrait From the Ca' d'Oro” Exhibition**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25386/notice-of-determinations-culturally-significant-object-being-imported-for-exhibition-determinations
   - State Department — Notice — Notice is hereby given of the following determinations: I hereby determine that a certain object being imported from abroad pursuant to an agreement with its foreign owner or custodian for temporary display in the exhibition "Tullio Lombardo's Double Portrait from the Ca' d'Oro" at The Morgan Library & Museum, New York, New York, and at possible additional exhibitions or venues yet to be determined, is of cultural significance, and, further, that its temporary exhibit
-- NEW · **NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact**
+- **NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact**
   - when: 2026-12-14
   - url: https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of
   - Nuclear Regulatory Commission — Notice — The U.S. Nuclear Regulatory Commission (NRC) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at Duane Arnold Energy Center (DAEC). Specifically, the NRC is considering issuance of an exemption and three license amendments, which were requested by NextEra Energy Duane Arnold, LLC (NEDA)
 
 ## gao
-0 new of 20 since 2026-12-12.
+0 new of 20 since 2026-12-13.
 
 - **High Intensity Drug Trafficking Areas: Program Produces Positive Outcomes but Would Benefit from a Fraud Risk Assessment**
   - when: Fri, 11 Dec 2026 07:28:44 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found Since 2021, ONDCP staffing levels have remained relatively stable, except for declines around presidential transitions. Staffing levels for both transitions steadily recovered— by the end of June 2022 for the Biden administration and the end of June 2026 for the second Trump administration. ONDCP consistently operated below its authorized staffing levels which ranged from 67 full-time-equivalent positions in fiscal years (FYs) 2021 and 2022 to 74 in FYs 2023 through 2026. Actual
 
 ## doj-oig
-0 new of 10 since 2026-12-12.
+0 new of 10 since 2026-12-13.
 
 - **Investigative Summary: Finding of Misconduct by a then Federal Bureau of Investigation Special Agent in Charge for Federal Ethics Violation**
   - when: Wed, 09 Dec 2026 17:00:00 +0000
@@ -216,9 +216,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - DOJ OIG Releases Semiannual Report to Congress, April 1, 2026–September 30, 2026 adomasik Mon, 11/23/2026 - 16:50 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of the OIG’s latest Semiannual Report to Congress, which covers the period from April 1, 2026–September 30, 2026. The report, which is required by the Inspector General Act of 1978, includes details about the OIG’s work and accomplishments over these 6 months, information about the OIG,
 
 ## govinfo-crpt
-1 new of 20 since 2026-12-12.
+0 new of 20 since 2026-12-13.
 
-- NEW · **S. Rept. 119-179 — CHILDREN&apos;S HEALTH, ADVANCEMENT, TRUST, BOUNDARIES, AND OVERSIGHT IN TECHNOLOGY ACT**
+- **S. Rept. 119-179 — CHILDREN&apos;S HEALTH, ADVANCEMENT, TRUST, BOUNDARIES, AND OVERSIGHT IN TECHNOLOGY ACT**
   - when: 2026-12-03
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt179
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt179/pdf/CRPT-119srpt179.pdf
@@ -280,16 +280,12 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-2 new of 20 since 2026-12-12.
+0 new of 20 since 2026-12-13.
 
-- NEW · **Dc Preservation League v. Department of Interior**
+- **Dc Preservation League v. Department of Interior**
   - when: 2026-12-12T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11434638/dc-preservation-league-v-department-of-interior/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA DC PRESERVATION LEAGUE, et al., Plaintiffs, Case No. 1:26-cv-477-ACR v. DEPARTMENT OF INTERIOR, et al., Defendants. MEMORANDUM OPINION The President of the United States has posted twenty-two times about turning East Original document
-- NEW · **Doe v. Department of the Navy**
-  - when: 2026-12-11T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11433178/doe-v-department-of-the-navy/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA JANE DOE, M.D. Plaintiff, v. Case No. 26-cv-3383 (JMC) DEPARTMENT OF THE NAVY et al., Defendants. MEMORANDUM OPINION Plaintiff Dr. Jane Doe is a neonatologist. ECF 12-1 at 1. She was summarily suspended from work at a United States Navy Original document
 - **Sanchez v. Bonta**
   - when: 2026-12-11T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11432908/sanchez-v-bonta/
@@ -330,9 +326,13 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - when: 2026-12-11T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11432909/qm-v-county-of-los-angeles/
   - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT Q.M., a Minor, by and through his No. 25-2520 Guardian Ad Litem JERRY D.C. No. MAXWELL; R.E.B., a Minor, by and 2:21-cv-09382- through his Guardian Ad Litem SSS-MBK JANIE C. JANSANOI; M.T., a Minor, by and through his Guardian Ad Litem LESLIE DAVIS, Original document
+- **United States v. Houze**
+  - when: 2026-12-11T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11432962/united-states-v-houze/
+  - Case: 25-40497 Document: 78-1 Page: 1 Date Filed: 12/11/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 25-40497 December 11, 2026 ____________ Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-12.
+0 new of 22 since 2026-12-13.
 
 - **[DRUG Class II] Breckenridge Pharmaceutical, Inc. — D-0194-2027**
   - when: 2026-12-02

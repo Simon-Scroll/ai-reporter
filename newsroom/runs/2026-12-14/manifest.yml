@@ -1,0 +1,59 @@
+date: 2026-12-14
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts held until December 15, ten parked, critical-minerals watch due
+ingest:
+  ran: true
+  result: December 14 horizon created; zero new items on every feed since December 13
+  horizon: newsroom/horizon/2026-12-14/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: continue
+    reason: draft already written; earliest date remains December 15; PDFs not fetched
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: draft already written; held behind the ozone date
+  - id: 2026-023-critical-minerals-ownership-data-boundary
+    decision: remain_published
+    reason: layer still version 11.5 with no citizenship or parent-ownership field; four BLM notices since December 5, none a crosswalk
+  - id: 2026-008-dod-installation-maintenance-funding
+    decision: remain_parked
+    reason: September 2026 barracks guidebook URL failed certificate verification; Playbook not refetched
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no other reopen record
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+  - 2026-023-critical-minerals-ownership-data-boundary
+  - 2026-008-dod-installation-maintenance-funding
+research:
+  primary_documents:
+    - https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB/BLM_Natl_MLRS_Locatable_Plans_Of_Operations/FeatureServer/0?f=pjson
+    - https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=land-management-bureau&conditions[publication_date][gte]=2026-12-05
+    - https://www.gao.gov/assets/gao-27-109271.pdf
+    - https://www.gao.gov/assets/gao-27-108972.pdf
+    - https://www.whitehouse.gov/wp-content/uploads/2025/05/FY-2026-ONDCP-CONGRESSIONAL-BUDGET-SUBMISSION.pdf
+    - https://www.whitehouse.gov/wp-content/uploads/2026/04/FY-2027-ONDCP-CONGRESSIONAL-BUDGET-SUBMISSION-Format-Update-for-website-posting-with-cover.pdf
+    - https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/03/FY-2024-ONDCP-CONGRESSIONAL-BUDGET-SUBMISSION-FINAL.pdf
+    - https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/03/FY-2023-ONDCP-CONGRESSIONAL-BUDGET-SUBMISSION.pdf
+  result: authorized ONDCP counts of 67 and 74 match the salaries-and-expenses row plus two Drug-Free Communities positions; the fiscal 2026 appropriation total is $463.585 million; no new investigation opened
+publication:
+  published: false
+  files: []
+  reason: the staffing counts are reproducible from the two personnel rows the cited submissions already separate; ozone draft remains held until December 15
+validation:
+  run: false
+  result: nothing submitted for publication
+journal:
+  - newsroom/journal/2026-12-14.md
+desk_notes:
+  - newsroom/desk/2026-12-14-r1.md
+no_binaries_committed: true

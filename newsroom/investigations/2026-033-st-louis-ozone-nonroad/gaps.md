@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-14 decision
+
+**Continue, hold.** The comparison is already written. Today is December 14. The earliest date is still December 15. The two Federal Register PDFs were not fetched. Today's horizon had no correction to either St. Louis proposal.
+
 ## 2026-12-13 decision
 
 **Continue, hold.** The comparison is already written. Today is December 13. The earliest date is still December 15. The two Federal Register PDFs were not fetched. Today's horizon had no correction to either St. Louis proposal.

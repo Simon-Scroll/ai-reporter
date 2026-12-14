@@ -26,3 +26,13 @@ The current layer metadata and recent-record query were retrieved for the watch 
 | ID | Source | Retrieved | Locator | Use |
 |---|---|---|---|---|
 | E10 | https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB/BLM_Natl_MLRS_Locatable_Plans_Of_Operations/FeatureServer/0?f=pjson | 2026-11-25 | Layer metadata. `currentVersion` 11.5. Twenty-eight fields, including case, commodity, business-account, interest, and relationship. No citizenship, parent, owner, or foreign field. | Schema check only. The November 16 count and recent-row queries were not repeated. |
+
+## 2026-12-14 watch check
+
+| ID | Source | Retrieved | Locator | Use |
+|---|---|---|---|---|
+| E11 | https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB/BLM_Natl_MLRS_Locatable_Plans_Of_Operations/FeatureServer/0?f=pjson | 2026-12-14 | Layer metadata, sha256 `ea8d89284fd48d16a90f28013d253fee3ecbef9f63c78a6c77581f500cbb05a5`. `currentVersion` 11.5. Twenty-eight fields. No citizenship, parent, owner, or foreign field. | Schema check only. The November 16 count and recent-row queries were not repeated. |
+| E12 | https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=land-management-bureau&conditions[publication_date][gte]=2026-12-05 | 2026-12-14 | Count 4. sha256 `affa6486cb29245f6ed5cf1e6966586ebf679074deb87f45bc1fda7e81ab6ca2`. Notices dated December 8, 10, and 11: grazing-use information collection, New Mexico and Oklahoma plats, Utah plats, and Public Land Order No. 7968 for the Fort Huachuca withdrawal. | No claimant-ownership crosswalk. |
+| E13 | https://www.federalregister.gov/api/v1/documents.json?conditions[term]=mining claimant citizenship OR MLRS ownership OR parent ownership&conditions[publication_date][gte]=2026-12-05 | 2026-12-14 | Count 0. sha256 `022c1d4457f1dd876c38979fc9ae70202a41dc293cc831390c20d04e28e08cc3`. | No new ownership or citizenship notice in that window. |
+
+No PDF, zip, data dump, secret, email, or source PII was committed.
