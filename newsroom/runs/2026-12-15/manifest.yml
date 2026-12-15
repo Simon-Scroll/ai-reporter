@@ -1,0 +1,52 @@
+date: 2026-12-15
+mode: PUBLISH
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: two ready-to-write drafts, ten parked, NIH watch due, ozone check due today
+ingest:
+  ran: true
+  result: December 15 horizon created; 16 new SEC items, 3 new GAO products, 16 new opinions, 13 new FDA enforcement rows; Federal Register, DOJ OIG, and committee reports unchanged
+  horizon: newsroom/horizon/2026-12-15/
+thread_decisions:
+  - id: 2026-033-st-louis-ozone-nonroad
+    decision: kill
+    reason: Appendix B splits 2023 Missouri nonroad nitrogen oxides into 11.56 MOVES5 tons and 9.69 aircraft, marine, and rail tons, which add to the printed 21.3
+  - id: 2026-035-tractor-wheels-upc
+    decision: continue
+    reason: ozone kill opened the check; UPC 810003512949 and 859 cases remain on H-0254-2027 and off the identification list
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations:
+  - 2026-033-st-louis-ozone-nonroad
+  - 2026-035-tractor-wheels-upc
+research:
+  primary_documents:
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24690.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24689.pdf
+    - https://epa.illinois.gov/content/dam/soi/en/web/epa/public-notices/documents/general-notices/2025/IL%20Redesignation%20Request%20Maintenance%20Plan%20for%20Metro-East%202015%20Ozone%20NAA.pdf
+    - https://dnr.mo.gov/sites/dnr/files/vfc/2026/01/main/Updated%20Maintenance%20Plan-Appendix%20B%20-%202023%20Attainment%20Year%20Emissions%20Inventory.pdf
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due
+    - https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0254-2027%22&limit=1
+    - https://api.fda.gov/food/enforcement.json?search=event_id:100264&limit=20
+    - https://www.fda.gov/food/alerts-advisories-safety-information/fda-advises-consumers-not-buy-or-serve-once-upon-farm-tractor-wheels-organic-toddler-soft-baked-bars
+  result: ozone same-object test failed after Appendix B; Tractor Wheels identifier gap unchanged and published
+publication:
+  published: true
+  files:
+    - newsroom/published/tractor-wheels-upc.md
+  reason: same-object UPC gap on event 100264; ozone draft killed because the two printed nonroad figures are the appendix's two categories
+validation:
+  run: true
+  result: npm run validate and npm run validate:all passed
+journal:
+  - newsroom/journal/2026-12-15.md
+desk_notes:
+  - newsroom/desk/2026-12-15-r1.md
+no_binaries_committed: true

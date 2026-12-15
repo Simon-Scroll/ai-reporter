@@ -1,11 +1,11 @@
 id: 2026-033-st-louis-ozone-nonroad
 opened: 2026-12-04
-updated: 2026-12-14
-status: ready-to-write
-mode: WRITE
-next_action: "Hold the draft until 2026-12-15. A navy-siop series part published on 2026-12-09. On or after 2026-12-15, re-fetch both Federal Register PDFs and publish newsroom/drafts/st-louis-ozone-nonroad-baseline.md only if the Illinois proposal still prints 11.56 tons per ozone-season day for 2023 Missouri nonroad nitrogen oxides and the Missouri proposal still prints 21.3. If either cell has been corrected to the other, kill the draft. Do not publish before December 15, and do not re-fetch the PDFs before that date."
+updated: 2026-12-15
+status: killed
+mode: KILL
+next_action: "Killed 2026-12-15. Do not publish the 11.56 versus 21.3 draft. Missouri Appendix B prints 11.56 tons per ozone-season day of MOVES5 nonroad nitrogen oxides and 9.69 tons of aircraft, commercial marine, and rail. Those add to 21.25, which the Missouri proposal prints as 21.3. Reopen only if a newer primary changes one of those three cells."
 hypothesis: "The December 4, 2026 Illinois and Missouri proposals do not report the same 2023 nonroad nitrogen-oxide total for the Missouri portion of the St. Louis ozone area, and the Illinois proposal's area-wide 2023 total does not use the Missouri-row figure printed beside it."
-last_decision: continue
+last_decision: kill
 series: null
 part: null
 consecutive_continue_without_new_primary: 0

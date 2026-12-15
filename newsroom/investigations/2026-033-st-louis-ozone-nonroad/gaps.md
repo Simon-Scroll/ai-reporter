@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-15 decision
+
+**Kill.** The Federal Register PDFs are unchanged: 11.56 and 21.3 are still printed. They are not the same object. Missouri's Appendix B, retrieved today, prints 11.56 tons per ozone-season day of MOVES5 nonroad nitrogen oxides and 9.69 tons of aircraft, commercial marine, and rail. 11.56 plus 9.69 is 21.25, which the Missouri proposal prints as 21.3. The Illinois proposal's Missouri row matches the MOVES5 line. Its Table 3 area nonroad cell of 29.10 is Illinois's 7.84 plus about 21.26. The documents state the two pieces. The draft treated them as one unexplained line. That draft is killed.
+
 ## 2026-12-14 decision
 
 **Continue, hold.** The comparison is already written. Today is December 14. The earliest date is still December 15. The two Federal Register PDFs were not fetched. Today's horizon had no correction to either St. Louis proposal.

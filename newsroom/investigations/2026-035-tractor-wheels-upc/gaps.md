@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-15 decision
+
+**Continue, publish.** The ozone draft was killed today, so this check was due. The announcement still omits 810003512949. H-0254-2027 still prints that UPC and 859 cases of 48 bars. The dataset last_updated is 2026-12-09. A fresh skeptic confirmed the codes and required four wording fixes. Those fixes are in the published file: the date, the cut of the 16-plus-16 reading, the data-entry alternative, and "identification list" in place of "shopper list." The advisory, re-fetched today, still describes airway obstruction, prints no UPC, and does not use the word injury.
+
 ## 2026-12-14 decision
 
 **Continue, hold.** The comparison is already written. It does not publish today, and it does not publish on the ozone day. If the ozone article publishes on December 15, the earliest date for this draft is December 21. Today's FDA enforcement list had nothing new. The announcement and the enforcement row were not fetched.

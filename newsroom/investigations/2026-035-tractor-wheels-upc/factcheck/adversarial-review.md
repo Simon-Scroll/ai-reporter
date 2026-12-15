@@ -1,100 +1,126 @@
-# Adversarial review: tractor-wheels-upc
+# Adversarial review — 2026-035-tractor-wheels-upc
 
-Reviewed: 2026-12-08
-Who reviewed: fresh subagent, model claude-sonnet-5-5-medium. It read only the draft, claim ledger, evidence log and evidence files, then re-ran `npm run fetch-doc` on the announcement, the H-0254-2027 openFDA row and the advisory.
+Draft: `newsroom/drafts/tractor-wheels-upc.md`
 
-## Re-retrieval results (checked against retrieved text, not the draft)
+Reviewer: fresh subagent, model claude-sonnet-5-5-medium. It did not read the journal or the reporter narrative.
 
-- Announcement (FDA company announcement page):
-  - 810003512949 is absent. Zero matches in the retrieved text.
-  - Printed UPCs: 810003512611, 932, 604, 840, 628, 918, 925, plus case codes 10810003513670, 694 and 687. All match the draft.
-  - Company date 10/30/2026, FDA publish date 11/02/2026, content current 11/02/2026.
-  - The correction line "UPC codes for the 5 count boxes were corrected on 11/25/2026" is present.
-  - The page says "three consumer complaints ... reported to FDA for choking. No injuries have been reported to date."
-  - It also says "all lots and varieties", nationwide including Puerto Rico, and that expired products are included.
-  - Unexpired best-by window 10/30/2026 to 8/26/2027.
-- openFDA H-0254-2027:
-  - product_description ends "UPC 30 bars/case: 810003512925 UPC 48 bars/case: 810003512949".
-  - product_quantity is "73,036 cases (30 bars/case); 859 cases (48 bars/case)".
-  - Class I, event 100264, initiated 20261030, classified 20261201, reported 20261202.
-  - code_info is "Best by: 10/30/2026 to 8/26/2027".
-  - The disclaimer says "you should assume all results are unvalidated". last_updated is 2026-12-02. The SHA matches the log (45e60b4f...).
-  - Distribution is 45 states plus PR. AK, NM, ND, WV, WY and DC are absent.
-- Advisory:
-  - "several reports ... complete airway obstruction ... emergency response intervention and hospital observation".
-  - Says "all flavors, quantities, and varieties", with lot codes and expiration dates up to 8/26/2027.
-  - Prints no UPC. Does not say "no injuries". Does not use the word "injury". Content current 11/03/2026.
-- Arithmetic: 859 x 48 = 41,232 and 73,036 x 30 = 2,191,080. Both confirmed.
-- Check digits: 810003512949 passes the GTIN-12 check digit, like the other consumer UPCs. It is the same 12-digit format as the shopper codes, not the 14-digit 1081... case-code format.
+I re-fetched the three sources on 2026-12-15 with `npm run fetch-doc` and checked every number against the extracted text in `.cache/docs/`:
 
-Process flag: the SHA-256 of the announcement (a481743e...) and of the advisory (4b850bef...) as fetched today do not match the hashes in the evidence log (7bf179c4..., e461af07...). The text content was verified directly against the claims. The mismatch means the pages changed between the reporter's fetch and mine, or the rendering differs (boilerplate). The log should record the new hashes or explain the difference before any publish.
+- `404aec6d7d1f3571.txt` is the announcement.
+- `1660886f24f908f4.txt` is H-0254-2027.
+- `0897ef9454aba1a3.txt` is event 100264.
+
+I did not re-open the FDA advisory (C5, C7 in part). It was not on the required list. Those parts are unverified by me.
+
+## Re-verified against the extracted text
+
+- **Announcement (C1).**
+  - 810003512949 appears zero times on the page. `grep -c` returned 0.
+  - 810003512925 is printed as "TW 30 Ct Variety Pack ... 30 count".
+  - Company date is October 30, 2026 and FDA publish date is November 02, 2026.
+  - "all lots and varieties" is in the title, the description and the body.
+  - The sentence "UPC codes for the 5 count boxes were corrected on 11/25/2026." is present.
+  - The page prints "three consumer complaints ... reported to FDA for choking. No injuries have been reported to date."
+  - "Content current as of: 11/02/2026" is present.
+- **H-0254-2027 (C2).**
+  - Event 100264, Class I, initiated 20261030, classified 20261201, reported 20261202.
+  - The product line ends "UPC 30 bars/case: 810003512925 UPC 48 bars/case: 810003512949".
+  - The quantity line is "73,036 cases (30 bars/case); 859 cases (48 bars/case)".
+  - The code line is "Best by: 10/30/2026 to 8/26/2027".
+  - The disclaimer says "you should assume all results are unvalidated".
+  - `meta.last_updated` is **2026-12-09**.
+- **Event rows (C3).** `results.total` is 8, covering H-0250 to H-0257. The other seven rows carry nine UPCs, and all nine are printed on the announcement:
+  - 810003512611, 810003512932, 810003512604, 810003512840, 810003512628, 810003512918
+  - 10810003513670, 10810003513694, 10810003513687
+  - 810003512949 appears once in the event, in H-0254.
+- **Arithmetic (C4).** 859 × 48 = 41,232. 73,036 × 30 = 2,191,080.
+- **Distribution (C6).** All rows carry the same pattern: 45 states plus Puerto Rico. The missing jurisdictions are AK, NM, ND, WV, WY, plus DC, which the pattern never lists anyway. The announcement says "nationwide, including Puerto Rico."
+- **Window (C7).** The announcement's "10/30/2026 to 8/26/2027" matches the code line.
 
 ## Claims that survive
 
-- **C1 (announcement contents):** accurate. 810003512949 is absent. The 30-count UPC is present. The 11/25 correction line and the 11/02 content-current line are both present.
-- **C2 (openFDA row):** accurate, including the unvalidated disclaimer. The draft states the caveat and declines to resolve "(16-5 bars)". That is correct handling.
-- **C3 (eight rows):** the claim as written is internally consistent. The other seven rows were not re-fetched here (event query not in my mandate). The draft's table of other rows is supported by the log only. Re-verify with `search=event_id:100264` before publishing.
-- **C4 (arithmetic):** correct as arithmetic only.
-- **C5 (advisory text):** accurate and carefully limited. It does not say "no injuries".
-- **C6, C7:** accurate and honestly labeled as separate stated scopes, not a finding.
-- **Core narrow finding, if scoped tightly:** an FDA-published enforcement row names a UPC (810003512949, 859 cases) in a Class I recall that does not appear in the FDA-posted firm identification list. This is a real, checkable gap between two FDA-hosted primaries.
+- **C1, C2 (numbers and UPC), C3, C4, C6.** Verified verbatim, except the last_updated defect below.
+- **The core observation.** The announcement's identification list does not print 810003512949. H-0254-2027 does print it, with 859 cases of 48 bars. This holds.
+- **Same object.** Same firm (Once Upon a Farm PBC), same event 100264, same product family, same dates. The scope is not different in the way that matters:
+  - The enforcement rows and the announcement describe one recall.
+  - The announcement covers "all lots and varieties".
+  - The enforcement code line and the announcement's unexpired window are identical.
+  - The distribution difference (45 states and PR versus "nationwide") is disclosed and not used as part of the finding.
+- **The "all varieties" defense.** The draft concedes it. If 949 is a Tractor Wheels variety, "all varieties" already recalls it. The piece is about an identifier gap, not an exemption. This framing is honest and survives.
+- **Intent and harm.** The draft makes no accusation of intent, concealment, crime or harm. "They do not say the code was left off on purpose" is a negation, not an allegation. I recommend cutting the phrase "left off on purpose" because it plants the idea. It is not a fail.
+- **Disclaimer and "(16-5 bars)".** Both are disclosed in the body. The 810003512949 UPC and the 859 figure are read directly from the field, not from the "(16-5 bars)" phrase.
 
-## Claims that die, or must be rewritten
+## Claims that die or must be fixed
 
-1. **Headline "859 cases ... are missing from the shopper UPC list"**
-   - Killing objection: the cases are not missing. One UPC is absent from a list. The recall is expressly "all lots and varieties", and the advisory says "all flavors, quantities, and varieties". The 859 cases are in scope of the recall. Only the identifier is unlisted.
-   - Required rewrite: "A recalled 48-bar pack UPC in FDA's enforcement row is not on the company's UPC list."
+1. **Last_updated is stated two ways in the draft, and one is wrong.**
+   - Body paragraph 3 says "The file's last_updated field is 2026-12-02".
+   - The ledger source locator for `enf` says "meta.last_updated 2026-12-02".
+   - Both live responses say **2026-12-09**.
+   - The C2 text, the later body paragraph and ledger C2 say 12-09, which is correct.
+   - The draft contradicts itself, and the `enf` locator is false. A character-for-character failure. **Must fix.**
+   - Note also that `last_updated` is dataset-level, not row-level. The draft implies it dates the row. Say "dataset last_updated".
+2. **"(16-5 bars)" speculation.**
+   - The body offers "Sixteen plus sixteen plus sixteen is 48, which fits ... and '16-5' can also be read as cartons of five".
+   - The reading of 16 × 5 = 80 per flavor does not fit 48.
+   - The row's other packs print e.g. "(8 cartons/case; 5 bars/carton)", so "16-5" may well mean 16 cartons of 5 bars, which is 80 bars per flavor.
+   - Either delete the arithmetic reading or state plainly that the phrase is unexplained and that 48 is not derived from it. The current text invites a reader to treat 3 × 16 = 48 as support, which the record does not give. **Weak. Cut it.**
+3. **Mislabeled "shopper list" headline and dek.**
+   - The announcement list is of retail UPCs, with 5-, 10-, 20- and 30-count packs.
+   - The enforcement row labels the same retail 30-count UPC 810003512925 as "30 bars/case". So the row does not distinguish retail UPC from case code.
+   - The 12-digit 949 is therefore not shown to be a different kind of identifier than 925.
+   - "Under a UPC the shopper list does not print" is accurate as a literal description. The dek and the View imply an unknown retail pack. The draft partly hedges ("The records do not show ... on a box a parent would hold"). **Keep the hedge in the headline area or soften "shopper".**
+4. **Staleness of the announcement.**
+   - The announcement carries a 11/25/2026 correction yet "Content current as of 11/02/2026".
+   - The announcement was edited after the classification date of 12/01 only in the 5-count UPCs.
+   - The draft states this. But it never says that an omission of 949 could simply be a late-corrected company list, or that H-0254's UPC could be a typo (the row's UPC labels are visibly sloppy: "30 bars/case" for a retail pack; "16-5"). The unvalidated disclaimer plus these two label oddities means an enforcement-row data-entry error is a live alternative explanation. The draft lists the disclaimer but not this explanation. **Add it.**
+5. **"Class I row puts 859 cases on a 12-digit code the shopper list does not print."**
+   - The scope claim is true as worded. Do not extend it to product being in commerce.
+   - The draft stops short of that. OK.
 
-2. **Stakes sentence "A buyer matching a Tractor Wheels package to the posted UPC list would not find 810003512949"**
-   - Dies as written. Nothing shows the 48-bar item is sold to a consumer. "48 bars/case" is a case, and the 859 cases may be a wholesale or club pack. The firm's own list prints a 14-digit case-code format (1081...) for sampler cases, and the 30-bar entry is a consumer-facing variety pack. The log does not show that 810003512949 appears on any shelf package.
-   - The "all varieties" language covers a buyer anyway.
-   - Survives only as: "a buyer who matches only by UPC".
+## What a communications office would say, consistent with the documents
 
-3. **Harm comparison ("no injuries" vs airway obstruction / hospital observation), including the View paragraph**
-   - Objection: these are different objects.
-     - The "no injuries" sentence is the company's statement, in the announcement. Its subject is the three complaints that triggered the recall. FDA says it does not endorse the company's text.
-     - The advisory describes FDA-received reports of "several" incidents. Different counts, different source, different word. The draft itself concedes that no shared count exists.
-   - Under the skeptic test, "a careful reader could write this from the pages' own text" applies. Both sentences are on first screens. This is a recap or an implied accusation, not a measured discrepancy.
-   - The Oct 30 FDA advisory entry is dated the same day as the company announcement, which makes the contrast sharper and more accusatory. It still does not show the company's sentence is false.
-   - Recommendation: cut from the View, or reduce to one neutral sentence in "What this does not prove". Do not headline it. Do not imply the firm understated harm.
+- "The 48-count is a club or warehouse pack and the 30-count is the retail variety. All varieties are recalled. The enforcement report was prepared by FDA from our recall data. We will update the notice."
+- Or: "The 949 line is a data-entry error in the enforcement report."
+- Neither is excluded by the records. The draft says so in part.
 
-4. **View sentence "Those pages do not give a parent the same account of the reported harm"**
-   - This is argued judgment resting on a semantic gap. It is unfair to the company ("injury" vs "choking incident") and edges toward alleging an understatement. Remove it.
+## Other checks
 
-5. **"The package a buyer is told to match depends on the page" (View)**
-   - Overreach. The advisory does not instruct matching by UPC, and the firm list does not say "only these UPCs". Remove or soften.
-
-## Attacks considered and answered
-
-- **Same object?** The same recall event (event 100264) and the same brand. The enforcement row names 810003512925 and 810003512949 together under one product description, so they are the same recall. The identification list covers a subset of UPCs. Different documents, same recall: valid for a record discrepancy. It is not proof of an error, because enforcement rows list classified products and the firm list may be incomplete or later corrected (the 5-count UPC correction on 11/25 shows the firm list was edited after FDA's publish date).
-- **Could 810003512949 be a case code the announcement properly omits?** Plausible and not excluded. It is a valid 12-digit UPC with a consumer-style prefix, unlike the 1081... case GTINs the firm does list for samplers. But the enforcement row calls it "UPC ... 48 bars/case". The draft should state that the 48-count format is unknown and may be a retail- or club-only pack. It does not say that today. Without the firm's explanation the omission cannot be called an error.
-- **Does "all varieties" already cover it?** Yes, in legal and safety scope. So the finding is an identifier gap, not a scope gap. This lowers stakes and must be stated up front.
-- **Distribution and date windows:** correct as presented, stated as different scopes and not a finding. The draft rightly avoids treating them as discrepancies. No required change.
-- **openFDA unvalidated caveat:** stated twice and verified. It still undercuts the headline. The 859-case count and the UPC string are from an unvalidated dataset, and the draft should say so near the top, not only in "What this does not prove".
-- **Unit ambiguity:** "(16-5 bars)" in the same row. 16 per flavor x 3 flavors = 48, which fits "48 bars/case". But "16-5 bars" can also be read as 16 cartons of 5 bars. If so, the 48-bar count and the 41,232 bars inference would be wrong. The draft deliberately declines to resolve this, but then C4's "41,232 bars" is stated as inference. It should carry a caveat or be cut. The arithmetic itself is right.
-- **Intent, crime, false statement:** no sentence alleges intent or crime. The draft explicitly disclaims "left off on purpose". The only drift toward accusation is the harm contrast (items 3 and 4). Remove it.
-- **Dates and sourcing:** C1 relies on the page's "content current 11/02" while a correction line is dated 11/25. The draft notes this. It is a minor internal oddity on the FDA page, not a finding.
-- **Names and people:** firm identity is correct (Once Upon A Farm PBC, Berkeley). No named individual. No PII. The email and phone are not in the draft.
+- **Recap test.**
+  - A careful reader could not write this from the announcement's first page alone. The comparison needs the enforcement row.
+  - The announcement does not state the discrepancy. The enforcement row does not either. The discrepancy is a real, labeled gap between two official primaries.
+  - The reconciling record, such as a firm notice naming 949, was not found in these sources.
+- **finding_type.** `discrepancy` is accurate. The draft is a two-primary identifier mismatch, not a "record shows nothing" piece. I did not check whether the previous published piece was a record_gap, since I was told not to read the journal.
+- **Claim ledger vs body.**
+  - C1 to C7 are all declared.
+  - Body citations use C1 to C7, and I found no orphan.
+  - C5 and C7 rely on the advisory, which I did not re-open.
+- **Frontmatter.** `status: draft`. That is correct for now. It must be `published` before copying to `published/`.
+- **View section.** It argues from verified facts and does not allege intent. Acceptable once item 3 is softened.
+- **Independence.** The announcement and the enforcement data are separate documents (company text on fda.gov versus FDA's enforcement database). They are not one filing republished. The enforcement report derives from firm-supplied data, so they are not strictly independent origins. The draft does not claim independence.
+- **Named firm.** The firm is named. The piece makes no accusation of intent or harm. It says "does not prove".
+- **Evidence-file hygiene.** The evidence files record retrieval on 2026-12-08, while the draft sources cite 2026-12-15. The files hold excerpts, not extracts. The `enf` ledger locator carries the stale date. Refresh the evidence copies from the 12-15 fetch.
 
 ## Remaining gaps
 
-- No explanation from the firm or FDA for the 810003512949 omission (not asked, and a contact with the firm is not planned).
-- The pack format for the 48-count code is unknown: consumer, club or case. A check of GS1 / retailer listings is not done.
-- "(16-5 bars)" is unresolved, which affects the bar-count inference.
-- The seven other event rows were not re-fetched in this review.
-- Evidence-log hashes for the announcement and advisory differ from today's retrieval. Update them or explain.
-- Whether FDA has the 810003512949 row in a later enforcement report update (a recheck after the next openFDA refresh would show whether the row changes or the firm list is corrected).
-- The Albemarle entries (E5, E6) in the evidence log belong to another thread and should not be part of this investigation's log. Housekeeping only.
+- No primary says what 810003512949 is: retail box, club pack or case code. Not found in the sources I opened.
+- No firm or FDA statement reconciling the lists. No check for a later update to the announcement beyond the 11/25 line.
+- The advisory was not re-verified by me.
+- No second enforcement snapshot shows whether the row was later corrected. A re-fetch before publication is needed, because the dataset is still "Ongoing" and updated 12-09.
 
-## Recommendation: DRAFT (stay held, do not publish)
+## Recommendation
 
-- **Finding type:** `discrepancy` is accurately set. It is a labeled record gap between two FDA-hosted primaries.
-- **Reader stakes:** modest and legitimate (toddler choking recall, Class I). The finding is narrow: one UPC, an identifier discrepancy, with the recall scope itself already covering it.
-- **Required before it could publish (after the cadence):**
-  1. Retitle and rescope. "Cases missing" becomes "UPC not on the firm's list".
-  2. Cut the harm comparison and the View sentences in items 3 to 5.
-  3. Add the unvalidated caveat and the "all varieties already covers it" point near the top.
-  4. Add a caveat on the 48-count pack format and the "(16-5 bars)" ambiguity, or cut the 41,232-bar figure.
-  5. Refresh the evidence-log hashes and re-verify the event rows (C3).
-  6. Run `npm run validate` and the full factcheck again.
-- **Kill?** No. The core discrepancy is real and checkable. It is thin, though. If the firm list is later corrected or the 48-count turns out to be a club or case pack, the piece dies. Hold it, and re-fetch the announcement for changes before the cadence date.
+**DRAFT. Do not publish yet.** Fix the following and re-run `npm run validate`:
+
+1. Correct last_updated to 2026-12-09 in body paragraph 3 and in the `enf` locator, and note that it is dataset-level.
+2. Delete or neutralize the 3 × 16 = 48 reading of "(16-5 bars)".
+3. Add the data-entry or typo alternative and the "30 bars/case" mislabel on a retail UPC, so readers do not read 949 as a confirmed distinct retail pack.
+4. Soften "shopper list" in the headline or dek, or keep it tied to the literal "identification list".
+5. Re-fetch the enforcement row immediately before publish to confirm it has not been revised.
+
+With those fixes the core finding is a verified, narrowly stated discrepancy between two FDA-hosted records, with no intent or harm allegation. It is publishable but thin. If the reporter cannot say what 949 is, the stakes line stays "unknown whether it is on a shelf", and it should be weighed against the Phase 2 bar of a reader outside the niche caring.
+
+**Failed claims:** the last_updated 2026-12-02 statement (body paragraph 3 and the `enf` locator), and the 3 × 16 = 48 reading of "(16-5 bars)". No other number or UPC failed.
+
+## Reporter follow-up, 2026-12-15
+
+The five fixes are in the file that was published. Body and locator now say dataset last_updated 2026-12-09. The 16-plus-16 sentence is gone. The "what this does not prove" section states that the row's "30 bars/case" label and the unvalidated disclaimer leave a data-entry error open. The headline and table say identification list. The advisory was re-fetched the same day: sha256 `8688b06a8b29df97cd93104b5d48ee7b2a6940cf703dd12deb9a4bf5cd997694`, content current 11/03/2026, no UPC, and the word injury does not appear. The enforcement row was not revised between the skeptic's fetch and publication.

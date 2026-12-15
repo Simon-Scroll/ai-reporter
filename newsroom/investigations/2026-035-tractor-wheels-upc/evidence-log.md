@@ -36,6 +36,30 @@
 - Excerpt: The advisory says several reports describe complete airway obstruction, inability to breathe, emergency response, and hospital observation. The November 3 update says the advice covers all flavors, quantities, and varieties, and all lot codes and expiration dates up to 8/26/2027. No UPC is printed.
 - Boundary: The advisory does not say anyone died, and it does not use the word injury.
 
+## E1b — announcement, retrieved 2026-12-15
+
+- URL: same as E1
+- sha256: 404aec6d7d1f3571006e10930547fd4815e4649192c808354c167b11df34d590
+- 6,675 characters. 810003512949 appears zero times. 810003512925 is still the 30-count variety pack. Content current as of 11/02/2026. The November 25 correction sentence is still present.
+
+## E2b — H-0254-2027, retrieved 2026-12-15
+
+- URL: same as E2
+- sha256: 1660886f24f908f4bd18bd96e33c7f8728206308bccdf69bcd9e5b284f82a255
+- Product line still ends "UPC 30 bars/case: 810003512925 UPC 48 bars/case: 810003512949". Quantity is still "73,036 cases (30 bars/case); 859 cases (48 bars/case)". Dataset last_updated is 2026-12-09. The disclaimer still says to assume results are unvalidated.
+
+## E3b — event 100264, retrieved 2026-12-15
+
+- URL: same as E3
+- sha256: 0897ef9454aba1a30ca2f633ba500e40bb04e85aa5218dad829fe741242ac83e
+- total 8. 810003512949 appears once, on H-0254-2027. The other nine UPCs are the ones the announcement prints.
+
+## E4b — advisory, retrieved 2026-12-15
+
+- URL: same as E4
+- sha256: 8688b06a8b29df97cd93104b5d48ee7b2a6940cf703dd12deb9a4bf5cd997694
+- Content current as of 11/03/2026. Several reports of complete airway obstruction and hospital observation. No UPC. The word injury does not appear.
+
 ## E5 — Albemarle 8-K, read and not opened
 
 - URL: https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136.txt

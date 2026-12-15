@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:05:29.304Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:05:29.721Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 28,
-      "new": 18,
+      "count": 22,
+      "new": 16,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 20,
+      "new": 0,
       "error": null
     },
     {
       "name": "gao",
       "count": 20,
-      "new": 4,
+      "new": 3,
       "error": null
     },
     {
@@ -35,13 +35,13 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 15,
+      "new": 16,
       "error": null
     },
     {
       "name": "fda-enforcement",
       "count": 22,
-      "new": 22,
+      "new": 13,
       "error": null
     }
   ]

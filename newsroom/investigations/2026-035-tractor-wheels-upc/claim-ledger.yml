@@ -6,7 +6,7 @@ claims:
     evidence: [E1]
   - id: C2
     type: fact
-    text: "openFDA recall H-0254-2027, event 100264, Class I, reports UPC 810003512949 with 859 cases of 48 bars, alongside UPC 810003512925 with 73,036 cases of 30 bars. The response says results are unvalidated. last_updated is 2026-12-02."
+    text: "openFDA recall H-0254-2027, event 100264, Class I, reports UPC 810003512949 with 859 cases of 48 bars, alongside UPC 810003512925 with 73,036 cases of 30 bars. The response says results are unvalidated. last_updated is 2026-12-09."
     status: supported
     evidence: [E2]
   - id: C3

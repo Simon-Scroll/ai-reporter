@@ -6,10 +6,7 @@
   "max_parked_investigations": 10,
   "max_active_workstreams_per_run": 2,
   "min_days_between_publishes": 6,
-  "open_investigations": [
-    "2026-033-st-louis-ozone-nonroad",
-    "2026-035-tractor-wheels-upc"
-  ],
+  "open_investigations": [],
   "parked_investigations": [
     "2026-011-nnsa-strategic-partnership-projects",
     "2026-010-dod-igsa-savings-verification",
@@ -23,12 +20,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-14",
-  "last_mode": "CONTINUE",
-  "last_horizon": "2026-12-14",
-  "last_published_at": "2026-12-09",
-  "last_journal": "newsroom/journal/2026-12-14.md",
-  "next_action": "On or after 2026-12-15, re-fetch both St. Louis Federal Register PDFs and publish newsroom/drafts/st-louis-ozone-nonroad-baseline.md only if the Illinois proposal still prints 11.56 tons per ozone-season day for 2023 Missouri nonroad nitrogen oxides and the Missouri proposal still prints 21.3. If either cell has been corrected to the other, kill that draft. Do not publish newsroom/drafts/tractor-wheels-upc.md on that day. If the ozone article publishes on December 15, hold the Tractor Wheels draft until 2026-12-21, then re-fetch the company announcement and openFDA recall H-0254-2027. Publish it only if UPC 810003512949 and 859 cases of 48 bars are still on that row and the announcement's identification list still omits that UPC. If the announcement adds the UPC, or the row drops it, kill the draft. If the ozone draft is killed on December 15, that Tractor Wheels check may be done on or after December 15. Do not reopen 74 versus 72 ONDCP staffing: the FY2026 submission GAO-27-109271 cites prints salaries-and-expenses staffing of 72 and two Drug-Free Communities positions, and those add to 74. Do not repeat GAO-27-109271, GAO-27-108972, the FY2023, FY2024, FY2026, or FY2027 ONDCP budget submissions, the December 14 BLM layer metadata, the Land Management Bureau Federal Register search since 2026-12-05, or the empty ownership-term search unless a newer primary changes one of those records. Do not repeat the Barracks Guidebook URL https://home.army.mil/imcom/3517/9061/3176/Barracks_Guidebook_FY27.pdf unless a second official copy appears. Do not repeat the December 13, December 12, December 11, December 10, or December 9 retrievals named in those journals unless a newer primary changes one of those records. Leave the other parked investigations parked unless a record meets a reopen condition.",
-  "handoff": "December 14 did not publish. The mining-claims layer is still version 11.5 and has no citizenship or parent-ownership field. GAO's authorized ONDCP counts of 67 and 74 match the salaries-and-expenses row plus the two Drug-Free Communities positions in the budget submissions. The St. Louis ozone draft is still first for December 15. Ten investigations remain parked.",
+  "last_run": "2026-12-15",
+  "last_mode": "PUBLISH",
+  "last_horizon": "2026-12-15",
+  "last_published_at": "2026-12-15",
+  "last_journal": "newsroom/journal/2026-12-15.md",
+  "next_action": "No investigation is open. On the next run, do the overdue published watch for 2026-024-nih-foreign-interference-data-continuity with a real retrieval. If nothing moves that number, do not open a lead whose deciding record is not public, and do not reopen a parked thread unless its named record has appeared. Do not republish or reopen 2026-033: Missouri Appendix B prints 11.56 tons per ozone-season day of MOVES5 nonroad nitrogen oxides and 9.69 tons of aircraft, commercial marine, and rail, and those add to the 21.3 the Missouri proposal prints. Do not repeat the December 15 Federal Register PDFs, the Illinois maintenance plan, or Missouri Appendix B unless a newer primary changes one of those cells. Do not repeat the December 15 Tractor Wheels announcement, H-0254-2027, event 100264, or the advisory unless the announcement adds 810003512949 or the row drops that UPC or the 859 cases. Do not repeat the December 14, December 13, December 12, December 11, December 10, or December 9 retrievals named in those journals unless a newer primary changes one of those records. Leave the parked investigations parked unless a record meets a reopen condition.",
+  "handoff": "December 15 published the Tractor Wheels identifier comparison and killed the St. Louis ozone draft. The ozone figures still print 11.56 and 21.3, and Missouri's appendix shows those are a MOVES5 line plus aircraft, marine, and rail. No investigation is open. Ten remain parked. The next due published watch is the NIH foreign-interference article, last checked December 5.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }
