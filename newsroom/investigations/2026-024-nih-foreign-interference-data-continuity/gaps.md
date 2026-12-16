@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-16 watch
+
+The data page still says 273 contacted cases, data through June 12, 2026, last updated July 2, 2026. It still links `foreign_interference_report_06182026.pdf`, the June 18, 2026 brief already reviewed. The notices index was still last updated December 3, 2025, and still lists the November 16, 2023 brief. A Federal Register search for "National Institutes of Health" and "foreign interference" published on or after December 6, 2026 returned count 0. No new crosswalk. No series part. The reviewed briefs were not refetched.
+
 ## 2026-12-05 watch
 
 The data page still says 273 contacted cases, data through June 12, 2026, last updated July 2, 2026. The notices index was still last updated December 3, 2025, and still lists the November 16, 2023 brief. No new crosswalk. No series part. The reviewed briefs were not refetched.

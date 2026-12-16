@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:05:29.721Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T07:04:10.688Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 22,
-      "new": 16,
+      "count": 21,
+      "new": 12,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 0,
+      "new": 20,
       "error": null
     },
     {
@@ -35,13 +35,13 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 16,
+      "new": 15,
       "error": null
     },
     {
       "name": "fda-enforcement",
       "count": 22,
-      "new": 13,
+      "new": 0,
       "error": null
     }
   ]

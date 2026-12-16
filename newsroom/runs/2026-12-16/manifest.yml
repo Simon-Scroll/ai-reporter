@@ -1,0 +1,48 @@
+date: 2026-12-16
+mode: REST
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigations, ten parked, NIH watch due
+ingest:
+  ran: true
+  result: December 16 horizon created; 12 new SEC items, 20 new Federal Register items, 3 new GAO products, 15 new opinions; DOJ OIG, committee reports, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-16/
+thread_decisions:
+  - id: 2026-024-nih-foreign-interference-data-continuity
+    decision: remain_published
+    reason: contacted-case total still 273 through June 12, 2026; notices index unchanged; no series part
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations: []
+research:
+  primary_documents:
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/fi-data
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports
+    - https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25535.txt
+    - https://www.govinfo.gov/content/pkg/FR-2025-04-15/pdf/2025-06466.pdf
+    - https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_8k.htm
+    - https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_ex99-1.htm
+    - https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/tm2629898d3_ex99-4.htm
+    - https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm
+    - https://www.sec.gov/Archives/edgar/data/1376139/000119312526444445/d399885dex993.htm
+    - https://www.sec.gov/Archives/edgar/data/1324759/000149315226056617/form10-ka.htm
+  result: NIH total unchanged; November 3 consideration of $4,969 million and December 15 consideration of $4,844 million differ by $125 million, which the adjustment lines net to; no investigation opened
+publication:
+  published: false
+  files: []
+  reason: no series part and no unlabeled same-object gap; last article was 2026-12-15
+validation:
+  run: false
+  result: nothing to validate
+journal:
+  - newsroom/journal/2026-12-16.md
+desk_notes:
+  - newsroom/desk/2026-12-16-r1.md
+no_binaries_committed: true

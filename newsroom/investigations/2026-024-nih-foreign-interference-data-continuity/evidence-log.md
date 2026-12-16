@@ -13,5 +13,7 @@
 | E9 | https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports | 2026-10-26 | “NIH Statements and Reports,” page last updated December 3, 2025 | Public index of the 2023 and 2025 case summaries; no historical crosswalk listed |
 | E10 | https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports | 2026-11-26 | “NIH Statements and Reports”; page last updated December 3, 2025 | Due-watch index. Still no 2026 crosswalk or newer case series |
 | E11 | https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/fi-data | 2026-11-26 | Outcome note, data through June 12, 2026; page last updated July 2, 2026 | Same 273 contacted cases. No newer brief |
+| E12 | https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/fi-data | 2026-12-16 | Outcome note, Total N (273); data through June 12, 2026; page last updated July 2, 2026; link to foreign_interference_report_06182026.pdf | Due watch. Same 273 contacted cases. Same June 18, 2026 brief link |
+| E13 | https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports | 2026-12-16 | November 16, 2023 brief listing; page last updated December 3, 2025 | Due watch. No newer case series or crosswalk |
 
 No PDF or data dump is stored in the repository. Official assets were retrieved into temporary storage solely to extract the cited short excerpts.
