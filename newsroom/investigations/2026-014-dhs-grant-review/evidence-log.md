@@ -45,3 +45,7 @@
 ## E7 — 25CICET and 26CICET keyword search
 
 - `evidence/2026-12-06-cicet-prefix-search.md` — both keyword searches returned no awards. The published article was not changed.
+
+## E8 — Assistance listing 97.010 after December 6
+
+- `evidence/2026-12-17-aln-97010-window.md` — actions from December 7 through December 17 on listing 97.010 returned no awards. A Federal Register search for CICET since December 7 returned count 0. The published article was not changed.

@@ -1,0 +1,52 @@
+date: 2026-12-17
+mode: REST
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigations, ten parked, DHS grant watch due
+ingest:
+  ran: true
+  result: December 17 horizon created; 17 new SEC items, 20 new Federal Register items, 10 new GAO products, 1 new DOJ OIG item, 18 new opinions; committee reports and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-17/
+thread_decisions:
+  - id: 2026-014-dhs-grant-review
+    decision: remain_published
+    reason: assistance listing 97.010 had no action from December 7 through December 17; Federal Register CICET count 0; no series part
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations:
+  - 2026-014-dhs-grant-review
+research:
+  primary_documents:
+    - https://api.usaspending.gov/api/v2/search/spending_by_award/
+    - https://www.federalregister.gov/api/v1/documents.json
+    - https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+    - https://www.cdc.gov/media/releases/2026/2026-cdc-acts-on-presidential-memorandum-to-update-childhood-immunization-schedule.html
+    - https://www.hhs.gov/sites/default/files/decision-memo-adopting-revised-childhood-adolescent-immunization-schedule.pdf
+    - https://www.hhs.gov/sites/default/files/assessment-of-the-us-childhood-and-adolescent-immunization-schedule-compared-to-other-countries.pdf
+    - https://www.gao.gov/assets/gao-27-109044.pdf
+    - https://www.courtlistener.com/opinion/11079308/american-academy-of-pediatrics-v-robert-f-kennedy-jr/
+    - https://www.courtlistener.com/opinion/11311260/american-academy-of-pediatrics-v-robert-f-kennedy-jr/
+    - https://www.gao.gov/assets/gao-27-108459.pdf
+    - https://www.gao.gov/assets/gao-27-108893.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25623.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25680.pdf
+  result: grant watch unchanged; hepatitis B birth dose remains the July 2, 2025 schedule cell because the March 16 order stays the January revision; no investigation opened
+publication:
+  published: false
+  files: []
+  reason: no series part and no unlabeled same-object gap; last article was 2026-12-15; this is the second consecutive rest
+validation:
+  run: false
+  result: nothing to validate
+journal:
+  - newsroom/journal/2026-12-17.md
+desk_notes:
+  - newsroom/desk/2026-12-17-r1.md
+no_binaries_committed: true
