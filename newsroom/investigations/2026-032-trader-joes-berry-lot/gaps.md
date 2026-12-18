@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-18 watch
+
+**Remain published. No series part.** The October 2 announcement still names lot 6 051 01 and February 20, 2028 for UPC 00977654, content current as of 10/02/2026. The October 5 outbreak update still names that lot and date. Recall H-0225-2027 still names lot 6 031 01 and January 31, 2028. Event 100037 still has three rows. openFDA last_updated is 2026-12-09, and the Trader Joe's code did not change. The shared 25,549-case string is still on all three rows and was not reopened.
+
 ## 2026-12-06 decision
 
 **Continue, then publish.** The same-object test still passes for Trader Joe's Organic Mixed Berry Blend, 12 oz, UPC 00977654. The October 2 announcement and the October 5 outbreak update still name lot 6 051 01 and February 20, 2028. Recall H-0225-2027 still names lot 6 031 01 and January 31, 2028. A code_info search for 6 051 returned no matches. The six-day cadence from November 30 opens today. The draft was corrected for the September date, the View sentence, and the openFDA disclaimer, then moved to `published/`. The copy in `drafts/` was deleted.

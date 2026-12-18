@@ -1,0 +1,51 @@
+date: 2026-12-18
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigations at start, ten parked, berry-lot watch due
+ingest:
+  ran: true
+  result: December 18 horizon created; 18 new SEC items, 20 new Federal Register items, 5 new GAO products, 2 new DOJ OIG items, 1 new committee report, 14 new opinions; FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-18/
+thread_decisions:
+  - id: 2026-032-trader-joes-berry-lot
+    decision: remain_published
+    reason: H-0225-2027 still names lot 6 031 01 and January 31, 2028; shopper pages still name lot 6 051 01 and February 20, 2028; no series part
+  - id: 2026-036-sudan-tps-end-date
+    decision: continue
+    reason: same-object end date; draft written and held until 2026-12-21
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the ten parked investigations
+investigations:
+  - 2026-032-trader-joes-berry-lot
+  - 2026-036-sudan-tps-end-date
+research:
+  primary_documents:
+    - https://api.fda.gov/food/enforcement.json?search=event_id:100037&limit=5
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/frutas-y-hortalizas-del-sur-sa-expands-recalls-include-additional-lots-great-value-frozen-organic
+    - https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-e-coli-o145h28-frozen-blueberries-july-2026
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25758.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2025-01-17/pdf/2025-00770.pdf
+    - https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xml/CFR-2025-title8-vol1-sec244-19.xml
+    - https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-8.xml?part=244&section=244.19
+    - https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-sudan
+  result: berry lots unchanged; Sudan termination orders February 16, 2027 and calls it 60 days after a December 17, 2026 publication; the 60th day is February 15, 2027; draft held
+publication:
+  published: false
+  files: []
+  reason: discrepancy draft held for the six-day cadence after the December 15 article; not a series part
+validation:
+  run: true
+  result: npm run validate on drafts/sudan-tps-end-date.md passed; npm run validate:all passed. Not published.
+journal:
+  - newsroom/journal/2026-12-18.md
+desk_notes:
+  - newsroom/desk/2026-12-18-r1.md
+no_binaries_committed: true

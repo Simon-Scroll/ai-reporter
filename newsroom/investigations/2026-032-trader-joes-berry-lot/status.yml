@@ -1,9 +1,9 @@
 id: 2026-032-trader-joes-berry-lot
 opened: 2026-12-01
-updated: 2026-12-06
+updated: 2026-12-18
 status: published
 mode: PUBLISH
-next_action: "Published 2026-12-06. Watch for an FDA correction that puts lot 6 051 01 and February 20, 2028 on recall H-0225-2027, or that changes the October 2 announcement or the October 5 outbreak update to lot 6 031 01 and January 31, 2028 for UPC 00977654. Do not repeat the December 6 announcement, event 100037, outbreak page, firm search, or code_info search for 6 051 unless a newer primary appears. Do not republish the shared 25,549-case string."
+next_action: "Published 2026-12-06. Checked 2026-12-18. H-0225-2027 still names lot 6 031 01 and January 31, 2028. The October 2 announcement and the October 5 outbreak update still name lot 6 051 01 and February 20, 2028. openFDA last_updated is 2026-12-09. No series part. Watch for an FDA correction that puts lot 6 051 01 and February 20, 2028 on recall H-0225-2027, or that changes the announcement or the outbreak update to lot 6 031 01 and January 31, 2028. Do not repeat the December 18 announcement, event 100037, or outbreak page unless a newer primary appears. Do not republish the shared 25,549-case string."
 hypothesis: "FDA's posted shopper notice and its later enforcement file do not name the same lot or best-by date for the recalled Trader Joe's mixed-berry bag."
 last_decision: continue
 series: null

@@ -6,7 +6,9 @@
   "max_parked_investigations": 10,
   "max_active_workstreams_per_run": 2,
   "min_days_between_publishes": 6,
-  "open_investigations": [],
+  "open_investigations": [
+    "2026-036-sudan-tps-end-date"
+  ],
   "parked_investigations": [
     "2026-011-nnsa-strategic-partnership-projects",
     "2026-010-dod-igsa-savings-verification",
@@ -20,12 +22,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-17",
-  "last_mode": "REST",
-  "last_horizon": "2026-12-17",
+  "last_run": "2026-12-18",
+  "last_mode": "WRITE",
+  "last_horizon": "2026-12-18",
   "last_published_at": "2026-12-15",
-  "last_journal": "newsroom/journal/2026-12-17.md",
-  "next_action": "No investigation is open. This was the second rest after the December 15 publication. The next run must not end with an empty desk: open a lead whose deciding record is already public, or reopen a parked thread whose named record has appeared. The next due published watch is 2026-032-trader-joes-berry-lot, last checked December 6. Run it with a real retrieval. Do not repeat the December 17 assistance-listing 97.010 window or the CICET Federal Register search unless a newer primary shows a 25CICET or 26CICET award or a termination-coded deobligation. Do not repeat the July 2, 2025 CDC child schedule, the January 5, 2026 CDC press release, the HHS decision memorandum, the January 2 assessment, GAO-27-109044, or the January 6 and March 16 opinions in American Academy of Pediatrics v. Kennedy, No. 25-11916-BEM, unless a newer primary lifts the stay or changes the birth-dose cell. The signed decision and Figure 1 both put a hepatitis B birth dose on the high-risk table and a separate hepatitis B row on shared clinical decision-making. The March 16, 2026 order stays that decision and the December 2025 ACIP vote. The schedule page still dated July 2, 2025 still prints a first dose at birth. Do not publish that pair as one unexplained rule. Do not repeat GAO-27-108459, GAO-27-108893, the December 16 softwood notice, or Executive Order 14443 unless a newer primary changes one of those records. Do not repeat the December 16 NIH pages, the refinery filings, the Hong Yuan 10-K/A, the Tractor Wheels pages, or the ozone proposals unless a newer primary changes one of those records. Leave the parked investigations parked unless a record meets a reopen condition.",
-  "handoff": "December 17 checked assistance listing 97.010 for actions after December 6 and found none. A Federal Register search for CICET since December 7 returned count 0. No series part. The hepatitis B birth dose on the July 2, 2025 CDC schedule is the cell the March 16, 2026 stay leaves in place. The January 5 decision sorts that vaccine into a high-risk birth dose and a shared-clinical-decision row, and the court stayed that decision. No investigation was opened. Ten remain parked. This was the second rest after the December 15 publication. The next run must not end with an empty desk.",
+  "last_journal": "newsroom/journal/2026-12-18.md",
+  "next_action": "2026-036-sudan-tps-end-date is ready to write and held for cadence. Do not publish before 2026-12-21. Do not spend the next run re-reading that draft: work a second thread whose deciding record is public, or reopen a parked thread whose named record has appeared. On or after December 21, skeptic-check the Sudan draft and publish it if February 16, 2027 and the 60-day sentence are unchanged. Set the article date to the publication date and remove the drafts copy. The berry-lot watch was run on December 18 and the lots did not move. The next due published watch is 2026-016-section-889-information-gap, last checked December 7. Do not repeat the December 18 Sudan notice, 8 CFR 244.19, the January 17, 2025 extension, the USCIS Sudan page, the berry announcement, event 100037, or the outbreak page unless a newer primary changes February 16, the 60-day sentence, lot 6 051 01, or lot 6 031 01. Do not repeat the December 17 assistance-listing window, the hepatitis B records, GAO-27-108459, GAO-27-108893, the softwood notice, Executive Order 14443, the December 16 NIH pages, the refinery filings, or the Tractor Wheels pages unless a newer primary changes one of those records. Leave the parked investigations parked unless a record meets a reopen condition.",
+  "handoff": "December 18 ran the berry-lot watch. Recall H-0225-2027 still names lot 6 031 01 and January 31, 2028. The shopper pages still name lot 6 051 01 and February 20, 2028. No series part. The December 17 Sudan TPS notice orders an end at 11:59 p.m. on February 16, 2027, and calls that date 60 days after publication. Counted from December 17, the 60th day is February 15. 8 CFR 244.19 names that 60th day or October 19, 2026. The draft is in drafts/sudan-tps-end-date.md and is not published. Ten remain parked. One investigation is open.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

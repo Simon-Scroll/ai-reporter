@@ -1,179 +1,188 @@
-# Horizon brief — 2026-12-17
+# Horizon brief — 2026-12-18
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-17 new of 23 since 2026-12-16.
+18 new of 24 since 2026-12-17.
 
-- NEW · **8-K - AUTOZONE INC (0000866787) (Filer)**
-  - when: 2026-12-16T17:30:16-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm
-  - Filed: 2026-12-16 AccNo: 0001171843-26-008122 Size: 381 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - HPS Net Lease Income REIT (0002107762) (Filer)**
-  - when: 2026-12-16T17:28:23-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2107762/000119312526499604/0001193125-26-499604-index.htm
-  - Filed: 2026-12-16 AccNo: 0001193125-26-499604 Size: 218 KB Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events
-- NEW · **8-K - Cytosorbents Corp (0001175151) (Filer)**
-  - when: 2026-12-16T17:26:28-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1175151/000110465926137941/0001104659-26-137941-index.htm
-  - Filed: 2026-12-16 AccNo: 0001104659-26-137941 Size: 187 KB Item 8.01: Other Events
-- NEW · **8-K - SLR Investment Corp. (0001418076) (Filer)**
-  - when: 2026-12-16T17:25:23-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1418076/000119312526499598/0001193125-26-499598-index.htm
-  - Filed: 2026-12-16 AccNo: 0001193125-26-499598 Size: 382 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Beam Therapeutics Inc. (0001745999) (Filer)**
-  - when: 2026-12-16T17:24:42-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1745999/000119312526499596/0001193125-26-499596-index.htm
-  - Filed: 2026-12-16 AccNo: 0001193125-26-499596 Size: 134 KB Item 3.02: Unregistered Sales of Equity Securities
-- NEW · **8-K - Scienture Holdings, Inc. (0001382574) (Filer)**
-  - when: 2026-12-16T17:23:44-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1382574/000149315226057076/0001493152-26-057076-index.htm
-  - Filed: 2026-12-16 AccNo: 0001493152-26-057076 Size: 9 MB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Ovintiv Inc. (0001792580) (Filer)**
-  - when: 2026-12-16T17:20:47-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1792580/000119312526499588/0001193125-26-499588-index.htm
-  - Filed: 2026-12-16 AccNo: 0001193125-26-499588 Size: 145 KB Item 5.04: Temporary Suspension of Trading Under Registrant's Employee Benefit Plans Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Goodvision AI Holding Ltd (0002026767) (Filer)**
-  - when: 2026-12-16T17:18:37-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/0001493152-26-057073-index.htm
-  - Filed: 2026-12-16 AccNo: 0001493152-26-057073 Size: 2 MB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 4.01: Changes in Registr
-- NEW · **8-K/A - MDU RESOURCES GROUP INC (0000067716) (Filer)**
-  - when: 2026-12-16T17:17:03-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/67716/000006771626000097/0000067716-26-000097-index.htm
-  - Filed: 2026-12-16 AccNo: 0000067716-26-000097 Size: 607 KB Item 5.04: Temporary Suspension of Trading Under Registrant's Employee Benefit Plans Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Cayson Acquisition Corp (0002024203) (Filer)**
-  - when: 2026-12-16T17:15:37-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2024203/000149315226057071/0001493152-26-057071-index.htm
-  - Filed: 2026-12-16 AccNo: 0001493152-26-057071 Size: 273 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing
-- NEW · **8-K - AUDDIA INC. (0001554818) (Filer)**
-  - when: 2026-12-16T17:15:17-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1554818/000168316826009590/0001683168-26-009590-index.htm
-  - Filed: 2026-12-16 AccNo: 0001683168-26-009590 Size: 635 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - DIRTT ENVIRONMENTAL SOLUTIONS LTD (0001340476) (Filer)**
-  - when: 2026-12-16T17:14:33-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1340476/000119312526499568/0001193125-26-499568-index.htm
-  - Filed: 2026-12-16 AccNo: 0001193125-26-499568 Size: 186 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - McEwen Inc. (0000314203) (Filer)**
+  - when: 2026-12-17T17:27:41-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/314203/000110465926138569/0001104659-26-138569-index.htm
+  - Filed: 2026-12-17 AccNo: 0001104659-26-138569 Size: 545 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - WILLIS LEASE FINANCE CORP (0001018164) (Filer)**
+  - when: 2026-12-17T17:26:34-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/0001193125-26-501561-index.htm
+  - Filed: 2026-12-17 AccNo: 0001193125-26-501561 Size: 663 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 5.07: Submission of Matters to a Vote of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - BLUEFLARE, INC. (0001602409) (Filer)**
+  - when: 2026-12-17T17:26:22-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1602409/000149315226057247/0001493152-26-057247-index.htm
+  - Filed: 2026-12-17 AccNo: 0001493152-26-057247 Size: 204 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K/A - Matador Resources Co (0001520006) (Filer)**
+  - when: 2026-12-17T17:25:08-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1520006/000152000626000062/0001520006-26-000062-index.htm
+  - Filed: 2026-12-17 AccNo: 0001520006-26-000062 Size: 6 MB Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Soluna Holdings, Inc (0000064463) (Filer)**
+  - when: 2026-12-17T17:21:46-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm
+  - Filed: 2026-12-17 AccNo: 0001493152-26-057244 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K/A - UNITED FIRE GROUP INC (0000101199) (Filer)**
+  - when: 2026-12-17T17:19:46-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/101199/000010119926000076/0000101199-26-000076-index.htm
+  - Filed: 2026-12-17 AccNo: 0000101199-26-000076 Size: 438 KB Item 5.04: Temporary Suspension of Trading Under Registrant's Employee Benefit Plans
+- NEW · **8-K/A - H2O AMERICA (0000766829) (Filer)**
+  - when: 2026-12-17T17:18:14-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/766829/000162828026080117/0001628280-26-080117-index.htm
+  - Filed: 2026-12-17 AccNo: 0001628280-26-080117 Size: 8 MB Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - BYLINE BANCORP, INC. (0001702750) (Filer)**
+  - when: 2026-12-17T17:18:13-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm
+  - Filed: 2026-12-17 AccNo: 0001193125-26-501547 Size: 3 MB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K/A - 5E Advanced Materials, Inc. (0001888654) (Filer)**
+  - when: 2026-12-17T17:15:22-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1888654/000119312526501546/0001193125-26-501546-index.htm
+  - Filed: 2026-12-17 AccNo: 0001193125-26-501546 Size: 3 MB Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Corvex, Inc. (0001734750) (Filer)**
+  - when: 2026-12-17T17:15:14-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1734750/000121390026130574/0001213900-26-130574-index.htm
+  - Filed: 2026-12-17 AccNo: 0001213900-26-130574 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K/A - Century Therapeutics, Inc. (0001850119) (Filer)**
+  - when: 2026-12-17T17:14:56-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1850119/000110465926138545/0001104659-26-138545-index.htm
+  - Filed: 2026-12-17 AccNo: 0001104659-26-138545 Size: 219 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - OptimumBank Holdings, Inc. (0001288855) (Filer)**
+  - when: 2026-12-17T17:14:47-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm
+  - Filed: 2026-12-17 AccNo: 0001493152-26-057241 Size: 6 MB Item 1.01: Entry into a Material Definitive Agreement Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-20 new of 20 since 2026-12-16.
+20 new of 20 since 2026-12-17.
 
-- NEW · **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas
+- NEW · **Executive Compensation Disclosure Reform**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/C1-2026-23555/executive-compensation-disclosure-reform
+  - Securities and Exchange Commission — Proposed Rule
+- NEW · **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on
   - Executive Office of the President — Presidential Document
-- NEW · **Establishing the National Compact To Defeat Violent Crime**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime
-  - Executive Office of the President — Presidential Document
-- NEW · **Airworthiness Directives; Airbus Helicopters**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25640/airworthiness-directives-airbus-helicopters
-  - Transportation Department, Federal Aviation Administration — Proposed Rule — The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model AS332C, AS332C1, AS332L, and AS332L1 helicopters. This proposed AD was prompted by an error in one of the maintenance tasks required by the airworthiness limitation section (ALS) of the maintenance documentation. This proposed AD would require repetitive torque adjustments and inspections of the bolts attaching the flexible mou
-- NEW · **Airworthiness Directives; Airbus Helicopters**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters
-  - Transportation Department, Federal Aviation Administration — Proposed Rule — The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus Helicopters Model AS350B2, AS350B3, EC130B4, and EC130T2 helicopters. This proposed AD was prompted by reports of damaged tail rotor drive shaft (TRDS) sleeves, which caused excessive wear on the TRDS due to the high temperature in the elastomeric sleeves area. This proposed AD would require repetitive inspections of the affected TRDS sleeve
-- NEW · **Lake America Technical Amendment**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment
-  - Homeland Security Department, Coast Guard — Rule — In keeping with the Executive Order titled "Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America," the Coast Guard is amending its regulations to update the name of "Lake Ontario" to "Lake America."
-- NEW · **Agency Information Collection Activities: Proposed Collection; Comment Request**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25627/agency-information-collection-activities-proposed-collection-comment-request
-  - Health and Human Services Department, Centers for Medicare & Medicaid Services — Notice — The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information (including each proposed extension or reinstatement of an existing collect
-- NEW · **Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion
-  - Environmental Protection Agency — Proposed Rule — The U.S. Environmental Protection Agency (EPA) is proposing to approve a State Implementation Plan (SIP) revision submitted by the Commonwealth of Kentucky, through the Kentucky Energy and Environment Cabinet (Cabinet), on July 3, 2025. The revision contains a second maintenance plan for the Kentucky portion of the tri-State Cincinnati- Hamilton, Ohio-Kentucky-Indiana 2008 8-hour ozone maintenance area (hereinafter referred to as the tri-State Ci
-- NEW · **Strontium Chromate From Austria: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25624/strontium-chromate-from-austria-preliminary-results-of-antidumping-duty-administrative-review
-  - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) preliminarily determines that strontium chromate from Austria was sold by Habich GmbH (Habich) in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. Interested parties are invited to comment on these preliminary results.
-- NEW · **Certain Softwood Lumber Products From Canada: Notice of Panel Decision Not in Harmony With Final Affirmative Antidumping Duty Determination Decision; Notice of Amended Final Determination; Notice of Amended Order**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25623/certain-softwood-lumber-products-from-canada-notice-of-panel-decision-not-in-harmony-with-final
-  - Commerce Department, International Trade Administration — Notice — On November 17, 2026, the North American Free Trade Agreement (NAFTA) Secretariat issued a Notice of Final Panel Action regarding its November 6, 2026, final decision in Certain Softwood Lumber Products from Canada, NAFTA File No. USA-CDA-2017-1904-03, sustaining in full the U.S. Department of Commerce's (Commerce) second remand redetermination in the antidumping duty (AD) investigation on certain softwood lumber products (softwo
-- NEW · **Passenger Vehicle and Light Truck Tires From the Socialist Republic of Vietnam: Final Results of the Countervailing Duty Administrative Review; 2024**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25622/passenger-vehicle-and-light-truck-tires-from-the-socialist-republic-of-vietnam-final-results-of-the
-  - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) determines that producers and exporters of passenger vehicle and light truck tires (PVLT) from the Socialist Republic of Vietnam (Vietnam) received countervailable subsidies during the period of review (POR) January 1, 2024, through December 31, 2024.
-- NEW · **Certain Aluminum Foil From the Sultanate of Oman: Preliminary Results of Countervailing Duty Administrative Review; 2024**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty
-  - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Oman Aluminium Rolling Company SPC (OARC), a producer and exporter of certain aluminum foil (aluminum foil) from the Sultanate of Oman (Oman). The period of review (POR) is January 1, 2024, through December 31, 2024. Interested parties are invited to comment on these preliminary results.
-- NEW · **Agency Information Collection Activities; Proposed Collection; Comment Request; TrumpIRA.gov Provider Data Collection**
-  - when: 2026-12-16
-  - url: https://www.federalregister.gov/documents/2026/12/16/2026-25620/agency-information-collection-activities-proposed-collection-comment-request-trumpiragov-provider
-  - Treasury Department — Notice — The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencies to comment on the proposed information collections listed below, in accordance with the Paperwork Reduction Act of 1995.
+- NEW · **Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25760/safety-zone-bodega-bay-bar-closure-bodega-bay-ca
+  - Homeland Security Department, Coast Guard — Rule — The Coast Guard is establishing a temporary safety zone for Bodega Bay bar between Tomales Point and Bodega Head. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with extreme weather and tidal conditions exceeding the operational limitations of Coast Guard Search and Rescue surface assets. This zone will be opened and closed via Broadcast Notice to Mariners pending current wea
+- NEW · **Termination of the Designation of Sudan for Temporary Protected Status**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status
+  - Homeland Security Department, U.S. Citizenship and Immigration Services — Notice — Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire on October 19, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Sudan no longer continues to meet
+- NEW · **Short Position and Short Activity Reporting**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting
+  - Securities and Exchange Commission — Proposed Rule — The Securities and Exchange Commission (the "Commission") is proposing to amend a rule and to rescind a related form, under the Securities Exchange Act of 1934 ("Exchange Act"), requiring institutional investment managers ("Managers") to report gross short position and activity information to the Commission. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdens
+- NEW · **Proposed Extension Information Collection; General Inquiries to State Agency Contacts**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25741/proposed-extension-information-collection-general-inquiries-to-state-agency-contacts
+  - Labor Department, Labor Statistics Bureau — Notice — The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden
+- NEW · **Radio Broadcasting Services; San Diego, Texas**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25740/radio-broadcasting-services-san-diego-texas
+  - Federal Communications Commission — Proposed Rule — This document requests comments on a proposal to amend the Table of FM Allotments, by substituting Channel 295A for vacant Channel 273A at San Diego, Texas. A staff engineering analysis determines that Channel 295A can be allotted to San Diego consistent with the Commission's minimum distance separation requirements without a site restriction at the community's reference coordinates 27-45-39 NL and 98-14-20 WL. Additionally, the staff engineeri
+- NEW · **Concrete and Masonry Construction Standard; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25739/concrete-and-masonry-construction-standard-extension-of-the-office-of-management-and-budgets-omb
+  - Labor Department, Occupational Safety and Health Administration — Notice — OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Concrete and Masonry Construction Standard.
+- NEW · **Agency Information Collection Activities; Submission for OMB Review; Comment Request; Rock Burst Control Plan (Pertains to Underground Metal/Nonmetal Mines)**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25738/agency-information-collection-activities-submission-for-omb-review-comment-request-rock-burst
+  - Labor Department — Notice — The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.
+- NEW · **Personal Protective Equipment for General Industry; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25737/personal-protective-equipment-for-general-industry-extension-of-the-office-of-management-and-budgets
+  - Labor Department, Occupational Safety and Health Administration — Notice — OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Personal Protective Equipment for General Industry.
+- NEW · **Powered Industrial Trucks Standard; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25736/powered-industrial-trucks-standard-extension-of-the-office-of-management-and-budgets-omb-approval-of
+  - Labor Department, Occupational Safety and Health Administration — Notice — OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Powered Industrial Trucks Standard.
+- NEW · **Certain Liquid Transfer Devices With an Integral Vial Adapter; Notice of a Commission Determination To Institute a Modification Proceeding**
+  - when: 2026-12-17
+  - url: https://www.federalregister.gov/documents/2026/12/17/2026-25735/certain-liquid-transfer-devices-with-an-integral-vial-adapter-notice-of-a-commission-determination
+  - International Trade Commission — Notice — Notice is hereby given that the U.S. International Trade Commission ("Commission") has determined to institute a modification proceeding to determine whether importation of certain products violates the limited exclusion order and cease and desist order issued in this investigation.
 
 ## gao
-10 new of 20 since 2026-12-16.
+5 new of 20 since 2026-12-17.
 
-- NEW · **Foreign Assistance: State Should Establish a Process to Apply Humanitarian Aid Law**
+- NEW · **Defense Health Care: DOD Can Strengthen Tools to Support Civilian Personnel Hiring and Retention**
+  - when: Thu, 17 Dec 2026 07:21:31 -0500
+  - url: https://www.gao.gov/products/gao-27-108107
+  - pdf: https://www.gao.gov/assets/gao-27-108107.pdf
+  - What GAO Found The Department of Defense (DOD) can use a variety of hiring authorities and incentives—both DOD-specific and government-wide—to recruit and retain civilian health care personnel. From fiscal year 2023 through fiscal year 2025, DOD medical facilities used the government-wide and DOD-specific direct-hire authorities to hire civilian personnel for more than 85 percent of hiring actions (see figure). DOD also increased its use of monetary and nonmonetary incentives during that period
+- NEW · **Economic Development Administration: Rural Grantees Reported Benefits but Housing Challenges Affected Some Projects**
+  - when: Thu, 17 Dec 2026 07:27:25 -0500
+  - url: https://www.gao.gov/products/gao-27-108600
+  - pdf: https://www.gao.gov/assets/gao-27-108600.pdf
+  - What GAO Found In fiscal years 2019 and 2024, grantees in rural counties received a smaller share of total Economic Development Administration (EDA) grant dollars than those in urban counties but more grant dollars per resident from selected grant programs. EDA awarded over $630 million in grants in fiscal year 2019 and over $1 billion in fiscal year 2024. In both years, most counties in the U.S. had no EDA grantees, and most Tribes received no grants. In each year, grantees in rural counties r
+- NEW · **Retirement Accounts: Wealth Accumulation Strategies and International Policies on Lifetime Limits**
+  - when: Thu, 17 Dec 2026 06:53:37 -0500
+  - url: https://www.gao.gov/products/gao-27-107838
+  - pdf: https://www.gao.gov/assets/gao-27-107838.pdf
+  - What GAO Found Households with large retirement account balances, defined as $1 million or more, tended to be older, more educated, and were more often White (non-Hispanic) than households with smaller positive retirement account balances, according to GAO’s analysis of the Federal Reserve’s 2022 Survey of Consumer Finances (SCF). Households with $1 million or more represent a small portion of all households—less than 9 percent of all 2022 SCF households with positive retirement account balance
+- NEW · **Military Officer Performance: Actions Needed to Strengthen Reserve and Guard Evaluation Processes**
+  - when: Thu, 17 Dec 2026 07:31:52 -0500
+  - url: https://www.gao.gov/products/gao-27-108424
+  - pdf: https://www.gao.gov/assets/gao-27-108424.pdf
+  - What GAO Found The military services have developed and implemented service-specific systems and processes for evaluating and documenting officer performance. These systems and processes are similar for active and reserve component officer performance evaluations, with minor variations in the timing of the ratings across services and among components. Military service guidance indicates that an officer evaluation should be an accurate and timely summary of performance. However, GAO’s analysis
+- NEW · **Air Traffic Management: FAA Has Yet to Address Safety and Efficiency Concerns Related to Severe Weather and Changing Conditions**
+  - when: Thu, 17 Dec 2026 07:19:13 -0500
+  - url: https://www.gao.gov/products/gao-27-107761
+  - pdf: https://www.gao.gov/assets/gao-27-107761.pdf
+  - What GAO Found The Federal Aviation Administration (FAA) has a Plan-Execute-Review-Train-Improve (PERTI) process to help airlines prepare for and respond to changing conditions, such as severe weather. Aviation stakeholders said that the PERTI process is generally helpful but identified several problem areas that affected their ability to adjust to changing conditions and minimize flight cancellations and delays. For example, many stakeholders said that the “Review” part of PERTI was not thorou
+- **Foreign Assistance: State Should Establish a Process to Apply Humanitarian Aid Law**
   - when: Wed, 16 Dec 2026 07:08:53 -0500
   - url: https://www.gao.gov/products/gao-27-108621
   - pdf: https://www.gao.gov/assets/gao-27-108621.pdf
   - What GAO Found State has not established a process to apply Section 620I, and officials have not identified who is responsible for applying the law or defined terms in the statute. DOD officials said they defer to State about applying the law. State officials said they do not have a written process because they consider potential Section 620I violations on a case-by-case basis. Officials added that bureaus with relevant information are generally involved in these considerations but did not i
-- NEW · **Customs and Border Protection: Actions Needed to Better Manage Risks of Vehicle Pursuits**
+- **Customs and Border Protection: Actions Needed to Better Manage Risks of Vehicle Pursuits**
   - when: Wed, 16 Dec 2026 07:17:46 -0500
   - url: https://www.gao.gov/products/gao-27-108459
   - pdf: https://www.gao.gov/assets/gao-27-108459.pdf
   - What GAO Found A U.S. Customs and Border Protection (CBP) vehicular pursuit occurs when a CBP officer or agent chases a subject who has failed to yield to a CBP traffic stop or at a port of entry or checkpoint. In addition, CBP vehicular immobilizations (e.g., offensive driving techniques or vehicle immobilization devices) are uses of force that CBP may employ to stop a fleeing subject’s vehicle and may occur during a vehicular pursuit. CBP engaged in over 7,000 vehicular pursuits and over 2,00
-- NEW · **Juvenile Justice: DOJ Has Limited Authority to Protect Youth in Non-Federal Detention Facilities**
+- **Juvenile Justice: DOJ Has Limited Authority to Protect Youth in Non-Federal Detention Facilities**
   - when: Wed, 16 Dec 2026 07:12:13 -0500
   - url: https://www.gao.gov/products/gao-27-108826
   - pdf: https://www.gao.gov/assets/gao-27-108826.pdf
   - What GAO Found The Department of Justice (DOJ) has limited authority to protect youth in juvenile justice facilities which are operated by state, local, tribal, or private entities. Specifically, two DOJ components have some authority related to the safety of youth in facilities. First, within the Office of Justice Programs, the Office of Juvenile Justice and Delinquency Prevention’s authority to protect youth is limited to its administration of the Title II Formula Grants program, which suppor
-- NEW · **U.S. Army Corps of Engineers: Status of the Use of Other Transaction Agreements for Civil Works Prototypes**
+- **U.S. Army Corps of Engineers: Status of the Use of Other Transaction Agreements for Civil Works Prototypes**
   - when: Wed, 16 Dec 2026 07:18:28 -0500
   - url: https://www.gao.gov/products/gao-27-109094
   - pdf: https://www.gao.gov/assets/gao-27-109094.pdf
   - What GAO Found The Water Resources Development Act of 2022 (2022 act) authorized the U.S. Army Corps of Engineers to use other transaction (OT) agreements. OT agreements differ from federal procurement contracts, cooperative agreements, and grants in that they are not subject to the same federal laws and regulations. The Corps can use OT agreements to carry out prototype projects and follow-on contracts that support research activities for its civilian civil works programs. Historically, OT agr
-- NEW · **Federal Law Enforcement: Case Filed and Violation Found Under 2023 Criminal Sexual Acts Law**
+- **Federal Law Enforcement: Case Filed and Violation Found Under 2023 Criminal Sexual Acts Law**
   - when: Wed, 16 Dec 2026 07:32:32 -0500
   - url: https://www.gao.gov/products/gao-27-109353
   - pdf: https://www.gao.gov/assets/gao-27-109353.pdf
   - What GAO Found The Consolidated Appropriations Act, 2022, contains a provision, codified at 18 U.S.C. § 2243(c), making it unlawful for someone, while acting in their capacity as a federal law enforcement officer, to knowingly engage in a sexual act with an individual who is under arrest, under supervision, in detention, or in federal custody. According to a 2022 Department of Justice (DOJ) report, consent is not a defense to a violation of 18 U.S.C. § 2243(c) and therefore federal law enforcem
-- NEW · **Security of Taxpayer Information: ICE Needs to Take Immediate Action to Address Inadequate Oversight of Safeguards**
+- **Security of Taxpayer Information: ICE Needs to Take Immediate Action to Address Inadequate Oversight of Safeguards**
   - when: Wed, 16 Dec 2026 07:15:40 -0500
   - url: https://www.gao.gov/products/gao-27-108684
   - pdf: https://www.gao.gov/assets/gao-27-108684.pdf
   - What GAO Found U.S. Immigration and Customs Enforcement (ICE), within the Department of Homeland Security (DHS), cannot ensure it is adequately safeguarding taxpayer information. The Department of the Treasury’s Internal Revenue Service (IRS) tax information security guidelines require agencies that receive federal taxpayer information to designate senior officials responsible for safeguarding responsibilities to ensure compliance with agency standards and procedures. Examples of these responsi
-- NEW · **Weapon System Sustainment: Mission Capable Rates Decreased and Operating and Support Costs Increased for Most Aircraft**
+- **Weapon System Sustainment: Mission Capable Rates Decreased and Operating and Support Costs Increased for Most Aircraft**
   - when: Wed, 16 Dec 2026 08:15:19 -0500
   - url: https://www.gao.gov/products/gao-27-109568
   - pdf: https://www.gao.gov/assets/gao-27-109568.pdf
   - What GAO Found GAO found that the average mission capable rate for nearly two-thirds of 53 selected aircraft decreased between fiscal years 2016 and 2025, but trends varied in the military services. The mission capable rate is the percentage of total time the aircraft can fly and perform at least one mission. The average mission capable rate increased for the Navy and Marine Corps aircraft and decreased for the Air Force and Army aircraft. The largest single-year increase in the average mission
-- NEW · **Federal Customer Experience: Leadership Needed to Ensure Government Service Delivery Improvement Act Is Effectively Implemented**
-  - when: Wed, 16 Dec 2026 07:23:01 -0500
-  - url: https://www.gao.gov/products/gao-27-108816
-  - pdf: https://www.gao.gov/assets/gao-27-108816.pdf
-  - What GAO Found Federal agencies deliver a wide range of public services, from providing housing assistance to educating visitors at national parks. The Government Service Delivery Improvement Act of 2025 (GSDIA) was enacted to create leadership and accountability in service delivery and improve customer experience. The Office of Management and Budget (OMB) has made some progress implementing GSDIA. For example, OMB appointed a Federal Lead in 2025 who began to coordinate implementation discuss
-- NEW · **Oil and Gas: BLM Uses Various Procedures to Ensure Compliance with Acreage Limits, Which Are Rarely Exceeded**
-  - when: Wed, 16 Dec 2026 14:49:56 -0500
-  - url: https://www.gao.gov/products/gao-27-108893
-  - pdf: https://www.gao.gov/assets/gao-27-108893.pdf
-  - What GAO Found By statute, a company—person, association, or corporation—is limited to leasing 246,080 acres of federal land for oil and gas development in each state without producing oil and gas, with certain exemptions. In Alaska, this limit is 300,000 acres in each of two defined leasing districts. Of the 640 million acres of federal land, 21 million acres were leased, according to the Department of the Interior’s Bureau of Land Management (BLM) data, as of the end of fiscal year 2025. Tot
-- NEW · **Hepatitis B: Trends, Vaccines, and Testing During Pregnancy**
-  - when: Wed, 16 Dec 2026 07:28:09 -0500
-  - url: https://www.gao.gov/products/gao-27-109044
-  - pdf: https://www.gao.gov/assets/gao-27-109044.pdf
-  - What GAO Found Since 1980, the Department of Health and Human Services (HHS) has set a goal of reducing the rate of acute hepatitis B. Centers for Disease Control and Prevention (CDC) data show the rate of newly reported acute cases per 100,000 people has decreased since the mid-1980s and has remained generally low—most recently, 0.7 cases per 100,000 in 2023. However, that remains above HHS’s goal of decreasing the rate to 0.1 cases for every 100,000 by 2030. In addition, newly reported chroni
-- **Engagement Schedules: Opportunities Exist to Improve GAO’s Project Management Practices**
-  - when: Tue, 15 Dec 2026 12:30:51 -0500
-  - url: https://www.gao.gov/products/oig-27-03
-  - What the OIG Found GAO issued over 700 engagement-related products in fiscal year (FY) 2024. During the initial stages of an engagement, GAO estimates staff resource allocations and identifies preliminary milestone dates to establish an “original baseline schedule.” GAO adequately estimated the number of staff days required for its engagements. However, the agency missed its baseline schedules at least 75 percent of the time. While GAO maintained change controls over staff day usage, it did no
-- **GAOverview: Online Fraud-Promoting Activities**
-  - when: Tue, 15 Dec 2026 06:53:23 -0500
-  - url: https://www.gao.gov/products/gao-27-109489
-  - pdf: https://www.gao.gov/assets/gao-27-109489.pdf
-  - Fraudsters engage in fraud-promoting activities on internet platforms like social media sites and electronic messaging forums. Why This Matters Fraud poses a significant risk to the integrity of federal programs—costing taxpayers hundreds of billions of dollars annually—and erodes public trust in government. Online fraud-promoting activities and materials can amplify the risk of fraud against government programs. Preventing fraud before it happens is more cost-effective than attempting to
 
 ## doj-oig
-1 new of 10 since 2026-12-16.
+2 new of 10 since 2026-12-17.
 
-- NEW · **Informe semestral al Congreso del 1 de abril de 2026 al 30 de septiembre de 2026**
+- NEW · **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
+  - when: Thu, 17 Dec 2026 15:00:00 +0000
+  - url: https://oig.justice.gov/reports/notification-gaps-regarding-whistleblower-reprisal-protections-employees-federal-bureau
+  - Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients @media only screen and (min-width: px) { { height: px; } } mbarnes Thu, 12/17/2026 - 10:00 Posted Date December 17, 2026 Report Number 27-016 Component Federal Bureau of Investigation Other Component Report Type Management Advisory Memorandum Number of Recommendations 0 Number of Recommendations 1
+- NEW · **DOJ OIG Releases Management Advisory Memorandum Regarding Gaps in the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
+  - when: Thu, 17 Dec 2026 14:38:58 +0000
+  - url: https://oig.justice.gov/news/doj-oig-releases-management-advisory-memorandum-regarding-gaps-whistleblower-reprisal
+  - DOJ OIG Releases Management Advisory Memorandum Regarding Gaps in the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients mbarnes Thu, 12/17/2026 - 09:38 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of a management advisory memorandum to the Office of the Deputy Attorney General and the Federal Bureau of Investigation (FBI) regarding gaps in whistleblower reprisal protect
+- **Informe semestral al Congreso del 1 de abril de 2026 al 30 de septiembre de 2026**
   - when: Wed, 16 Dec 2026 22:00:02 +0000
   - url: https://oig.justice.gov/informe-semestral-al-congreso-del-1-de-abril-de-2026-al-30-de-septiembre-de-2026
   - Informe semestral al Congreso del 1 de abril de 2026 al 30 de septiembre de 2026 Lea el informe mbarnes Wed, 12/16/2026 - 17:00 Fecha de publicación November 23, 2026 Tipo de informe Semiannual Report Costos cuestionados $6,167,845 Número de recomendaciones 256 Informe semestral al Congreso (inglés) Semiannual Report to Congress April 1, 2026–September 30, 2026
@@ -205,18 +214,15 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - when: Tue, 24 Nov 2026 17:11:06 +0000
   - url: https://oig.justice.gov/reports/audit-assets-forfeiture-fund-and-seized-asset-deposit-fund-annual-financial-statements-12
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
-- **Audit of the U.S. Department of Justice Annual Financial Statements Fiscal Year 2026**
-  - when: Tue, 24 Nov 2026 16:46:01 +0000
-  - url: https://oig.justice.gov/reports/audit-us-department-justice-annual-financial-statements-fiscal-year-2026
-  - Audit of the U.S. Department of Justice Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 11:46 Posted Date November 24, 2026 Report Number 27-008 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 7
-- **Audit of the Office on Violence Against Women Grant Awarded to the West Virginia Foundation for Rape Information and Services, Inc., Fairmont, West Virginia**
-  - when: Tue, 24 Nov 2026 15:11:40 +0000
-  - url: https://oig.justice.gov/reports/audit-office-violence-against-women-grant-awarded-west-virginia-foundation-rape-information
-  - Audit of the Office on Violence Against Women Grant Awarded to the West Virginia Foundation for Rape Information and Services, Inc., Fairmont, West Virginia @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 10:11 Posted Date November 24, 2026 Report Number 27-007 Component Office on Violence Against Women Report Type Audit Number of Recommendations 0
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-16.
+1 new of 20 since 2026-12-17.
 
+- NEW · **H. Rept. 119-898 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE TROY NEHLS**
+  - when: 2026-11-24
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt898
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt898/pdf/CRPT-119hrpt898.pdf
+  - Committee on Ethics
 - **S. Rept. 119-179 — CHILDREN&apos;S HEALTH, ADVANCEMENT, TRUST, BOUNDARIES, AND OVERSIGHT IN TECHNOLOGY ACT**
   - when: 2026-12-03
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt179
@@ -272,66 +278,61 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt168
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt168/pdf/CRPT-119srpt168.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-170 — CHILDREN&apos;S ARTIFICIAL INTELLIGENCE TOY SAFETY ACT OF 2026**
-  - when: 2026-11-30
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt170
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt170/pdf/CRPT-119srpt170.pdf
-  - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-18 new of 20 since 2026-12-16.
+14 new of 20 since 2026-12-17.
 
-- NEW · **Amazon.Com, Services LLC v. National Labor Relations Board**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436325/amazoncom-services-llc-v-national-labor-relations-board/
-  - USCA11 Case: 24-13819 Document: 103-1 Date Filed: 12/16/2026 Page: 1 of 30 FOR PUBLICATION In the United States Court of Appeals For the Eleventh Circuit ____________________ No. 24-13819 ____________________ AMAZON.COM, SERVICES LLC, Original document
-- NEW · **Hossain v. Blanche**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436424/hossain-v-blanche/
-  - 23-6986-ag Hossain v. Blanche United States Court of Appeals For the Second Circuit August Term, 2025 (Submitted: November 21, 2025 Decided: December 16, 2026) Docket No. 23-6986-ag _____________________________________ SAJJAD HOSSAIN, Petitioner, Original document
-- NEW · **Matthew Miller v. Hamilton Cnty., Tenn.**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11437751/matthew-miller-v-hamilton-cnty-tenn/
-  - RECOMMENDED FOR PUBLICATION Pursuant to Sixth Circuit I.O.P. 32.1(b) File Name: 26a0326p.06 UNITED STATES COURT OF APPEALS FOR THE SIXTH CIRCUIT ┐ MATTHEW DREW MILLER, │ Plaintiff-Appellant Original document
-- NEW · **John Doe 1 v. Miami Twp., Ohio**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11437755/john-doe-1-v-miami-twp-ohio/
-  - RECOMMENDED FOR PUBLICATION Pursuant to Sixth Circuit I.O.P. 32.1(b) File Name: 26a0325p.06 UNITED STATES COURT OF APPEALS FOR THE SIXTH CIRCUIT ┐ JOHN DOE 1, et al., │ Plaintiffs-Appellants Original document
-- NEW · **Project on Government Oversight, Inc. v. United States Department of Justice**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11437762/project-on-government-oversight-inc-v-united-states-department-of/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA PROJECT ON GOVERNMENT OVERSIGHT, INC., Plaintiff, Civil Action No. 25-2888 (TSC) v. U.S. DEPARTMENT OF JUSTICE, Defendant. MEMORANDUM OPINION Plaintiff Project on Government Oversight, a nonprofit government watchdog group, brings Original document
-- NEW · **United States v. Christopher Miller**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436427/united-states-v-christopher-miller/
-  - In the United States Court of Appeals For the Seventh Circuit ____________________ Nos. 25-2093 &amp; 25-2222 UNITED STATES OF AMERICA, Plaintiﬀ-Appellee, v. JAYDEN BERTRAM and CHRISTOPHER MILLER, Defendants-Appellants. ____________________ Appeals from the United States Original document
-- NEW · **United States v. Griego**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436696/united-states-v-griego/
-  - Appellate Case: 25-2085 Document: 28 Date Filed: 12/16/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 16, 2026 Original document
-- NEW · **United States v. Dante Beard**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436428/united-states-v-dante-beard/
-  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3519 ___________________________ United States of America Plaintiff - Appellee v. Dante Tyrone Beard Defendant Original document
-- NEW · **Young v. Foley**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11437376/young-v-foley/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ) CORRETTA YOUNG, ) ) Plaintiff, ) ) v. ) Civil Action No. 19-cv-1373 (TSC) ) PATRICK J Original document
-- NEW · **State of Texas v. Johnson & Johnson**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436996/state-of-texas-v-johnson-johnson/
-  - Case: 25-40755 Document: 59-1 Page: 1 Date Filed: 12/16/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 25-40755 December 16, 2026 Original document
-- NEW · **Williams v. National Aeronautics and Space Administration**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436329/williams-v-national-aeronautics-and-space-administration/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA DAVID WILLIAMS, et al., Plaintiffs, v. Case No. 26-cv-564 (CRC) NATIONAL AERONAUTICS AND SPACE ADMINISTRATION, et al., Defendants. MEMORANDUM OPINION NASA is best known for its exploration of space. This litigation concerns more terrestrial Original document
-- NEW · **Raskin v. Build a Sign LLC**
-  - when: 2026-12-16T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11436435/raskin-v-build-a-sign-llc/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA EVAN RASKIN, Plaintiff, Civil Action No. 26 - 2428 (SLS) v. Judge Sparkle L. Sooknanan BUILD A SIGN, LLC, Defendant. MEMORANDUM OPINION Evan Raskin, a D.C.-based amateur painter, brought Original document
+- NEW · **United States v. Oladipo**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449860/united-states-v-oladipo/
+  - United States Court of Appeals For the First Circuit No. 25-1080 UNITED STATES, Appellee, v. OLAREWAJU JAMES OLADIPO, Defendant, Appellant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MASSACHUSETTS [Hon. Allison D. Burroughs, U.S. District Judge] Before Original document
+- NEW · **United States v. Ullah**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448505/united-states-v-ullah/
+  - 21-1058 United States of America v. Ullah In the United States Court of Appeals for the Second Circuit August Term 2021 Argued: April 27, 2022 Decided: April 21, 2026 Amended: December 17, 2026 No. 21-1058 Original document
+- NEW · **American Independent Foundation v. X Corp.**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449304/american-independent-foundation-v-x-corp/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA THE BONNER GROUP, Petitioner, v. Case No. 26-mc-129-RJL-MJS X CORP., Respondent. AMERICAN INDEPENDENT FOUNDATION, Petitioner, v. Case No. 26-mc-130-RJL-MJS X CORP., Respondent. Original document
+- NEW · **DeSilva v. Guardian Life Insurance Co. of America**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449862/desilva-v-guardian-life-insurance-co-of-america/
+  - United States Court of Appeals For the First Circuit No. 25-1441 JANATH DESILVA, Plaintiff, Appellant, v. THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA, Defendant, Appellee, FINANCIAL SERVICES INSTITUTE, INC. LONG-TERM DISABILITY PLAN, Defendant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR Original document
+- NEW · **Bonner Group v. X Corp.**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449303/bonner-group-v-x-corp/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA THE BONNER GROUP, Petitioner, v. Case No. 26-mc-129-RJL-MJS X CORP., Respondent. AMERICAN INDEPENDENT FOUNDATION, Petitioner, v. Case No. 26-mc-130-RJL-MJS X CORP., Respondent. Original document
+- NEW · **Ronnie Dollar v. Derek Adams**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448515/ronnie-dollar-v-derek-adams/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3012 ___________________________ Ronnie Dollar Plaintiff - Appellee v. Derek Adams, individually and in his official capacity as Chief Deputy Sheriff of Original document
+- NEW · **United States v. Konold**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449706/united-states-v-konold/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA UNITED STATES OF AMERICA v. Criminal Action No. 21-160-3 (TJK) FELICIA KONOLD, Defendant. MEMORANDUM ORDER Felicia Konold pleaded guilty in November 2023 to a felony in connection with the attack on the U.S. Capitol on January 6, 2021. See ECF Nos. 206–07. Then in Original document
+- NEW · **X Corp v. Media Matters**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11449078/x-corp-v-media-matters/
+  - Case: 24-10900 Document: 167-1 Page: 1 Date Filed: 12/17/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 24-10900 December 17, 2026 Original document
+- NEW · **Cooper v. Collins**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448533/cooper-v-collins/
+  - Case: 25-1166 Document: 42 Page: 1 Filed: 12/17/2026 United States Court of Appeals for the Federal Circuit ______________________ JOHN A. COOPER, Claimant-Appellant v. DOUGLAS A. COLLINS, SECRETARY OF VETERANS AFFAIRS, Respondent-Appellee ______________________ 2025-1166 ______________________ Original document
+- NEW · **Kove Io, Inc. v. Amazon Web Services, Inc.**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448530/kove-io-inc-v-amazon-web-services-inc/
+  - Case: 24-2350 Document: 81 Page: 1 Filed: 12/17/2026 United States Court of Appeals for the Federal Circuit ______________________ KOVE IO, INC., Plaintiff-Appellee v. AMAZON WEB SERVICES, INC., Defendant-Appellant ______________________ 2024-2350 ______________________ Appeal from the United States Original document
+- NEW · **Emily Tvrdy v. Michael Hilgers**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448516/emily-tvrdy-v-michael-hilgers/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 26-2943 ___________________________ Emily Tvrdy; Amanda Musilek Plaintiffs - Appellants v. Michael Hilgers, in his official capacity as the Attorney General of the State of Nebraska; Original document
+- NEW · **RJ's International Trading, LLC v. Crown Castle South, LLC**
+  - when: 2026-12-17T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11448518/rjs-international-trading-llc-v-crown-castle-south-llc/
+  - USCA11 Case: 22-11977 Document: 43-1 Date Filed: 12/17/2026 Page: 1 of 6 FOR PUBLICATION In the United States Court of Appeals For the Eleventh Circuit ____________________ No. 22-11977 ____________________ RJ’S INTERNATIONAL TRADING, LLC, Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-16.
+0 new of 22 since 2026-12-17.
 
 - **[DRUG Class II] Evaric Pharmaceuticals Inc. — D-0197-2027**
   - when: 2026-12-09

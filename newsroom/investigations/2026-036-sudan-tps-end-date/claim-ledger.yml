@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "Federal Register Doc. 2026-25758, issued December 17, 2026, terminates Sudan TPS at 11:59 p.m. on February 16, 2027. Filed December 16, 2026, at 11:15 a.m."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The notice says a 60-day transition is sufficient and that termination is effective 60 days from publication. It extends certain EADs through February 16, 2027, and footnote 51 quotes 8 CFR 244.19."
+    status: supported
+    evidence: [E1]
+  - id: C3
+    type: fact
+    text: "The notice estimates 2,018 current approved beneficiaries as of August 4, 2026."
+    status: supported
+    evidence: [E1]
+  - id: C4
+    type: fact
+    text: "The USCIS Sudan page says the termination is effective February 16, 2027, 60 days after publication, and that employment cards are extended through that date during a 60-day transition."
+    status: supported
+    evidence: [E2]
+  - id: C5
+    type: fact
+    text: "8 CFR 244.19 ends TPS on the 60th day after publication of the termination notice, or on the last day of the most recent extension."
+    status: supported
+    evidence: [E3]
+  - id: C6
+    type: fact
+    text: "The January 17, 2025 extension runs through October 19, 2026, and says approximately 1,900 beneficiaries are eligible to re-register. The December 17 notice says protection continued past that expiration until an announcement."
+    status: supported
+    evidence: [E1, E4]
+  - id: C7
+    type: inference
+    text: "Sixty days after December 17, 2026 is February 15, 2027. February 16 is the 61st day. Sixty days after the December 16 filing date is February 14, 2027."
+    status: supported
+    evidence: [E1]
