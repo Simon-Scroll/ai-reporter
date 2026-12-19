@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T07:03:51.165Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:02:31.099Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 21,
-      "new": 17,
+      "count": 23,
+      "new": 15,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 0,
+      "new": 20,
       "error": null
     },
     {
       "name": "gao",
       "count": 20,
-      "new": 0,
+      "new": 8,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 3,
+      "new": 0,
       "error": null
     },
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 20,
+      "new": 18,
       "error": null
     },
     {

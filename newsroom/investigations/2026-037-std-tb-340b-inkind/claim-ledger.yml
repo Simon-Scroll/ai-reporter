@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "Federal Register document 2026-25841, published December 18, 2026, says that as of July 2026, 60 percent (2,893 of 4,858) of active STD clinics and 37 percent (741 of 2,017) of active TB clinics claim 340B eligibility based solely on in-kind products or services. Footnote 4 cites https://340bopais.hrsa.gov."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The same notice says entities eligible and participating as of December 31, 2026, by receipt of only in-kind contributions, may continue to obtain covered outpatient drugs at or below the 340B ceiling price through December 31, 2027. Beginning January 1, 2027, an entity not approved as of December 31, 2026, will not be eligible under section 340B(a)(4)(K) solely on in-kind contributions. The interpretive rule is effective January 1, 2027."
+    status: supported
+    evidence: [E1]
+  - id: C3
+    type: fact
+    text: "Withdrawn. The first count kept one row per 340B ID. The export has one row per support record. On a solely-in-kind count, 2,927 of 4,903 participating STD entities and 744 of 2,019 participating TB entities have only in-kind rows."
+    status: withdrawn
+    evidence: [E2]
+  - id: C4
+    type: fact
+    text: "On that same export, reconstructing participation to July 31, 2026 gives 4,850 STD entities, of which 2,887 have only in-kind rows, and 2,017 TB entities, of which 741 have only in-kind rows. The TB figures match the notice."
+    status: supported
+    evidence: [E2]
+  - id: C5
+    type: fact
+    text: "HRSA's 2025 covered-entity purchase table lists Sexually Transmitted Disease Clinics at $2,860,922,521 and Tuberculosis Clinics at $13,074,491. The 2024 table lists $2,256,706,191 and $9,101,397."
+    status: supported
+    evidence: [E3, E4]
+  - id: C6
+    type: fact
+    text: "The public OPAIS detail page for STD00612, retrieved December 19, 2026, shows Nature Of Support. The HRSA FAQ page retrieved the same day still contains the in-kind question and answer."
+    status: supported
+    evidence: [E5, E6]
+  - id: C7
+    type: inference
+    text: "Withdrawn. The 177 and 23 differences used the first-row count. On the solely-in-kind July 31 reconstruction, TB is 741 of 2,017, matching the notice, and STD is 2,887 of 4,850 against 2,893 of 4,858."
+    status: withdrawn
+    evidence: [E1, E2]

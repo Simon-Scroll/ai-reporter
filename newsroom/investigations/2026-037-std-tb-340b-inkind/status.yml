@@ -1,0 +1,11 @@
+id: 2026-037-std-tb-340b-inkind
+opened: 2026-12-19
+updated: 2026-12-19
+status: killed
+mode: KILL
+next_action: "Killed December 19. Do not reopen unless a public July OPAIS extract, or a later export, changes the solely-in-kind counts away from the notice after the both-row entities are excluded. Do not reuse the first-row counts 3,070 and 764."
+hypothesis: "HRSA's December 18, 2026 notice says that as of July 2026, 2,893 of 4,858 active STD entities and 741 of 2,017 active TB entities claimed 340B eligibility solely on in-kind support. The public OPAIS export on December 19, 2026 marks 3,070 of 4,903 participating STD entities and 764 of 2,019 participating TB entities as in-kind."
+series: null
+part: null
+consecutive_continue_without_new_primary: 0
+last_decision: kill

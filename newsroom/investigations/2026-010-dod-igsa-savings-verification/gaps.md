@@ -28,6 +28,10 @@ Reopen only when a signed Fort Leonard Wood approval letter, cost-benefit analys
 
 Parked because the 2026-09-14 horizon supplied no new Army or IGSA execution record and the approval-channel retrieval action remained the same as the prior run. Reopen only when a signed approval letter, cost-benefit analysis, payment/reconciliation record, or statutory certification becomes public.
 
+## 2026-12-19 reopen check
+
+**Remain parked.** A Federal Register API search for the exact phrase "intergovernmental support agreement", publication date on or after 2026-12-12, returned count 0. sha256 `365ce5b210d412c1b92e80f940a0f296ef1f2549af821b41ae6b509ef6b73efe`. That window is later than the December 11 search. No signed Fort Leonard Wood approval letter, cost-benefit analysis, payment record, or statutory certification was in the result. The same-object test still fails.
+
 ## 2026-12-11 reopen check
 
 **Remain parked.** A Federal Register API search for the exact phrase "intergovernmental support agreement", publication date on or after 2026-01-01, returned count 0. sha256 `485cdb5f76c112261bdeaf9a4059babf9b4f15ffe2636f7c32992cc152d56898`. That channel is not the November 26 USAspending query or the Army policy-page search. No signed Fort Leonard Wood approval letter, cost-benefit analysis, payment record, or statutory certification was in the result. The same-object test still fails.

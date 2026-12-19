@@ -97,3 +97,12 @@
 - Locator: §§ 4.203-1(a), (b)(1), and (e); 4.203-2(a); 4.208.
 - Excerpt: SAM remains the primary method for entity-level representations and certifications. Purchases under the micro-purchase threshold that use a governmentwide commercial purchase card are excepted from active SAM registration. When registration is not required, the contracting officer collects offeror identifying information and entity-level representations at the offer. Registered actions point to SAM. Nonregistered actions point to the offer.
 - Boundary: The page hash changed from the November 28 retrieval. The operative sections did not. The page still does not identify a public searchable offer-level repository for purchase-card transactions. No series part.
+
+## E13 — Current RFO FAR Part 4 watch check
+
+- URL: https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4
+- Retrieved: 2026-12-19
+- sha256: b7badb29d76110f479a2e7f5ef59b54cedcde499ad65783a34d5c7ad3468b6f4
+- Locator: §§ 4.203-1(b)(1) and (e); 4.203-2(a); 4.208.
+- Excerpt: Purchases under the micro-purchase threshold that use a Governmentwide commercial purchase card as the method of purchase and payment are excepted from the active SAM registration requirement. When SAM registration is not required, the contracting officer must collect certain offeror identifying information and entity-level representations and certifications at the time of receipt of an offer or quotation.
+- Boundary: The page hash differs from the December 7 retrieval. The operative exception is unchanged. The page still names no public searchable offer-level repository. No series part.

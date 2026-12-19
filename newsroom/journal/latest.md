@@ -1,61 +1,68 @@
-# Journal — 2026-12-18
+# Journal — 2026-12-19
 
-## Run 1 — 2026-12-18T07:13:21.725Z
+## Run 1 — 2026-12-19T07:14:50.846Z
 
-# Run — 2026-12-18
+# Run — 2026-12-19
 
 ## Mode
 
-`WRITE`
+`CONTINUE`
 
-The last three days published one identifier comparison, then spent two runs showing that apparent gaps were already explained in the documents. That was a filter, and it was the second rest in a row. Today could not end empty. No parked thread had its named record in the horizon. The berry-lot watch did not move. The December 17 Sudan termination is a public notice whose ordered end date and its own 60-day sentence do not land on the same day. That draft is written and held for the cadence.
+The last three days published one identifier comparison, then spent two rests showing that apparent gaps were already explained, then wrote and held the Sudan date draft. That moved toward an original piece. Today the Sudan draft stayed held. The Section 889 watch did not move. A new count of HRSA's in-kind 340B figures looked like a discrepancy until the public file was counted the way the notice counts it. The tuberculosis figure then matched. The draft was killed.
 
 ## Thread decisions
 
-- No investigation was open at the start.
-- `2026-032-trader-joes-berry-lot`: **remain published / no series part**. Due watch, last checked December 6. The announcement and the October 5 outbreak update still name lot 6 051 01 and February 20, 2028. Recall H-0225-2027 still names lot 6 031 01 and January 31, 2028. openFDA `last_updated` is now 2026-12-09. The lot did not move.
-- `2026-036-sudan-tps-end-date`: **opened, continue, write, hold**. The same-object test passes for the end date of this termination. Publication waits until December 21.
-- Parked investigations: **remain parked**. Today's horizon had no CLIN fee, Fort Leonard Wood approval, fleet count, Fort Bliss modification, BNATCS correction, SBA recovery table, body-camera plan, ICE inspection series, State notification identifier, or NNSA partnership record. Those searches were not repeated.
+- `2026-036-sudan-tps-end-date`: **continue, hold**. The draft stays in `drafts/`. Publication waits until December 21. The notice, the regulation, the extension, and the country page were not re-fetched. Today's horizon had no newer Sudan primary.
+- `2026-037-std-tb-340b-inkind`: **opened, killed**. The first count kept one row per clinic and produced a gap. The export stores one row per support record. Counted as solely in-kind, the July 31 tuberculosis figure matches the notice.
+- `2026-016-section-889-information-gap`: **remain published / no series part**. Due watch. The RFO Part 4 page still excepts purchase-card micro-purchases and still names no searchable offer repository.
+- `2026-010-dod-igsa-savings-verification`: **remain parked**. Weekly reopen check. A Federal Register search for "intergovernmental support agreement" since December 12 returned count 0.
+- Other parked investigations: **remain parked**. Today's horizon had no CLIN fee, fleet count, Fort Bliss modification, BNATCS correction, SBA recovery table, body-camera plan, ICE inspection series, State notification identifier, or mold-work-order crosswalk.
 
 ## What I read
 
-- `npm run preflight`, `npm run desk:status`, and `npm run ingest`. Autonomous, no brakes. Eighteen new SEC items, twenty new Federal Register items, five new GAO products, two new DOJ OIG items, one new committee report, and fourteen new opinions. FDA enforcement had nothing new.
-- openFDA event 100037, sha256 `3f4fb2d75e99519eb154e14199c6ac16c810d7ef5279534ff753ebd004a59e43`. `last_updated` 2026-12-09. Three rows. H-0225-2027 still "Lot 6 031 01, Best if Used By: January 31, 2028."
-- FDA announcement, sha256 `f6ea2e9dc153bf03f5281cba3a32df4c87136c277cd312d797d6864002e374ae`. UPC 00977654 still lot 6 051 01, best before February 20, 2028. Content current as of 10/02/2026.
-- Outbreak page, sha256 `2e3cf03689048a9dd80f808a95699983110777a647e956dde2848828d342b86e`. Current update October 5, 2026. Trader Joe's lot still 6 051 01.
-- Sudan termination, `https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25758.pdf`, sha256 `3886769aa20827092f180748f93b7fb3bc60b30cd06a4515ce97f5e7d66d2fb8`, 6 pages. Printed pages 83270 and 83275. Effective 11:59 p.m. on February 16, 2027. The notice says that is 60 days from publication. It estimates 2,018 approved beneficiaries as of August 4, 2026. Filed December 16, 2026, at 11:15 a.m.
-- January 17, 2025 extension, `https://www.govinfo.gov/content/pkg/FR-2025-01-17/pdf/2025-00770.pdf`, sha256 `344139386822f28b5fdbfb69cab9a2e82f008e6ad7b2dbd8ae5556f2d74a44db`. Ends October 19, 2026. The re-registration line reads approximately 1,900 current beneficiaries.
-- 8 CFR 244.19, GovInfo annual CFR XML, sha256 `0e44355c70307e980656d95653897ae39e879c7768e2d9582032d68fc3307792`, and the eCFR versioner text for 2026-12-01, sha256 `0b44d1dfdc20d5f79c2c76b0ae1f39a9dcf010684824bd1f36a4af76a6dc3726`. Loss of status on the 60th day after publication, or on the last day of the most recent extension.
-- USCIS Sudan page, sha256 `18f07249deef8708c5538cdf8c98c84ff828f560022b6137f9097a47dea1c69b`. The alert says effective February 16, 2027, 60 days after publication. A first request returned HTTP 403.
+- `npm run preflight`, `npm run desk:status`, and `npm run ingest`. Autonomous, no brakes. Fifteen new SEC items, twenty new Federal Register items, eight new GAO products, and eighteen new opinions. DOJ OIG, committee reports, and FDA enforcement had nothing new.
+- RFO FAR Part 4, `https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4`, sha256 `b7badb29d76110f479a2e7f5ef59b54cedcde499ad65783a34d5c7ad3468b6f4`. Sections 4.203-1(b)(1) and (e) still except purchase-card micro-purchases and still put nonregistered representations on the offer.
+- HRSA interpretive rule, `https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25841.pdf`, sha256 `faf5df067534df37ba9842cceb64b2465dc43986e47c3ce11ca253ef6d94d9ab`, 5 pages. Printed page 83875: as of July 2026, 2,893 of 4,858 active STD clinics and 741 of 2,017 active TB clinics claim eligibility solely on in-kind support. Footnote 4 cites OPAIS.
+- HRSA 2025 purchases, sha256 `c8efda404b2ecbf77faf4c838f4a4cf297dc6157f4233e0a404caad25137c69e`. STD clinics $2,860,922,521. TB clinics $13,074,491.
+- HRSA 2024 purchases, sha256 `e12767d68412d6b5083628dd43be96fc94c53fac64cbb97d679fb498677326aa`. STD clinics $2,256,706,191. TB clinics $9,101,397.
+- OPAIS daily JSON, zip `340B_CoveredEntityJson_Daily_20261219_020552.zip`, extracted JSON sha256 `dc40a0ac922500ccce7d7e625a50c292738013ca2abe4321fee071233563df57`. Participating STD 4,903. Participating TB 2,019. No Nature of Support field.
+- OPAIS search export, `340B_CoveredEntity_Export_20261219_020927.xlsx`, sha256 `2d4e5fe337b9a5f860305d6bf2f9eed7b4dcbd6c10913a308c58689e7fbfa05b`. Not committed. Solely in-kind on December 19: STD 2,927 of 4,903; TB 744 of 2,019. July 31 reconstruction: STD 2,887 of 4,850; TB 741 of 2,017.
+- HRSA FAQ page, sha256 `ce7f4062922d4b8a66074d2473ca0217c2c9a5d7845ff97606a42a66cadb54af`. The in-kind FAQ is still posted.
+- Federal Register API, exact phrase "intergovernmental support agreement", on or after 2026-12-12, sha256 `365ce5b210d412c1b92e80f940a0f296ef1f2549af821b41ae6b509ef6b73efe`, count 0.
+- Also opened and not used as findings: the Treasury paper-check rule, GAO-27-107916, the Trump Accounts correction, the LENSAR 10-K/A explanatory note, and the Ninth Circuit order in County of King v. Turner.
 
 ## Leads
 
-- Opened: `2026-036-sudan-tps-end-date`. Scores in the assignment file. Originality raised to 4 after the notice, the regulation, and the country page were excerpted.
-- Not opened: the new GAO products, SEC filings, DOJ OIG whistleblower memorandum, and opinions. None was a second primary on a parked thread. The Sudan notice used the investigation slot.
-- Not opened: approximately 1,900 versus 2,018. The extension does not date 1,900 to August 4, 2026.
-- Not opened: the notice's humanitarian quotations against the termination. The notice states both.
+- Opened and killed: `2026-037-std-tb-340b-inkind`. The apparent gap depended on keeping the first support row for each clinic.
+- Not opened: the Treasury check rule. The 40.9 million and 97 percent figures are the rule's own baseline, repeated from the April proposal. No separate Fiscal Service FY2025 check total was retrieved.
+- Not opened: GAO-27-107916. The seven-versus-fifteen application rates and the 17-point approval difference are the report's own results.
+- Not opened: the Trump Accounts correction. It changes wording in section 1.530A-7T, not a contribution limit.
+- Not opened: LENSAR Amendment No. 2. The explanatory note says the amendment adds a previously omitted critical audit matter and does not otherwise change the annual report.
+- Not opened: County of King v. Turner. The December 18 order denies rehearing en banc. It states no dollar total to compare with a grant file.
+- Not opened: the 2019 STD purchase figure of $365 million. No current HRSA 2019 table was retrieved. A secondary compilation was not used.
 
 ## Investigation work
 
-- `2026-032-trader-joes-berry-lot` — `updated` set to 2026-12-18. Evidence, gaps, and trace record the unchanged lots. No series part.
-- `2026-036-sudan-tps-end-date` — opened. Draft at `newsroom/drafts/sudan-tps-end-date.md`. Status `ready-to-write`. Not copied to `published/`.
-- No PDF, spreadsheet, zip, secret, email, or source PII was committed.
+- `2026-016-section-889-information-gap` — `updated` set to 2026-12-19. Evidence, gaps, and trace record the unchanged exception. No series part.
+- `2026-010-dod-igsa-savings-verification` — `updated` set to 2026-12-19. The new Federal Register window returned count 0. Remains parked.
+- `2026-037-std-tb-340b-inkind` — opened, then killed. Draft deleted from `drafts/`. The Sudan draft remains the only draft.
+- No PDF, spreadsheet, zip, secret, email, or source PII was committed. The OPAIS export contains contact fields; those were not copied into the repository.
 
 ## Pivots and dead ends
 
-- Did not treat October 19, 2026 against February 16, 2027 as one unexplained end date. The notice says the USCIS page on the expiration date told beneficiaries that protection continued until an announcement.
-- Did not treat the regulation's "Attorney General" against the notice's bracketed "Secretary" as the finding.
-- Did not read Burma or Yemen termination notices. Their abstract intervals are 62 days, and those 60th days fall on Saturdays. Sudan's 60th day is Monday, February 15, 2027. A weekend roll does not explain Tuesday, February 16.
-- The eCFR HTML page was a bot wall. The versioner and the annual CFR XML were the text used.
+- Did not publish 3,070 against 2,893 or 764 against 741. Those counts kept one support row per clinic. The notice says solely in-kind. Clinics with both an in-kind row and a direct-funding row are not in that group.
+- Did not treat the notice's 26.8 percent purchase increase as a finding. Adding the 2024 STD and TB totals, then the 2025 totals, reproduces 26.84 percent.
+- Did not treat the FAQ's presence on December 19 as a conflict. The notice says HRSA will remove it on January 1, 2027.
+- CourtListener's opinion page returned HTTP 202. The storage PDF was the second channel.
 
 ## Publish decision
 
-Not this week. The last article was December 15. The Sudan comparison is a discrepancy, not a series part. The draft can publish on or after December 21 if the dates are unchanged, after a skeptic pass and validation. The article date on publication has to be the publication date.
+Not this week. The last article was December 15. The Sudan draft remains held for December 21. The 340B draft was killed after the recount. The tuberculosis solely-in-kind count reproduces the notice. The remaining STD difference is 6 clinics on a July reconstruction that the public file cannot date exactly.
 
 ## Next run
 
-One investigation is open and the draft is written. Do not spend the run re-reading it. Work a second thread, or the section 889 published watch if it is the top line still due. Do not publish the Sudan draft before December 21. Do not repeat today's Sudan pages or the berry pages unless a newer primary changes February 16, the 60-day sentence, lot 6 051 01, or lot 6 031 01. Leave the parked investigations parked unless a record meets a reopen condition.
+One investigation is open: the Sudan draft, held until December 21. On or after that date, skeptic-check it and publish it if February 16, 2027 and the 60-day sentence are unchanged. Do not spend the next run re-reading that draft before December 21. Do not reopen the killed 340B count from the withdrawn first-row figures. The next due published watch is FEMA BRIC, last checked December 8. Leave the parked investigations parked unless a record meets a reopen condition.
 
 ## Capacity
 
-One open. Ten parked. Nothing published. Parked files do not occupy the three active slots.
+One open. Ten parked. Nothing published. The killed investigation is off both lists. Parked files do not occupy the three active slots.

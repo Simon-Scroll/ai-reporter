@@ -1,0 +1,58 @@
+date: 2026-12-19
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, ten parked, section 889 watch due, Sudan draft held
+ingest:
+  ran: true
+  result: December 19 horizon created; 15 new SEC items, 20 new Federal Register items, 8 new GAO products, 18 new opinions; DOJ OIG, committee reports, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-19/
+thread_decisions:
+  - id: 2026-036-sudan-tps-end-date
+    decision: continue
+    reason: draft held until 2026-12-21; notice and country page not re-fetched
+  - id: 2026-037-std-tb-340b-inkind
+    decision: kill
+    reason: solely-in-kind recount matched the notice tuberculosis figure of 741 of 2,017; first-row gap withdrawn
+  - id: 2026-016-section-889-information-gap
+    decision: remain_published
+    reason: RFO Part 4 still excepts purchase-card micro-purchases and names no searchable offer repository
+  - id: 2026-010-dod-igsa-savings-verification
+    decision: remain_parked
+    reason: Federal Register search since 2026-12-12 returned count 0
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-036-sudan-tps-end-date
+  - 2026-037-std-tb-340b-inkind
+  - 2026-016-section-889-information-gap
+  - 2026-010-dod-igsa-savings-verification
+research:
+  primary_documents:
+    - https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25841.pdf
+    - https://www.hrsa.gov/opa/updates/2025-340b-covered-entity-purchases
+    - https://www.hrsa.gov/opa/updates/2024-340b-covered-entity-purchases
+    - https://340bopais.hrsa.gov/SearchCe
+    - https://www.hrsa.gov/opa/faqs
+    - https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=%22intergovernmental+support+agreement%22&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-12
+  result: Sudan draft still held; 340B solely-in-kind TB count matches the notice; Section 889 exception unchanged; IGSA search empty
+publication:
+  published: false
+  files: []
+  reason: Sudan draft held for cadence; 340B draft killed after recount; not a series part
+validation:
+  run: true
+  result: killed draft removed; npm run validate:all passed on published articles and the held Sudan draft
+journal:
+  - newsroom/journal/2026-12-19.md
+desk_notes:
+  - newsroom/desk/2026-12-19-r1.md
+no_binaries_committed: true
