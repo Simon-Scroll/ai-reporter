@@ -1,0 +1,60 @@
+date: 2026-12-20
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, ten parked, FEMA BRIC watch due, Sudan draft held
+ingest:
+  ran: true
+  result: December 20 horizon created; 20 new Federal Register items; SEC, GAO, DOJ OIG, committee reports, opinions, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-20/
+thread_decisions:
+  - id: 2026-036-sudan-tps-end-date
+    decision: continue
+    reason: draft held until 2026-12-21; notice and country page not re-fetched
+  - id: 2026-038-gulf-dwg-quota-landings
+    decision: kill
+    reason: Amendment 58B Table B.3 already shows average landings of 653,989 lb at 137 percent of the 478,424 lb quota
+  - id: 2026-017-fema-bric-cycle-status
+    decision: remain_published
+    reason: December 19 refresh left 1,051 FY2024-25 records all Submitted to FEMA
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: CRS HTML still dated January 26, 2026; John Warner article is one boat
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-036-sudan-tps-end-date
+  - 2026-038-gulf-dwg-quota-landings
+  - 2026-017-fema-bric-cycle-status
+  - 2026-005-navy-submarine-maintenance
+research:
+  primary_documents:
+    - https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+    - https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+    - https://www.fema.gov/api/open/v2/HmaSubapplications
+    - https://www.congress.gov/crs_external_products/RL/HTML/RL32418.html
+    - https://cnrma.cnic.navy.mil/News/News-Detail/Article/4668063/norfolk-naval-shipyard-completes-extended-availability-on-uss-john-warner/
+    - https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-50.xml?part=622&section=622.39
+    - https://www.fisheries.noaa.gov/s3/2026-02/RF58B_DWG-Catch-Limits-and-AMs.pdf
+    - https://secatchshares.fisheries.noaa.gov/home
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25959.pdf
+  result: Sudan draft still held; FEMA BRIC count unchanged; Navy thread still parked; grouper draft killed after Table B.3
+publication:
+  published: false
+  files: []
+  reason: Sudan draft held for cadence; grouper draft killed after the amendment's own landings table; not a series part
+validation:
+  run: true
+  result: killed draft removed; npm run validate:all passed on published articles and the held Sudan draft
+journal:
+  - newsroom/journal/2026-12-20.md
+desk_notes:
+  - newsroom/desk/2026-12-20-r1.md
+no_binaries_committed: true

@@ -57,3 +57,18 @@ GAO's more-than-15,000 lost operational days in FY2016–FY2025 and projected mo
 - Locator: PDF page 1, date line. The product page https://www.congress.gov/crs-product/RL32418 returned HTTP 403 to the document fetcher.
 - Captured excerpt: "January 26, 2026." The file is 97 pages. It is the edition already used for the FY2024 maintenance table.
 - Why it matters: The newest PDF still posted at the version-295 URL is not a later fleet count. The thread stays parked.
+
+## E11 — CRS RL32418 HTML edition and USS John Warner completion, December 20
+
+- URL: https://www.congress.gov/crs_external_products/RL/HTML/RL32418.html
+- Retrieved: 2026-12-20
+- sha256: 944e3b626f20d746ea3e8de2bd26f472713ef5b742b2fb69f44fa1dbd0cc88fc
+- Locator: title block, “Updated January 26, 2026.” Table 1 still ends at FY24.
+- Why it matters: The HTML edition is not a later fleet count. Version PDFs 296 through 302 returned HTTP 404. The version-295 PDF was not fetched again.
+
+- URL: https://cnrma.cnic.navy.mil/News/News-Detail/Article/4668063/norfolk-naval-shipyard-completes-extended-availability-on-uss-john-warner/
+- Retrieved: 2026-12-20
+- sha256: c50d7230d71d01d61bcbfe80027bb3ec2639fd2ea94986bcae7dfe52316b6eff
+- Locator: December 3, 2026 article, opening paragraphs.
+- Excerpt: Norfolk Naval Shipyard returned USS John Warner (SSN 785) to the fleet after its Extended Drydocking Selected Restricted Availability, several weeks ahead of a re-baselined schedule forecasting a January 2027 delivery.
+- Boundary: One boat. Not a fleet-level maintenance-or-awaiting-maintenance count or denominator.

@@ -1,5 +1,28 @@
 # Evidence log
 
+## E15 — FEMA BRIC program page and OpenFEMA refresh, December 20
+
+- URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+- Retrieved: 2026-12-20
+- SHA-256: ea4f0dfbc9bfb2f1bfac3ceedfed169c22558ef81929e5934e720f50be4094bd
+- Locator: “Fiscal Years 2024/2025 Funding Opportunity: Application Period Closed”; page last updated September 3, 2026.
+- Excerpt: FEMA says the July 23, 2026 deadline has passed, the agency is “currently reviewing submissions against program requirements and evaluation criteria,” and selections will be announced after the review process is complete. The page says $1 billion was available for the cycle.
+- Boundary: The page still supplies no selection list, award date, or record-level status history.
+
+- URL: https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+- Retrieved: 2026-12-20
+- SHA-256: 93adee4625d37a51f607c73b1d83c62f00404e96ae377af59f88c77109e3e18e
+- Locator: dataset metadata, Version 2, Last Data Refresh 12-19-2026; page last updated December 19, 2026.
+- Excerpt: The metadata page now lists a last data refresh of December 19, 2026. The December 8 capture listed December 7, 2026.
+- Boundary: A later refresh date is not itself a change in the current-cycle status count.
+
+- URL: https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+- Retrieved: 2026-12-20
+- SHA-256: f413e70a081bbe6389b5d8cfb7c0e37f1e86ef4351033c81ec1a7ff5a9613cb2
+- Locator: response metadata rundate 2026-12-20T07:02:28.641Z; 1,051 returned rows.
+- Excerpt: Fiscal year 2024 has 97 rows and fiscal year 2025 has 954. All 1,051 have status Submitted to FEMA. selectionStatus is empty on every row.
+- Boundary: This repeats the December 8 status count after a new refresh date. It does not show a selection, an award, or a status change. The response was not committed.
+
 ## E1 — GAO-26-107774
 
 - URL: https://files.gao.gov/assets/gao-26-107774.pdf

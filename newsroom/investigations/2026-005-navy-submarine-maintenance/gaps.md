@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-20 reopen check
+
+**Remain parked.** The CRS HTML edition is still dated January 26, 2026. Version PDFs 296 through 302 returned HTTP 404. The December 3, 2026 Navy article on USS John Warner is a one-boat completion, not a fleet count. The same-object test still fails.
+
 ## 2026-12-13 reopen check
 
 **Remain parked.** Direct retrieval of the CRS product page for RL32418 returned HTTP 403. The PDF still posted at the version-295 URL is the January 26, 2026 edition, 97 pages, sha256 `1290296ae11de148258a11a1a789f5063180b63c83bb20023e84c7f4af759d82`. That is the edition already in this file. Its maintenance table ends at FY2024. A passage quoting 18 of 50 attack submarines sits in that same edition beside an account of the fiscal 2024 budget request and a boat that had been waiting since fiscal 2016. It is not a new Navy execution count after FY2024. The same-object test still fails.

@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "50 CFR 622.39(a)(1)(ii)(C), eCFR text for December 1, 2026, sets the DWG commercial quota for fishing year 2016 and subsequent years at 1.024 million lb gutted weight. 50 CFR 622.41(f)(1) sets the commercial ACL at 1.070 million lb for 2016 and subsequent years."
+    status: supported
+    evidence: [E1, E2]
+  - id: C2
+    type: fact
+    text: "Final Amendment 58B, February 2026, Preferred Alternative 3, sets the commercial ACL at 498,358 lb and the commercial quota at 478,424 lb for 2025-2029+."
+    status: supported
+    evidence: [E3]
+  - id: C3
+    type: fact
+    text: "The December 23, 2025 temporary rule says NMFS will distribute 478,424 lb of 2026 DWG allocation on January 1, 2026, and will distribute withheld allocation if a final rule is not effective by June 1, 2026. 50 CFR 622.22(a)(4) requires that release."
+    status: supported
+    evidence: [E4, E5]
+  - id: C4
+    type: fact
+    text: "NOAA Fisheries bulletin FB26-013, March 30, 2026, says the remaining 545,576 lb gw will be distributed on April 1, 2026, and the total quota for the year will be 1,024,000 lb gw."
+    status: supported
+    evidence: [E6]
+  - id: C5
+    type: fact
+    text: "The December 21, 2026 temporary rule says NMFS approved Amendment 58B on June 3, 2026, and that the current commercial quota is 1,024,000 lb. It will distribute 478,000 lb on January 1, 2027, and withhold 546,000 lb."
+    status: supported
+    evidence: [E7]
+  - id: C6
+    type: fact
+    text: "The SERO catch-shares page retrieved December 20, 2026, last updated December 18, 2026, lists 2026 DWG quota 1,024,000 lb, landings to date 539,343 lb, 52.6 percent landed, and 484,657 lb remaining."
+    status: supported
+    evidence: [E8]
+  - id: C7
+    type: inference
+    text: "539,343 minus 478,424 is 60,919. 478,424 plus 545,576 is 1,024,000. 1,024,000 minus 478,000 is 546,000. 539,343 divided by 1,024,000 is 52.67 percent, which matches the table's 52.6."
+    status: supported
+    evidence: [E3, E6, E7, E8]
