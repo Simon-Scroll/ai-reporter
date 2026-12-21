@@ -5,5 +5,5 @@
 - 2026-10-19 — Last day of the January 17, 2025 extension. The December 17 notice says the USCIS page that day said protection continued until an announcement.
 - 2026-12-16 — Filing stamp on FR Doc. 2026-25758, 11:15 a.m.
 - 2026-12-17 — Issue date of the termination notice, 91 FR 83270. Ordered effective time: 11:59 p.m., February 16, 2027.
-- 2027-02-15 — 60th day after December 17, 2026. A Monday.
-- 2027-02-16 — Date in the order, the dates line, the employment-card extension, and the USCIS country page.
+- 2027-02-15 — 60th day after December 17, 2026. A Monday, and Washington's Birthday under 5 U.S.C. 6103(a).
+- 2027-02-16 — Next Federal business day. Date in the order, the dates line, the employment-card extension, and the USCIS country page.

@@ -32,6 +32,10 @@ The IMCOM FY2025 Playbook supplies a stronger Army execution lead: across IMCOM 
 
 **Park.** The 2026-09-07 horizon supplied no new Army or Navy execution workbook, obligation record, facility-condition record, or work-order result. The next action would have repeated the same inaccessible DD 1416 workbook retrieval from 2026-09-06, so the thread is blocked rather than disproven. Reopen only when the workbook or another distinct service-level outcome record is publicly retrievable.
 
+## 2026-12-21 decision
+
+**Remain parked.** A second official copy of the NCO Barracks Guidebook is posted at `https://home.army.mil/devens/5017/9077/6416/Barracks_Guidebook_FY27.pdf`. The desk client failed the site certificate, and the file was not read. The FY2025 Playbook was not refetched. No retrieved definition joins the 25,000 submitted, 20,000 completed, and 1,000 open mold work orders. The same-object test still fails.
+
 ## 2026-12-14 decision
 
 **Remain parked.** A newer public file, the NCO Barracks Guidebook dated 29 September 2026 at `https://home.army.mil/imcom/3517/9061/3176/Barracks_Guidebook_FY27.pdf`, did not retrieve. The desk client failed the site certificate, and no second official copy was opened. The FY2025 Playbook was not refetched. No new definition joins the 25,000 submitted, 20,000 completed, and 1,000 open mold work orders. The same-object test still fails.

@@ -1,10 +1,10 @@
-# Horizon brief — 2026-12-20
+# Horizon brief — 2026-12-21
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 23 since 2026-12-19.
+0 new of 23 since 2026-12-20.
 
 - **8-K - COPART INC (0000900075) (Filer)**
   - when: 2026-12-18T17:29:59-05:00
@@ -56,59 +56,59 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Filed: 2026-12-18 AccNo: 0001193125-26-503438 Size: 138 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-20 new of 20 since 2026-12-19.
+0 new of 20 since 2026-12-20.
 
-- NEW · **Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household**
+- **Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in
   - Social Security Administration — Proposed Rule — We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA househ
-- NEW · **1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)**
+- **1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz
   - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Propos
-- NEW · **Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space**
+- **Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from
   - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burden
-- NEW · **Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products**
+- **Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
   - Health and Human Services Department, Food and Drug Administration — Proposed Rule — The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended
-- NEW · **Federal Management Regulation; Disposition of Federal Firearms**
+- **Federal Management Regulation; Disposition of Federal Firearms**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms
   - General Services Administration — Rule — GSA is amending the Federal Management Regulation (FMR) to revise requirements governing the destruction of certain Federal firearms. This final rule instructs executive agencies not to destroy operable firearms classified under Federal Supply Class 1005, Guns, through 30mm (FSC 1005), that are excess or surplus to Federal needs, while GSA develops additional disposition procedures. This rule does not prohibit the destruction of firearms that are required
-- NEW · **Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations**
+- **Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish
   - Commerce Department, National Oceanic and Atmospheric Administration — Proposed Rule — This action proposes implementing the New England Fishery Management Council's Framework Adjustment to revise Essential Fish Habitat designations for all life history stages of Atlantic herring, monkfish, Atlantic cod, smooth skate, thorny skate, barndoor skate, little skate, winter skate, clearnose skate, and rosette skate. This rule would adjust the Northeast Multispecies, Monkfish, Northeast Skate Complex a
-- NEW · **Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations**
+- **Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations
   - Commerce Department, National Oceanic and Atmospheric Administration — Rule — In this final rule, NMFS removes the regulations regarding the pelagic and demersal indicator species lists in the Atlantic highly migratory species (HMS) pelagic and bottom longline fisheries. The term "indicator species" in this action refers to indicating the type of fishing gear used in HMS restricted areas and is not related in any way to ecosystem or environmental indicator species. These changes would directly i
-- NEW · **Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review**
+- **Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25962/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-final-results-of
   - Commerce Department, International Trade Administration — Notice — On October 26, 2026, the U.S. Department of Commerce (Commerce) published the Initiation and Preliminary Results of the changed circumstances review (CCR) of the antidumping duty (AD) order on heavy-walled rectangular welded carbon steel pipes and tubes (HWR) from Mexico. For these final results, Commerce continues to find that Perfiles LM, S.A. de C.V. (PLM) is the successor-in-interest to Perfiles y Herrajes LM, S.A. de C.V. (P
-- NEW · **Marine Mammals and Endangered Species**
+- **Marine Mammals and Endangered Species**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25961/marine-mammals-and-endangered-species
   - Commerce Department, National Oceanic and Atmospheric Administration — Notice — Notice is hereby given that permit amendments have been issued under the Marine Mammal Protection Act (MMPA) and the Endangered Species Act (ESA), as applicable.
-- NEW · **Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025**
+- **Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25960/certain-freight-rail-couplers-and-parts-thereof-from-mexico-preliminary-results-and-rescission-in
   - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) preliminarily determines that Amsted Rail Company, Inc.; ASF-K de Mexico, S. de R.L. de C.V. (Amsted) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 22 companies. Interested parties are invited to comment on these preliminary results o
-- NEW · **Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex**
+- **Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water
   - Commerce Department, National Oceanic and Atmospheric Administration — Rule — NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (A
-- NEW · **Potassium Phosphate Salts from China; Determinations**
+- **Potassium Phosphate Salts from China; Determinations**
   - when: 2026-12-21
   - url: https://www.federalregister.gov/documents/2026/12/21/2026-25958/potassium-phosphate-salts-from-china-determinations
   - International Trade Commission, — Notice
 
 ## gao
-0 new of 20 since 2026-12-19.
+0 new of 20 since 2026-12-20.
 
 - **Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services**
   - when: Fri, 18 Dec 2026 07:26:56 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found The Federal Aviation Administration (FAA) has a Plan-Execute-Review-Train-Improve (PERTI) process to help airlines prepare for and respond to changing conditions, such as severe weather. Aviation stakeholders said that the PERTI process is generally helpful but identified several problem areas that affected their ability to adjust to changing conditions and minimize flight cancellations and delays. For example, many stakeholders said that the “Review” part of PERTI was not thorou
 
 ## doj-oig
-0 new of 10 since 2026-12-19.
+0 new of 10 since 2026-12-20.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,8 +216,13 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-19.
+1 new of 20 since 2026-12-20.
 
+- NEW · **H. Rept. 119-902 — U.S. VETS OF THE FAS ACT**
+  - when: 2026-12-03
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt902
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/pdf/CRPT-119hrpt902.pdf
+  - Committee on Veterans&apos; Affairs
 - **S. Rept. 119-179 — CHILDREN&apos;S HEALTH, ADVANCEMENT, TRUST, BOUNDARIES, AND OVERSIGHT IN TECHNOLOGY ACT**
   - when: 2026-12-03
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt179
@@ -273,14 +278,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt168
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt168/pdf/CRPT-119srpt168.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-170 — CHILDREN&apos;S ARTIFICIAL INTELLIGENCE TOY SAFETY ACT OF 2026**
-  - when: 2026-11-30
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt170
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt170/pdf/CRPT-119srpt170.pdf
-  - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-0 new of 20 since 2026-12-19.
+0 new of 20 since 2026-12-20.
 
 - **Cifizzari v. Town of Milford**
   - when: 2026-12-18T00:00:00-08:00
@@ -332,7 +332,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - United States Court of Appeals For the First Circuit No. 23-1973 JERMAINE CELESTER, Petitioner, Appellant, v. JOANN LYNDS, Superintendent of MCI-Shirley, Respondent, Appellee. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MASSACHUSETTS [Hon. William G. Young, U.S. District Judge] Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-19.
+0 new of 22 since 2026-12-20.
 
 - **[DRUG Class II] Evaric Pharmaceuticals Inc. — D-0197-2027**
   - when: 2026-12-09

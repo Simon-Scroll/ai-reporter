@@ -1,5 +1,9 @@
 # Gaps
 
+## Decision — 2026-12-21
+
+**Remain published / no series part.** The FPDS feed for N6274223F4007 still ends at P00042, and that modification still sets both completion dates to December 30, 2028. The OICC Pearl Harbor page still says the work is expected to be completed by September 2027. The published comparison did not gain a new number.
+
 ## Decision — 2026-12-09
 
 Published series part 2. FPDS modification P00040, signed August 16, 2026, is the first of 44 modifications to set both completion dates to December 30, 2028, and it adds $180,000,000. The OICC page retrieved the same day still says September 2027. The first draft treated the page sentence and the USAspending end date as the same schedule. A skeptic rejected that join until the FPDS fields showed the date change on P00040. The published piece uses those fields. It does not treat the page's award price as the current contract value, and it does not treat the August modifications as a December event.

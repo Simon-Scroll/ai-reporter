@@ -44,3 +44,7 @@ The fresh Congress.gov and NAVFAC checks found no enacted FY2027 authorization o
 - `evidence/2026-12-09-fpds-p209.md` — modification 0 records $2,839,880,250.00 and September 30, 2027. P00040 is the first modification to set both completion dates to December 30, 2028, and it adds $180,000,000.
 - `evidence/2026-12-09-navfac-p209.md` — the project page still says the task order was awarded at $2,839,880,250 and that work is expected to be completed by September 2027.
 - `evidence/2026-12-09-hr8800-status.md` — H.R. 8800 is still received in the Senate. The status-file hash matches November 30.
+
+## 2026-12-21
+
+- `evidence/2026-12-21-siop-watch.md` — the FPDS feed still ends at P00042 with completion on December 30, 2028, and the OICC page still says September 2027. No series part.

@@ -1,6 +1,11 @@
 # Gaps
 
+## 2026-12-21 decision
+
+**Kill.** The draft treated February 16, 2027 as one day after the 60-day clock. Day 60 after the December 17, 2026 issue date is Monday, February 15, 2027. 5 U.S.C. 6103(a) makes the third Monday in February Washington's Birthday. 1 CFR 18.17(b) counts the day after publication as day one and, when the final count falls on a holiday, sets the date certain on the next Federal business day. That day is February 16, 2027. The notice's ordered date and its 60-day sentence are the same date under that rule. The Haiti termination published July 1, 2025 uses the same sentence and orders September 2, 2025, after day 60 fell on a Saturday and Labor Day fell on the following Monday. The draft is deleted. Do not publish the raw February 15 count.
+
 ## 2026-12-18 decision
+
 
 **Continue, write, hold publication.** The same-object test passes for the end of the Sudan designation announced on December 17, 2026. The order, the dates line, the employment-card extension, and the USCIS country page set February 16, 2027, and call it 60 days after publication. Counted from the December 17 issue date, that period ends February 15, 2027. 8 CFR 244.19 names the 60th day after publication or the last day of the most recent extension. Those dates are February 15, 2027, and October 19, 2026. The last article was December 15. The six-day cadence opens December 21. The draft stays in `drafts/`.
 

@@ -1,0 +1,56 @@
+date: 2026-12-21
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, ten parked, Navy SIOP watch due, Sudan draft eligible for publish check
+ingest:
+  ran: true
+  result: December 21 horizon created; 1 new committee report; SEC, Federal Register, GAO, DOJ OIG, opinions, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-21/
+thread_decisions:
+  - id: 2026-036-sudan-tps-end-date
+    decision: kill
+    reason: February 15, 2027 is Washington's Birthday, and 1 CFR 18.17(b) moves the 60-day date certain to February 16
+  - id: 2026-018-navy-siop-cost-oversight
+    decision: remain_published
+    reason: FPDS still ends at P00042 with completion on December 30, 2028; OICC page still says September 2027
+  - id: 2026-008-dod-installation-maintenance-funding
+    decision: remain_parked
+    reason: second barracks-guidebook URL failed certificate verification and was not read
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-036-sudan-tps-end-date
+  - 2026-018-navy-siop-cost-oversight
+  - 2026-008-dod-installation-maintenance-funding
+research:
+  primary_documents:
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25758.pdf
+    - https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-sudan
+    - https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-1.xml?part=18&section=18.17
+    - https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm
+    - https://www.govinfo.gov/content/pkg/FR-2025-07-01/pdf/2025-12224.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-01-14/pdf/2026-00596.pdf
+    - https://www.fpds.gov/ezsearch/FEEDS/ATOM?s=FPDS&FEEDNAME=PUBLIC&VERSION=1.5.3&q=PIID:%22N6274223F4007%22&start=0
+    - https://pacific.navfac.navy.mil/Facilities-Engineering-Commands/OICC-Pearl-Harbor-Naval-Shipyard/
+    - https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv1766-142
+  result: Sudan draft killed after the holiday roll; Navy SIOP watch unchanged; Army thread still parked
+publication:
+  published: false
+  files: []
+  reason: Sudan draft killed because February 16 is the Federal Register holiday roll of the 60-day count; not a series part
+validation:
+  run: true
+  result: killed draft removed; npm run validate:all passed on the published articles
+journal:
+  - newsroom/journal/2026-12-21.md
+desk_notes:
+  - newsroom/desk/2026-12-21-r1.md
+no_binaries_committed: true

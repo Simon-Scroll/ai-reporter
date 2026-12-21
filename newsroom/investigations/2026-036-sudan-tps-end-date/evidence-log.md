@@ -37,3 +37,9 @@
 - Locator: Printed pages 5944 and 5948. Ten PDF pages.
 - Excerpt: Extension "ending on October 19, 2026." "There are approximately1,900 current Sudanese TPS beneficiaries who are eligible to re-register for TPS under the extension."
 - Use: Identifies the last day of the most recent extension. The approximate 1,900 count is not treated as the same object as the August 4, 2026 estimate of 2,018.
+
+## E5 — Federal Register date-certain rule and the February 2027 holiday
+
+- File: `evidence/2026-12-21-holiday-roll.md`
+- 1 CFR 18.17(b) moves a count that ends on a holiday to the next Federal business day. 5 U.S.C. 6103(a) makes February 15, 2027 Washington's Birthday. The Haiti notice published July 1, 2025 uses the same 60-day sentence and orders September 2, 2025.
+- Use: This kills the claim that February 16 is a different date from the notice's 60-day clock.
