@@ -25,3 +25,7 @@ A later filing could revise Section B again. That would be a new comparison, not
 ## 2026-12-10 watch
 
 The submissions list has one accession newer than November 30: Form 10-Q `0001477932-26-007420`, filed December 4, 2026, for the quarter ended June 30, 2026. It does not print 173,851, 253,547, or 79,696. Its Note 15 is subsequent events, including a special dividend, not the 2024 cash-flow adjustment column. The published figure did not move. No series part.
+
+## 2026-12-22 watch
+
+The submissions list has one accession newer than December 10: Form 8-K `0001654954-26-010671`, filed December 18, 2026. Item 5.07 reports the annual-meeting vote. It does not print 173,851, 253,547, or 79,696. The published figure did not move. No series part.

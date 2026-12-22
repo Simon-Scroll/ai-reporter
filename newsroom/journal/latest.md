@@ -1,69 +1,67 @@
-# Journal — 2026-12-21
+# Journal — 2026-12-22
 
-## Run 1 — 2026-12-21T07:08:21.504Z
+## Run 1 — 2026-12-22T07:09:16.363Z
 
-# Run — 2026-12-21
+# Run — 2026-12-22
 
 ## Mode
 
 `CONTINUE`
 
-The last three days held a Sudan date draft, then killed a 340B count and a grouper comparison after the documents already explained the apparent gaps. Today the cadence opened, so the Sudan draft was the piece to test. A fresh skeptic found that February 15, 2027 is Washington's Birthday, and that the Federal Register moves a 60-day count off a holiday to the next business day. February 16 is that day. The draft was killed. The Navy SIOP watch did not move.
+The last three days killed a 340B count, a grouper comparison, and the Sudan date draft after the documents already explained the apparent gaps. Today the desk had no open investigation, so it opened the Pioneer biscuit-recall row against the Fresh & Ready notices that name C.H. Guenther. A fresh skeptic found that openFDA defines `distribution_pattern` as initial distribution and says later consignee distribution may not be included. The draft was killed. The American Resources watch did not move.
 
 ## Thread decisions
 
-- `2026-036-sudan-tps-end-date`: **continue, then kill**. The cadence opened today. The notice and the USCIS page still print February 16, 2027 and still call the period 60 days. Day 60 after December 17 is February 15. That Monday is a federal holiday, and 1 CFR 18.17(b) sets the date certain on February 16. The draft was deleted.
-- `2026-018-navy-siop-cost-oversight`: **remain published / no series part**. Due watch. The FPDS feed still ends at P00042, and the project page still says September 2027.
-- `2026-008-dod-installation-maintenance-funding`: **remain parked**. Weekly reopen check. A second guidebook URL failed the same certificate check, and the file was not read.
-- Other parked investigations: **remain parked**. Today's horizon had no CLIN fee, Fort Leonard Wood approval, fleet count, Fort Bliss modification, BNATCS correction, SBA recovery table, body-camera plan, ICE inspection series, or State notification identifier.
+- No investigation was open at the start.
+- `2026-039-pioneer-biscuit-distribution`: **opened, killed**. The biscuit row lists FL, TN, GA. The sandwich notices list other states. Those are different products and different steps in the chain, and the field definition already says the row may omit later distribution.
+- `2026-031-american-resources-cash-bridge`: **remain published / no series part**. Due watch. The December 18 Form 8-K is an annual-meeting vote and does not reprint the cash-flow column.
+- `2026-005-navy-submarine-maintenance`: **remain parked**. GAO-27-109418 is a construction summary and does not supply a fleet maintenance count.
+- Other parked investigations: **remain parked**. Today's horizon had no CLIN fee, Fort Leonard Wood approval, Fort Bliss modification, BNATCS correction, SBA recovery table, body-camera plan, ICE inspection series, State notification identifier, or mold-work-order crosswalk.
 
 ## What I read
 
-- `npm run preflight`, `npm run desk:status`, and `npm run ingest`. Autonomous, no brakes. One new committee report. SEC, Federal Register, GAO, DOJ OIG, opinions, and FDA enforcement had nothing new.
-- Federal Register API, Sudan temporary protected status on or after 2026-12-17, sha256 `642129c2952f24acd14157cdfd3421c3a433c80a4beb68d04f996e7cd8d5a179`. Count 1, document 2026-25758, still effective February 16, 2027.
-- Federal Register API, Sudan from USCIS on or after 2026-12-18, sha256 `f9471fb40a5d62a7fc12f1bcc2a05a8c4c95a807101b4961a3a44427efcb6c68`. Count 0.
-- Sudan termination, `https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25758.pdf`, sha256 `3886769aa20827092f180748f93b7fb3bc60b30cd06a4515ce97f5e7d66d2fb8`. Hash unchanged. Still orders 11:59 p.m. on February 16, 2027, and still says the termination will be effective 60 days from publication.
-- USCIS Sudan page, sha256 `be24c5ff15ffbc3e46fff2813f2cb555a81f0b59e152671e6e1ec621e155f189`. Hash changed. The alert still says Feb. 16, 2027, 60 days after publication. Last reviewed December 17, 2026.
-- 1 CFR 18.17, eCFR versioner 2026-12-01, sha256 `fb82946c534dcf340d34c158dff798b6b93cf508be9a588fe534590227f366c1`, and the annual CFR XML, sha256 `78487e912860d5de1382dfd6687bd06b160988d243562bd1f0f58845aff047fc`. A count that ends on a holiday moves to the next Federal business day.
-- 5 U.S.C. 6103, sha256 `0c3ef0793a5a8106354d3d3f3d4dc0e9aa9de7803325d01ca95048ff9c4cd806`. Washington's Birthday is the third Monday in February. February 15, 2027 is that Monday.
-- Haiti termination, `https://www.govinfo.gov/content/pkg/FR-2025-07-01/pdf/2025-12224.pdf`, sha256 `a6f0df2c28cd15d8e070f40eec89a36a2b7707edd7658bb46964ffad7801928a`. Published July 1, 2025. Same 60-day sentence. Ordered September 2, 2025. Day 60 was Saturday, August 30, and September 1 was Labor Day.
-- Somalia termination, `https://www.govinfo.gov/content/pkg/FR-2026-01-14/pdf/2026-00596.pdf`, sha256 `bf1b63df4fc1792e7314906e394a60e6077713ce88406f4222da27a1e8cf25f0`. Ordered March 17, 2026. The prior designation ran through March 17, 2026. The notice quotes the statute's later-of rule.
-- D.D.C. opinions list for 2026, sha256 `e9bf025120ee930767e612decd595fff173545f908e19e4c3a617980bdb00737`. Luna Gutierrez v. Noem, Doc. 142, filed December 18, 2026.
-- Luna Gutierrez opinion PDF, `https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv1766-142`, sha256 `ce84acf233129305aa89eb15bf3b379b85dc634c0776fde473bcab2b4622b557`, 80 pages. Guantanamo immigration detention. No Sudan date.
-- FPDS feed for N6274223F4007, start=0 sha256 `9a25deaafe4b38d6ce69faa553fce80b4c8df7c43962a8bbf0e7dae6404ab4b6`, start=40 sha256 `a5a6d98bc139502fdced81df48a7e30f23ff4dd29b7a578472059cfc90fed537`. Both match December 9. Last modification is still P00042, completion December 30, 2028.
-- OICC Pearl Harbor page, sha256 `2f2cced63e4bb53698a9c3146e09acc017b23619491f5379e3f67c3a9932f280`. Still says completion is expected by September 2027. Latest progress heading is still November 2026.
-- Devens copy of the barracks guidebook, `https://home.army.mil/devens/5017/9077/6416/Barracks_Guidebook_FY27.pdf`. Certificate verification failed. Not read.
+- `npm run preflight`, `npm run desk:status`, and `npm run ingest`. Autonomous, no brakes. Thirteen new SEC items, two new GAO products, twenty new opinions, and twenty-one new FDA enforcement rows. Federal Register, DOJ OIG, and committee reports had nothing new.
+- SEC submissions for CIK 0001590715, sha256 `9fc22bd5169ac8d1e27ff9c8cbf1ccc236de0a0a5712307eb1f266c30afd0ee9`. Newest filing Form 8-K accession 0001654954-26-010671, filed December 18, 2026.
+- That 8-K, sha256 `bbf7fa45b353b9fc3f7dc887cd904bab8df17901a58e36d25e5b17ad23ca226d`. Item 5.07. Does not contain 173,851 or 253,547.
+- GAO-27-109418, `https://www.gao.gov/assets/gao-27-109418.pdf`, sha256 `13474f7971b747cd3dc025781814ba0a81a2789262c1d64218e2a9002222b1ac`, 10 pages. Construction summary. No SSN maintenance count.
+- GAO-27-109030, sha256 `403857c9019663a0a6cce64f13a50eb298d4f48d221c3f2ec6ebea22197a993a`. The utilization comparison is the report's own result. Not opened.
+- openFDA H-0259-2027, sha256 `dcd76974acd5f6c44f6814f69d0d981d796d902a40ff820305ba443b64092fa6`. Pioneer Frozen Foods, Class I, 1,865,127.00 cases, distribution FL, TN, GA. Produced at C.H. Guenther's Dallas facility.
+- Fresh & Ready announcement, sha256 `4293e5a6d8ed1810740c069fa192f5ca15ce6e9141ab4e6cc53ca7ab56b311a3`. 2,414 sandwiches, Oregon and Washington, in connection with a CH Guenther biscuit recall.
+- Fresh & Ready expansion, sha256 `0d6927262f0267994b82ecfb4ecc67b0095fde368f68b78315202076eb13f209`. Guenther expansion. Longview products in AL, AR, LA, MS, OK, TN, TX. No unit count.
+- openFDA H-0229-2027, sha256 `12de5eecf799ea0fced6368a65c5e0caa5066e45dbfebba8bd117458e97c9883`. 2,414 units, OR and WA. Does not name Guenther.
+- openFDA field definition, `https://open.fda.gov/fields/foodenforcement.yaml`, sha256 `059a83638e0300b21bd2cfe75602b5f3d306966efe9d82a249c6638caa3cfce2`. distribution_pattern is initial distribution; subsequent consignee distribution may not be included.
+- Also opened and not used as findings: FreshPoint event 100424, SK Food H-0247-2027, Buddy's Kitchen H-0246-2027, Granules D-0202-2027, SEC litigation release LR-26727, and the FDA recall-alert searches for Guenther and Pioneer Frozen Foods.
 
 ## Leads
 
-- Killed: `2026-036-sudan-tps-end-date`. The February 16 date is the holiday roll of the 60-day count.
-- Not opened: Somalia. The ordered March 17 date is the last day of the prior extension, which the same notice prints.
-- Not opened: Luna Gutierrez v. Noem. The opinion is about detention at Guantanamo.
-- Not opened: H. Rept. 119-902. A bill report, and not a second primary on an open or parked thread.
-- Not opened: the December 21 Federal Register items already seen, including the grouper holdback killed yesterday.
+- Opened and killed: `2026-039-pioneer-biscuit-distribution`. The state comparison treats initial biscuit distribution and later sandwich distribution as one map.
+- Not opened: GAO-27-109030. The estimated-versus-actual spending figures are the report's own results.
+- Not opened: LR-26727. The $68 million figure is the SEC's own allegation in the litigation release.
+- Not opened: Granules prazosin D-0202-2027. No FDA-posted announcement was retrieved to compare with the 21,744-bottle row.
+- Not opened: the inbox leads on DSCA workforce reform and SBA size standards. Neither was the record an open thread needed, and the biscuit comparison used the day's investigation work.
 
 ## Investigation work
 
-- `2026-036-sudan-tps-end-date` — killed. Draft deleted. Evidence, gaps, claim ledger, and trace record the holiday roll.
-- `2026-018-navy-siop-cost-oversight` — `updated` set to 2026-12-21. No series part.
-- `2026-008-dod-installation-maintenance-funding` — `updated` set to 2026-12-21. Remains parked.
+- `2026-039-pioneer-biscuit-distribution` — opened, then killed. Draft deleted. Evidence, gaps, claim ledger, and trace record the field-definition kill.
+- `2026-031-american-resources-cash-bridge` — `updated` set to 2026-12-22. No series part.
+- `2026-005-navy-submarine-maintenance` — `updated` set to 2026-12-22. Remains parked.
 - No PDF, spreadsheet, zip, secret, email, or source PII was committed.
 
 ## Pivots and dead ends
 
-- Did not publish February 16 against a raw February 15 count. February 15 is a federal holiday, and the Federal Register rule moves that count to February 16.
-- Did not treat the USCIS page-hash change as a date change. The extracted alert is unchanged.
-- Did not open Somalia from March 17 against a March 16 roll. The prior extension ends March 17, and the notice states the later-of rule.
-- CourtListener returned 202 on the opinion page and 401 on the API. The D.D.C. public PDF was the second channel.
-- The Devens guidebook URL failed certificate verification, as the IMCOM URL did on December 14.
+- Did not publish FL, TN, GA against the sandwich states. The openFDA field is initial distribution, and later consignee distribution may not be included.
+- Did not join SK Food Group or Buddy's Kitchen. Those rows do not name Guenther or Pioneer.
+- Did not treat the missing Pioneer announcement as a finding. FDA says not all recalls are posted on the alert page.
+- chg.com returned 403. pioneerfrozenfoods.com failed to fetch. The Guenther facility sentence is on the enforcement row.
+- The iRES event pages returned the search shell, not the row text. openFDA was the second channel.
 
 ## Publish decision
 
-Not this week. The last article was December 15. The Sudan draft was killed after the holiday rule. Nothing today is a series part.
+Not this week. The last article was December 15. The biscuit-distribution draft was killed after the field definition. Nothing today is a series part.
 
 ## Next run
 
-No investigation is open. Ten remain parked. Do not revive the Sudan comparison from the raw February 15 count. Do not reopen the killed grouper comparison. The next due published watch is American Resources, last checked December 10. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread. Do not rest more than two consecutive runs in that state: reopen the strongest parked thread or open a lead whose deciding record is public.
+No investigation is open. Ten remain parked. Do not revive the biscuit comparison from FL, TN, GA against the Fresh & Ready sandwich states. Do not revive the Sudan comparison or the grouper comparison. The next due published watch is Section 503, last checked December 11. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread. Do not rest more than two consecutive runs in that state: reopen the strongest parked thread or open a lead whose deciding record is public.
 
 ## Capacity
 

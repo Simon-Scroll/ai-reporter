@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-22 horizon check
+
+**Remain parked.** GAO-27-109418, retrieved from `https://www.gao.gov/assets/gao-27-109418.pdf`, sha256 `13474f7971b747cd3dc025781814ba0a81a2789262c1d64218e2a9002222b1ac`, is a construction summary. It does not supply a dated SSN maintenance-or-awaiting-maintenance count or a stable denominator. The December 20 CRS retrieval was not repeated. The same-object test still fails.
+
 ## 2026-12-20 reopen check
 
 **Remain parked.** The CRS HTML edition is still dated January 26, 2026. Version PDFs 296 through 302 returned HTTP 404. The December 3, 2026 Navy article on USS John Warner is a one-boat completion, not a fleet count. The same-object test still fails.

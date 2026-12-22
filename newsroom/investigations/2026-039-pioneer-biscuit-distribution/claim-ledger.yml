@@ -1,0 +1,31 @@
+claims:
+  - id: C1
+    type: fact
+    text: "openFDA recall H-0259-2027, event 100288, Class I, recalling firm Pioneer Frozen Foods, LLC, initiated November 3, 2026, classified December 3, and reported December 9, lists distribution pattern FL, TN, GA and quantity 1,865,127.00 Cases. The code line says the biscuits were produced at C.H. Guenther s Dallas, TX facility between November 1, 2025 through October 31, 2026. The response says to assume results are unvalidated. last_updated is 2026-12-16."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The FDA-posted Fresh & Ready announcement, company date November 7, 2026 and FDA publish date November 8, 2026, says the firm is recalling 2,414 Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches produced in Renton, Washington, and distributed in Oregon and Washington. It says the recall is in connection with a recall initiated by CH Guenther & Son for certain biscuit products."
+    status: supported
+    evidence: [E2]
+  - id: C3
+    type: fact
+    text: "openFDA recall H-0229-2027, event 100316, Class I, lists the same Fresh To You sandwich, quantity 2,414 units, distribution Distributed in OR and WA, and Fresh Thru 11/7 through 11/19. Its reason line says Possible Listeria monocytogenes contamination and does not name Guenther. Event 100316 has one row."
+    status: supported
+    evidence: [E4]
+  - id: C4
+    type: fact
+    text: "The FDA-posted Fresh & Ready expansion, company date November 17, 2026 and FDA publish date November 18, 2026, says the expansion is due to the expansion of C.H. Guenther & Son's biscuit recall. It lists Longview, Texas products distributed in Alabama, Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee, and Texas, and it prints no unit count."
+    status: supported
+    evidence: [E3]
+  - id: C5
+    type: inference
+    text: "Oregon, Washington, Alabama, Arkansas, Louisiana, Mississippi, Oklahoma, and Texas appear on the Fresh & Ready notices and do not appear on the H-0259-2027 distribution line. Tennessee appears on both the biscuit row and the expansion notice. Florida and Georgia appear on the biscuit row and not on those two notices."
+    status: supported
+    evidence: [E1, E2, E3]
+  - id: C6
+    type: fact
+    text: "FDA recall-alert searches current as of December 21, 2026, for Guenther and for Pioneer Frozen Foods, do not list a 2026 Pioneer or Guenther biscuit announcement. FDA's alert page says not all recalls are posted there."
+    status: supported
+    evidence: [E5]

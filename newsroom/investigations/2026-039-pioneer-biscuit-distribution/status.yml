@@ -1,0 +1,11 @@
+id: 2026-039-pioneer-biscuit-distribution
+opened: 2026-12-22
+updated: 2026-12-22
+status: killed
+mode: KILL
+next_action: "Killed December 22. Do not reopen from H-0259-2027 distribution FL, TN, GA against Fresh & Ready sandwich states. openFDA defines distribution_pattern as the general area of initial distribution and says subsequent distribution by consignees may not be included. A later piece would need a new hypothesis and a primary record of Pioneer or Guenther direct consignees in a state absent from that row."
+hypothesis: "The Class I Pioneer Frozen Foods biscuit-recall row lists Florida, Tennessee, and Georgia, while FDA-posted Fresh & Ready notices tie sandwich recalls in other states to the C.H. Guenther biscuit recall."
+series: null
+part: null
+consecutive_continue_without_new_primary: 0
+last_decision: kill

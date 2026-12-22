@@ -1,62 +1,62 @@
-# Horizon brief — 2026-12-21
+# Horizon brief — 2026-12-22
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 23 since 2026-12-20.
+13 new of 21 since 2026-12-21.
 
-- **8-K - COPART INC (0000900075) (Filer)**
-  - when: 2026-12-18T17:29:59-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm
-  - Filed: 2026-12-18 AccNo: 0001193125-26-503454 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- **8-K - SOAR AI, Inc. (0001853070) (Filer)**
-  - when: 2026-12-18T17:28:42-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm
-  - Filed: 2026-12-18 AccNo: 0001493152-26-057509 Size: 271 KB Item 4.01: Changes in Registrant's Certifying Accountant Item 9.01: Financial Statements and Exhibits
-- **8-K - Hess Midstream LP (0001789832) (Filer)**
-  - when: 2026-12-18T17:27:43-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/0001193125-26-503450-index.htm
-  - Filed: 2026-12-18 AccNo: 0001193125-26-503450 Size: 193 KB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- **8-K - Aedis Energy Inc. (0001883984) (Filer)**
-  - when: 2026-12-18T17:26:24-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1883984/000143774926040321/0001437749-26-040321-index.htm
-  - Filed: 2026-12-18 AccNo: 0001437749-26-040321 Size: 296 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits
-- **8-K - KULR Technology Group, Inc. (0001662684) (Filer)**
-  - when: 2026-12-18T17:25:27-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1662684/000110465926139208/0001104659-26-139208-index.htm
-  - Filed: 2026-12-18 AccNo: 0001104659-26-139208 Size: 344 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits
-- **8-K - Goldman Sachs Private Credit Corp. (0001920145) (Filer)**
-  - when: 2026-12-18T17:23:02-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1920145/000119312526503443/0001193125-26-503443-index.htm
-  - Filed: 2026-12-18 AccNo: 0001193125-26-503443 Size: 152 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure Item 8.01: Other Events
-- **8-K - BMO 2026-5C17 Mortgage Trust (0002155223) (Filer)**
-  - when: 2026-12-18T17:21:58-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/0001539497-26-003383-index.htm
-  - Filed: 2026-12-18 AccNo: 0001539497-26-003383 Size: 39 MB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - Bunker Hill Silver Corp. (0001407583) (Filer)**
-  - when: 2026-12-18T17:21:23-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1407583/000149315226057499/0001493152-26-057499-index.htm
-  - Filed: 2026-12-18 AccNo: 0001493152-26-057499 Size: 710 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- **8-K - Oxford Square Capital Corp. (0001259429) (Filer)**
-  - when: 2026-12-18T17:19:59-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1259429/000121390026130998/0001213900-26-130998-index.htm
-  - Filed: 2026-12-18 AccNo: 0001213900-26-130998 Size: 248 KB Item 8.01: Other Events
-- **8-K - Nuvve Holding Corp. (0001836875) (Filer)**
-  - when: 2026-12-18T17:19:31-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1836875/000183687526000104/0001836875-26-000104-index.htm
-  - Filed: 2026-12-18 AccNo: 0001836875-26-000104 Size: 186 KB Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits
-- **8-K - Playboy, Inc. (0001803914) (Filer)**
-  - when: 2026-12-18T17:19:06-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1803914/000162828026080488/0001628280-26-080488-index.htm
-  - Filed: 2026-12-18 AccNo: 0001628280-26-080488 Size: 3 MB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - SCHOLASTIC CORP (0000866729) (Filer)**
-  - when: 2026-12-18T17:18:00-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/866729/000119312526503438/0001193125-26-503438-index.htm
-  - Filed: 2026-12-18 AccNo: 0001193125-26-503438 Size: 138 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - AUTOZONE INC (0000866787) (Filer)**
+  - when: 2026-12-21T17:30:18-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm
+  - Filed: 2026-12-21 AccNo: 0001171843-26-008203 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Boxlight Corp (0001624512) (Filer)**
+  - when: 2026-12-21T17:30:06-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm
+  - Filed: 2026-12-21 AccNo: 0001437749-26-040494 Size: 262 KB Item 1.01: Entry into a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - KKR Private Equity Conglomerate LLC (0001957845) (Filer)**
+  - when: 2026-12-21T17:26:40-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1957845/000195784526000108/0001957845-26-000108-index.htm
+  - Filed: 2026-12-21 AccNo: 0001957845-26-000108 Size: 219 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - XWELL, Inc. (0001410428) (Filer)**
+  - when: 2026-12-21T17:25:32-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm
+  - Filed: 2026-12-21 AccNo: 0001104659-26-139730 Size: 599 KB Item 2.01: Completion of Acquisition or Disposition of Assets Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - XBP Global Holdings, Inc. (0001839530) (Filer)**
+  - when: 2026-12-21T17:25:31-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1839530/000110465926139732/0001104659-26-139732-index.htm
+  - Filed: 2026-12-21 AccNo: 0001104659-26-139732 Size: 242 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
+- NEW · **8-K - Definitive Healthcare Corp. (0001861795) (Filer)**
+  - when: 2026-12-21T17:25:29-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm
+  - Filed: 2026-12-21 AccNo: 0001193125-26-505713 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Kartoon Studios Acquisition Corp (0002160422) (Filer)**
+  - when: 2026-12-21T17:25:19-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2160422/000110465926139729/0001104659-26-139729-index.htm
+  - Filed: 2026-12-21 AccNo: 0001104659-26-139729 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - MACROGENICS INC (0001125345) (Filer)**
+  - when: 2026-12-21T17:24:34-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1125345/000112534526000083/0001125345-26-000083-index.htm
+  - Filed: 2026-12-21 AccNo: 0001125345-26-000083 Size: 925 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Citigroup Commercial Mortgage Trust 2026-MFAM2 (0002161829) (Filer)**
+  - when: 2026-12-21T17:22:41-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2161829/000153949726003397/0001539497-26-003397-index.htm
+  - Filed: 2026-12-21 AccNo: 0001539497-26-003397 Size: 50 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - INTERNATIONAL FLAVORS & FRAGRANCES INC (0000051253) (Filer)**
+  - when: 2026-12-21T17:21:12-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/0001140361-26-049057-index.htm
+  - Filed: 2026-12-21 AccNo: 0001140361-26-049057 Size: 191 KB Item 1.02: Termination of a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)**
+  - when: 2026-12-21T17:19:10-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1979414/000182912626013678/0001829126-26-013678-index.htm
+  - Filed: 2026-12-21 AccNo: 0001829126-26-013678 Size: 252 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - OPTICAL CABLE CORP (0001000230) (Filer)**
+  - when: 2026-12-21T17:17:48-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm
+  - Filed: 2026-12-21 AccNo: 0001437749-26-040490 Size: 469 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-0 new of 20 since 2026-12-20.
+0 new of 20 since 2026-12-21.
 
 - **Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household**
   - when: 2026-12-21
@@ -108,8 +108,23 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - International Trade Commission, — Notice
 
 ## gao
-0 new of 20 since 2026-12-20.
+2 new of 20 since 2026-12-21.
 
+- NEW · **Navy Submarine Construction Programs: Persistent Challenges Hinder Progress**
+  - when: Mon, 21 Dec 2026 07:20:55 -0500
+  - url: https://www.gao.gov/products/gao-27-109418
+  - pdf: https://www.gao.gov/assets/gao-27-109418.pdf
+  - What GAO Found The Columbia class ballistic missile submarine—the sea-based leg of the nuclear triad—is the Department of Defense’s (DOD) top acquisition priority, and it is set to replace a retiring submarine to avoid a deterrence gap. Further, to retain its preeminence undersea, the U.S. will also need to rely on the technological superiority of Virginia class attack submarines. Achieving the Navy’s goal of producing one Columbia class submarine and two Virginia class submarines annually repr
+- NEW · **Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending**
+  - when: Mon, 21 Dec 2026 07:02:05 -0500
+  - url: https://www.gao.gov/products/gao-27-109030
+  - pdf: https://www.gao.gov/assets/gao-27-109030.pdf
+  - What GAO Found From 2013 through 2024, the Centers for Medicare &amp; Medicaid Services (CMS) added 881 new services to the Medicare Physician Fee Schedule (PFS). CMS estimated utilization for these new services. On average, CMS’s estimated utilization was above the actual utilization for about half of these services and below the actual utilization for the remaining half. The resulting estimated spending on new services exceeded actual spending by over $1 billion in 2013 and 2024. By law, upda
+- **Intercity Passenger Rail: Some Lessons from the Northeast Corridor Commission Are Applicable to the Midwest**
+  - when: Fri, 18 Dec 2026 07:07:09 -0500
+  - url: https://www.gao.gov/products/gao-27-109006
+  - pdf: https://www.gao.gov/assets/gao-27-109006.pdf
+  - What GAO Found Passenger rail service provides important mobility and economic benefits across the nation, including in the Midwest and on the Northeast Corridor between Washington, D.C. and Boston. Passenger rail service in the Midwest differs from that on the Northeast Corridor in terms of rail ownership and route structure. For example, private freight railroads own most of the Midwest rail infrastructure such as tracks and signals, while rail infrastructure in the Northeast Corridor is gene
 - **Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services**
   - when: Fri, 18 Dec 2026 07:26:56 -0500
   - url: https://www.gao.gov/products/gao-27-108512
@@ -130,49 +145,34 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.gao.gov/products/gao-27-107916
   - pdf: https://www.gao.gov/assets/gao-27-107916.pdf
   - What GAO Found The Small Business Administration’s (SBA) Disaster Loan Program provides low-interest loans to businesses, nonprofits, homeowners, and renters to help repair, rebuild, and recover from physical and economic losses after a declared disaster. Before March 2024, certain disaster survivors had to first apply for an SBA loan—and be denied or approved for only partial funding—before receiving some types of disaster assistance from the Federal Emergency Management Agency (FEMA). FEMA pu
-- **Intercity Passenger Rail: Some Lessons from the Northeast Corridor Commission Are Applicable to the Midwest**
-  - when: Fri, 18 Dec 2026 07:07:09 -0500
-  - url: https://www.gao.gov/products/gao-27-109006
-  - pdf: https://www.gao.gov/assets/gao-27-109006.pdf
-  - What GAO Found Passenger rail service provides important mobility and economic benefits across the nation, including in the Midwest and on the Northeast Corridor between Washington, D.C. and Boston. Passenger rail service in the Midwest differs from that on the Northeast Corridor in terms of rail ownership and route structure. For example, private freight railroads own most of the Midwest rail infrastructure such as tracks and signals, while rail infrastructure in the Northeast Corridor is gene
-- **Tribal Issues: HUD Should Address Challenges with Using Homelessness Assistance**
-  - when: Fri, 18 Dec 2026 07:22:27 -0500
-  - url: https://www.gao.gov/products/gao-27-108024
-  - pdf: https://www.gao.gov/assets/gao-27-108024.pdf
-  - What GAO Found About 3 percent of the people experiencing homelessness in shelters or on the street on a single night in 2025 identified as American Indian or Alaska Native, according to Department of Housing and Urban Development (HUD) estimates. In addition, prior HUD and GAO research, along with the 19 Tribes and tribal organizations GAO contacted, identified widespread doubling up (or temporarily staying with others) in tribal communities. These Tribes and tribal organizations described usi
-- **Retirement Plans: Few Participants Have Used Funds for Disaster Recovery**
-  - when: Fri, 18 Dec 2026 07:09:50 -0500
-  - url: https://www.gao.gov/products/gao-27-107715
-  - pdf: https://www.gao.gov/assets/gao-27-107715.pdf
-  - What GAO Found Federal law permits individuals to use funds in their retirement accounts—via a withdrawal or loan—to recover from natural disasters in certain circumstances. GAO’s nongeneralizable survey of recordkeepers (companies that provide administrative services to employers that offer retirement plans to their staff) found limited implementation and use of these options as of September 30, 2025: Implementation in retirement plans. About 14 percent of plans represented in GAO’s survey,
 - **Generic Drugs: Considerations as HHS Takes Actions to Support Domestic Manufacturing**
   - when: Fri, 18 Dec 2026 08:43:17 -0500
   - url: https://www.gao.gov/products/gao-27-108791
   - pdf: https://www.gao.gov/assets/gao-27-108791.pdf
   - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
+- **Retirement Plans: Few Participants Have Used Funds for Disaster Recovery**
+  - when: Fri, 18 Dec 2026 07:09:50 -0500
+  - url: https://www.gao.gov/products/gao-27-107715
+  - pdf: https://www.gao.gov/assets/gao-27-107715.pdf
+  - What GAO Found Federal law permits individuals to use funds in their retirement accounts—via a withdrawal or loan—to recover from natural disasters in certain circumstances. GAO’s nongeneralizable survey of recordkeepers (companies that provide administrative services to employers that offer retirement plans to their staff) found limited implementation and use of these options as of September 30, 2025: Implementation in retirement plans. About 14 percent of plans represented in GAO’s survey,
+- **Tribal Issues: HUD Should Address Challenges with Using Homelessness Assistance**
+  - when: Fri, 18 Dec 2026 07:22:27 -0500
+  - url: https://www.gao.gov/products/gao-27-108024
+  - pdf: https://www.gao.gov/assets/gao-27-108024.pdf
+  - What GAO Found About 3 percent of the people experiencing homelessness in shelters or on the street on a single night in 2025 identified as American Indian or Alaska Native, according to Department of Housing and Urban Development (HUD) estimates. In addition, prior HUD and GAO research, along with the 19 Tribes and tribal organizations GAO contacted, identified widespread doubling up (or temporarily staying with others) in tribal communities. These Tribes and tribal organizations described usi
 - **Defense Health Care: DOD Can Strengthen Tools to Support Civilian Personnel Hiring and Retention**
   - when: Thu, 17 Dec 2026 07:21:31 -0500
   - url: https://www.gao.gov/products/gao-27-108107
   - pdf: https://www.gao.gov/assets/gao-27-108107.pdf
   - What GAO Found The Department of Defense (DOD) can use a variety of hiring authorities and incentives—both DOD-specific and government-wide—to recruit and retain civilian health care personnel. From fiscal year 2023 through fiscal year 2025, DOD medical facilities used the government-wide and DOD-specific direct-hire authorities to hire civilian personnel for more than 85 percent of hiring actions (see figure). DOD also increased its use of monetary and nonmonetary incentives during that period
-- **Economic Development Administration: Rural Grantees Reported Benefits but Housing Challenges Affected Some Projects**
-  - when: Thu, 17 Dec 2026 07:27:25 -0500
-  - url: https://www.gao.gov/products/gao-27-108600
-  - pdf: https://www.gao.gov/assets/gao-27-108600.pdf
-  - What GAO Found In fiscal years 2019 and 2024, grantees in rural counties received a smaller share of total Economic Development Administration (EDA) grant dollars than those in urban counties but more grant dollars per resident from selected grant programs. EDA awarded over $630 million in grants in fiscal year 2019 and over $1 billion in fiscal year 2024. In both years, most counties in the U.S. had no EDA grantees, and most Tribes received no grants. In each year, grantees in rural counties r
-- **Retirement Accounts: Wealth Accumulation Strategies and International Policies on Lifetime Limits**
-  - when: Thu, 17 Dec 2026 06:53:37 -0500
-  - url: https://www.gao.gov/products/gao-27-107838
-  - pdf: https://www.gao.gov/assets/gao-27-107838.pdf
-  - What GAO Found Households with large retirement account balances, defined as $1 million or more, tended to be older, more educated, and were more often White (non-Hispanic) than households with smaller positive retirement account balances, according to GAO’s analysis of the Federal Reserve’s 2022 Survey of Consumer Finances (SCF). Households with $1 million or more represent a small portion of all households—less than 9 percent of all 2022 SCF households with positive retirement account balance
-- **Air Traffic Management: FAA Has Yet to Address Safety and Efficiency Concerns Related to Severe Weather and Changing Conditions**
-  - when: Thu, 17 Dec 2026 07:19:13 -0500
-  - url: https://www.gao.gov/products/gao-27-107761
-  - pdf: https://www.gao.gov/assets/gao-27-107761.pdf
-  - What GAO Found The Federal Aviation Administration (FAA) has a Plan-Execute-Review-Train-Improve (PERTI) process to help airlines prepare for and respond to changing conditions, such as severe weather. Aviation stakeholders said that the PERTI process is generally helpful but identified several problem areas that affected their ability to adjust to changing conditions and minimize flight cancellations and delays. For example, many stakeholders said that the “Review” part of PERTI was not thorou
+- **Military Officer Performance: Actions Needed to Strengthen Reserve and Guard Evaluation Processes**
+  - when: Thu, 17 Dec 2026 07:31:52 -0500
+  - url: https://www.gao.gov/products/gao-27-108424
+  - pdf: https://www.gao.gov/assets/gao-27-108424.pdf
+  - What GAO Found The military services have developed and implemented service-specific systems and processes for evaluating and documenting officer performance. These systems and processes are similar for active and reserve component officer performance evaluations, with minor variations in the timing of the ratings across services and among components. Military service guidance indicates that an officer evaluation should be an accurate and timely summary of performance. However, GAO’s analysis
 
 ## doj-oig
-0 new of 10 since 2026-12-20.
+0 new of 10 since 2026-12-21.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,9 +216,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-1 new of 20 since 2026-12-20.
+0 new of 20 since 2026-12-21.
 
-- NEW · **H. Rept. 119-902 — U.S. VETS OF THE FAS ACT**
+- **H. Rept. 119-902 — U.S. VETS OF THE FAS ACT**
   - when: 2026-12-03
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt902
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/pdf/CRPT-119hrpt902.pdf
@@ -280,105 +280,105 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-0 new of 20 since 2026-12-20.
+20 new of 20 since 2026-12-21.
 
-- **Cifizzari v. Town of Milford**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451301/cifizzari-v-town-of-milford/
-  - United States Court of Appeals For the First Circuit No. 25-1667 GARY CIFIZZARI, Plaintiff, Appellant, v. TOWN OF MILFORD; VINCENT LIBERTO, former Milford Police Officer; JOHN CHIANESE, former Milford Police Officer; TODD A. GATTONI, as personal representative of the Estate of Anthony Digirolamo; FRANCIS X. SMALL, as personal representative of the Estate of Original document
-- **United States v. Gonzalez-Sanchez**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451297/united-states-v-gonzalez-sanchez/
-  - United States Court of Appeals For the First Circuit No. 25-1246 UNITED STATES, Appellee, v. EDWIN GONZÁLEZ-SÁNCHEZ, Defendant, Appellant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF PUERTO RICO [Hon. Francisco A. Besosa, U.S. District Judge] Before Original document
-- **County of King v. Turner**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451252/county-of-king-v-turner/
-  - FOR PUBLICATION FILED UNITED STATES COURT OF APPEALS DEC 18 2026 MOLLY C. DWYER, CLERK U.S. COURT OF APPEALS FOR THE NINTH CIRCUIT COUNTY OF KING; COUNTY OF No. 25-3664 PIERCE; COUNTY OF SNOHOMISH; D.C. No. CITY AND COUNTY OF SAN 2:25-cv-00814-BJR FRANCISCO; Original document
-- **Luna Gutierrez v. Noem**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11450791/luna-gutierrez-v-noem/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA YAMIL LUNA GUTIERREZ, et al., Plaintiffs, Civil Action No. 25 - 1766 (SLS) v. Judge Sparkle L. Sooknanan MARKWAYNE MULLIN,1 et al., Defendants. MEMORANDUM OPINION The United States Original document
-- **Greisiger v. the Hill**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451106/greisiger-v-the-hill/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA STEPHEN GREISIGER, Plaintiff, v. Case No. 25-cv-423 (CRC) THE HILL, et al., Defendants. MEMORANDUM OPINION Plaintiff Stephen Greisiger informed his supervisor at The Hill that he might need to take a couple weeks off to recover from Original document
-- **United States v. Ronnie Shaka**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11450779/united-states-v-ronnie-shaka/
-  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-2712 ___________________________ United States of America Plaintiff - Appellee v. Ronnie Bila Shaka Defendant - Appellant ___________________________ No. 25-2714 ___________________________ United States of America Plaintiff - Appellee Original document
-- **Gicharu v. Garland**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451276/gicharu-v-garland/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA SAMUEL KINUTHIA GICHARU, Plaintiff, v. Civil Action No. 25-1892 (JEB) TODD BLANCHE, et al., Defendants. MEMORANDUM OPINION Plaintiff Samuel Gicharu, a Kenyan national who was deported there in 2023, has sued the U.S. Citizenship and Immigration Services pro se Original document
-- **United States v. Lemus-Lara**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11450783/united-states-v-lemus-lara/
-  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT UNITED STATES OF AMERICA, No. 24-1011 D.C. No. Plaintiff - Appellee, 3:18-cr-00390- DMS-2 v. JOSUE ADAN LEMUS-LARA, OPINION Defendant Original document
-- **Warren v. Bisignano**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451296/warren-v-bisignano/
-  - United States Court of Appeals For the First Circuit No. 24-1558 KENNETH EARL WARREN O\B\O MATTHEW L. WARREN, Plaintiff, Appellant, v. FRANK J. BISIGNANO, Defendant, Appellee. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MAINE [Hon. Jon D. Levy, U.S. District Judge] Original document
-- **United States v. Perez**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451178/united-states-v-perez/
-  - Case: 25-50253 Document: 73-1 Page: 1 Date Filed: 12/18/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 25-50253 December 18, 2026 Original document
-- **Figueroa-Rodriguez v. Puerto Rico Dep't of Education**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451300/figueroa-rodriguez-v-puerto-rico-dept-of-education/
-  - United States Court of Appeals For the First Circuit No. 25-1318 UBALDO FIGUEROA-RODRÍGUEZ, Plaintiff, Appellee, v. PUERTO RICO DEPARTMENT OF EDUCATION; COMMONWEALTH OF PUERTO RICO, Defendants, Appellants. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF PUERTO RICO [Hon. Pedro A. Delgado-Hernández Original document
-- **Celester v. Lynds**
-  - when: 2026-12-18T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11451302/celester-v-lynds/
-  - United States Court of Appeals For the First Circuit No. 23-1973 JERMAINE CELESTER, Petitioner, Appellant, v. JOANN LYNDS, Superintendent of MCI-Shirley, Respondent, Appellee. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MASSACHUSETTS [Hon. William G. Young, U.S. District Judge] Original document
+- NEW · **Uyte v. Mammoth Hockey**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452406/uyte-v-mammoth-hockey/
+  - Appellate Case: 25-4166 Document: 35 Date Filed: 12/21/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 21, 2026 Original document
+- NEW · **Penny Baker v. Madison Cnty. Fiscal Ct.**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452576/penny-baker-v-madison-cnty-fiscal-ct/
+  - RECOMMENDED FOR PUBLICATION Pursuant to Sixth Circuit I.O.P. 32.1(b) File Name: 26a0329p.06 UNITED STATES COURT OF APPEALS FOR THE SIXTH CIRCUIT ┐ PENNY BAKER, Administratrix of the Estate of │ Brandon Baker, Original document
+- NEW · **Clarus Corp. v. HAP Trading, LLC**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452285/clarus-corp-v-hap-trading-llc/
+  - 25-826 Clarus Corp. v. HAP Trading, LLC United States Court of Appeals For the Second Circuit August Term 2025 Argued: February 12, 2026 Decided: December 21, 2026 No. 25-826 CLARUS CORPORATION, Plaintiff-Appellant Original document
+- NEW · **Nabatmama v. Ross Morgan and Company, Inc.**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452358/nabatmama-v-ross-morgan-and-company-inc/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT JEFFREY NABATMAMA, No. 25-2755 D.C. No. Plaintiff - Appellant, 2:24-cv-09509- MCS-E v. ROSS MORGAN &amp; COMPANY, OPINION INC., Defendant - Appellee, DOES, 1-10, Defendant Original document
+- NEW · **Kelsi Wasson v. Frank Bisignano**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452352/kelsi-wasson-v-frank-bisignano/
+  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 26-1045 KELSI R. WASSON, Plaintiﬀ-Appellant, v. FRANK BISIGNANO, Commissioner of Social Security, Defendant-Appellee. ____________________ Appeal from the United States District Court for the Original document
+- NEW · **United States v. Gonzalez-Rivera**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452570/united-states-v-gonzalez-rivera/
+  - United States Court of Appeals For the First Circuit No. 24-1121 UNITED STATES, Appellee, v. ALVIN GONZÁLEZ-RIVERA, Defendant, Appellant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF PUERTO RICO [Hon. Raúl M. Arias-Marxuach, U.S. District Judge] Original document
+- NEW · **Cemco, LLC v. Kpsi Innovations Inc.**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452319/cemco-llc-v-kpsi-innovations-inc/
+  - Case: 25-1623 Document: 70 Page: 1 Filed: 12/21/2026 United States Court of Appeals for the Federal Circuit ______________________ CEMCO, LLC, Plaintiff-Appellee v. KPSI INNOVATIONS INC., Defendant SERINA KLEIN, KEVIN KLEIN, JAMES A. KLEIN, Defendants-Appellants ______________________ 2025-1623 Original document
+- NEW · **National Tps Alliance v. Mullin**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452400/national-tps-alliance-v-mullin/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT NATIONAL TPS ALLIANCE; No. 25-5724 MARIELA GONZALEZ; FREDDY D.C. No. ARAPE RIVAS; M.H.; CECILIA 3:25-cv-01766- GONZALEZ HERRERA; ALBA EMC PURICA HERNANDEZ; E. R.; HENDRINA VIVAS CASTILLO; VILES DORSAINVIL; A.C.A.; SHERIKA BLANC, Original document
+- NEW · **United States v. Scott Delaet**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452355/united-states-v-scott-delaet/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-2403 ___________________________ United States of America, lllllllllllllllllllllPlaintiff - Appellee, v. Scott Delaet, lllllllllllllllllllllDefendant - Appellant Original document
+- NEW · **Turkey Merck v. JD E-Commerce America Limited**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452350/turkey-merck-v-jd-e-commerce-america-limited/
+  - 25-1109-cv (L) Turkey Merck et al. v. JD E-Commerce America Limited et al. UNITED STATES COURT OF APPEALS FOR THE SECOND CIRCUIT August Term, 2025 (Argued: April 14, 2026 Decided: December 21, 2026) Docket Nos. 25-1109-cv (L), 25-1111 (Con), 25-1115 (Con), 25-1117 (Con) TURKEY MERCK LTD., COLLIS ECOMMERCE LTD., CINDY D. CHINN, DBA THE SAW LADY, OMNIA STUDIOS Original document
+- NEW · **Erwine v. Westbrook**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452401/erwine-v-westbrook/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT MICHAEL ERWINE, No. 25-3136 D.C. No. Plaintiff - Appellant, 3:24-cv-00045- MMD-CSD v. ZACHARY WESTBROOK; JOHN ORDER AND LEONARD; MICHEL HALL; AMENDED GENE M. BURKE, OPINION Original document
+- NEW · **Rogers v. Executive Office for United States Attorneys**
+  - when: 2026-12-21T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452510/rogers-v-executive-office-for-united-states-attorneys/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA KEITH ROGERS, Plaintiff, v. Case No. 25-cv-2866 (CRC) EXECUTIVE OFFICE FOR UNITED STATES ATTORNEYS. Defendant. OPINION In June 2025, the Executive Office for United States Attorneys (“EOUSA”) received a Freedom of Information Act Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-20.
+21 new of 22 since 2026-12-21.
 
-- **[DRUG Class II] Evaric Pharmaceuticals Inc. — D-0197-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0197-2027"
-  - Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration. | Quantity: 7,212 1000-count bottles | Distribution: Nationwide in the USA
-- **[DEVICE Class II] Rayner Intraocular Lenses Limited — Z-0581-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0581-2027"
-  - Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU). | Quantity: N/A | Distribution: U.S. Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and WV. The countries of Belgium, Canada and United Kingdom.
-- **[DEVICE Class II] BioFire Diagnostics, LLC — Z-0583-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0583-2027"
-  - Test for detection and identification of bacterial and yeast nucleic acids and genetic determinants associated with antimicrobial resistance have increased risk of false negative results, which may may lead to delayed recognition of pathogen or antimicrobial resistance marker, delays in appropriate: clinical management, antimicrobial therapy, and infection prevention and control measures. | Quantity: 82 | Distribution: US Nationwide distribution in the states of SC, MD, NC, PA, FL, GA, NY, MA an
-- **[DEVICE Class II] Rayner Intraocular Lenses Limited — Z-0582-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0582-2027"
-  - Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU). | Quantity: N/A | Distribution: U.S. Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, and WV. The countries of Belgium, Canada and United Kingdom.
-- **[DEVICE Class II] AVID Medical, Inc. — Z-0569-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0569-2027"
-  - Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents. | Quantity: 141 | Distribution: US Nationwide distribution in the states of MS and WY.
-- **[DEVICE Class II] Aerogen Ltd. — Z-0593-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0593-2027"
-  - CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. In a worst case scenario, issue may lead to a delay in therapy. | Quantity: 180640 | Distribution: US distribution nationwide. OUS distribution to Austria, Belgium, Croatia, Czech Republic, Finland, Hungary, Italy, Netherlands, Poland, Portugal, Romania, Slovakia, Spain and Sweden; Australia, Brazil, Canada, Chile, Costa Rica, Hong Kong, Iceland, Israel, Kuwait, Malaysia, New Zealand, Pana
-- **[DEVICE Class II] AVID Medical, Inc. — Z-0568-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0568-2027"
-  - Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents. | Quantity: 54 | Distribution: US Nationwide distribution in the states of MS and WY.
-- **[DEVICE Class II] Beaver-Visitec International, Inc. — Z-0588-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0588-2027"
-  - Ophthalmic blades may contain an open seal compromising sterility assurance. | Quantity: 376912 units | Distribution: US Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV and the countries of Japan, Australia, Belgium, Bulgaria, Canada, Denmark, Dominican Republic, Finland, France,
-- **[DEVICE Class II] Beaver-Visitec International, Inc. — Z-0585-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0585-2027"
-  - Ophthalmic blades may contain an open seal compromising sterility assurance. | Quantity: 53600 units | Distribution: US Nationwide distribution including in the states and territory of AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MA, MD, ME, MI, MN, MO, MS, MT, NC, ND, NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, PR, RI, SC, SD, TN, TX, UT, VA, VT, WA, WI, WV and the countries of Japan, Australia, Belgium, Bulgaria, Canada, Denmark, Dominican Republic, Finland, France,
-- **[FOOD Class I] SK Food Group — H-0247-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/food/enforcement.json?search=recall_number:"H-0247-2027"
-  - Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination | Quantity: 4,812 cases (115,488 sandwiches) | Distribution: One distributor in VA
-- **[FOOD Class I] Pioneer Frozen Foods, LLC — H-0259-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/food/enforcement.json?search=recall_number:"H-0259-2027"
-  - Potential to be contaminated with Listeria monocytogenes | Quantity: 1,865,127.00 Cases | Distribution: FL, TN, GA
-- **[FOOD Class I] Armanino Foods of Distinction, Inc. — H-0248-2027**
-  - when: 2026-12-09
-  - url: https://api.fda.gov/food/enforcement.json?search=recall_number:"H-0248-2027"
-  - Undeclared tree nuts (pine nuts). | Quantity: 598 cases (3 units/case) | Distribution: Domestic: CA, IL, TX. Foreign: Not applicable.
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0225-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0213-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0213-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0216-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0216-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0218-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0218-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0208-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0208-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] Granules Pharmaceuticals Inc. — D-0202-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0202-2027"
+  - CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit. | Quantity: 21,744 bottles | Distribution: Nationwide within the U.S.A.
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0221-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0221-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0207-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0207-2027"
+  - CGMP Deviations | Distribution: US Nationwide
+- NEW · **[DEVICE Class II] Integra LifeSciences Corp. (NeuroSciences) — Z-0635-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0635-2027"
+  - The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO 11737-3. The possible harms can include mild transient localized inflammation and transient low-grade fever. | Quantity: 96 | Distribution: US Nationwide distribution including in the states of California, Colorado, Florida, Georgia, Illinois, Indiana, Kentucky, Maryland, Massachusetts, Missouri, Nevada, New Jersey, New York, Ohio, Pennsylvania, Tennessee, Texas, Utah, Virginia, Washington, Wisconsin.
+- NEW · **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0642-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0642-2027"
+  - Plastic particulates may be present in bone putty. | Quantity: 153 units | Distribution: US: CA, FL, IN, MI, NY, OH, TN, TX OUS: Canada, South Africa, Spain
+- NEW · **[DEVICE Class II] PHILIPS MEDICAL SYSTEMS NEDERLAND B.V. — Z-0596-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0596-2027"
+  - Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90, Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura systems where there is a possibility of temporary unintended radiation exposure. | Distribution: U.S.
+- NEW · **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0641-2027**
+  - when: 2026-12-16
+  - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0641-2027"
+  - Plastic particulates may be present in bone putty. | Quantity: 246 units | Distribution: US: CA, FL, IN, MI, NY, OH, TN, TX OUS: Canada, South Africa, Spain

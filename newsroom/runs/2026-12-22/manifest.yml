@@ -1,0 +1,55 @@
+date: 2026-12-22
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, ten parked, American Resources watch due
+ingest:
+  ran: true
+  result: December 22 horizon created; 13 new SEC items, 2 new GAO products, 20 new opinions, 21 new FDA enforcement rows; Federal Register, DOJ OIG, and committee reports unchanged
+  horizon: newsroom/horizon/2026-12-22/
+thread_decisions:
+  - id: 2026-039-pioneer-biscuit-distribution
+    decision: kill
+    reason: openFDA defines distribution_pattern as initial distribution and says subsequent consignee distribution may not be included
+  - id: 2026-031-american-resources-cash-bridge
+    decision: remain_published
+    reason: December 18 Form 8-K is an Item 5.07 vote and does not reprint the cash-flow column
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: GAO-27-109418 is a construction summary and does not supply a fleet maintenance count
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-039-pioneer-biscuit-distribution
+  - 2026-031-american-resources-cash-bridge
+  - 2026-005-navy-submarine-maintenance
+research:
+  primary_documents:
+    - https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0259-2027%22
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and
+    - https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0229-2027%22
+    - https://open.fda.gov/fields/foodenforcement.yaml
+    - https://data.sec.gov/submissions/CIK0001590715.json
+    - https://www.sec.gov/Archives/edgar/data/1590715/000165495426010671/arec_8k.htm
+    - https://www.gao.gov/assets/gao-27-109418.pdf
+  result: biscuit-distribution draft killed after the field definition; American Resources watch unchanged; Navy thread still parked
+publication:
+  published: false
+  files: []
+  reason: draft killed because the enforcement distribution field is initial distribution and may omit later consignee distribution; not a series part
+validation:
+  run: true
+  result: killed draft removed; npm run validate:all passed on the published articles
+journal:
+  - newsroom/journal/2026-12-22.md
+desk_notes:
+  - newsroom/desk/2026-12-22-r1.md
+no_binaries_committed: true
