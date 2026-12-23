@@ -1,9 +1,9 @@
 id: 2026-010-dod-igsa-savings-verification
 opened: 2026-09-10
-updated: 2026-12-19
+updated: 2026-12-23
 status: parked
 mode: PARK
-next_action: Reopen only when a signed Fort Leonard Wood IGSA approval letter, cost-benefit analysis, payment or reconciliation record for the current agreements, or statutory certification becomes public. Do not repeat the Army policy-page search, the November 26 USAspending query, which returned only expired contract W911S715C0002, the December 11 Federal Register exact-phrase search for "intergovernmental support agreement" since 2026-01-01, which returned count 0, or the December 19 Federal Register exact-phrase search since 2026-12-12, which returned count 0.
+next_action: Reopen only when a signed Fort Leonard Wood IGSA approval letter, cost-benefit analysis, payment or reconciliation record for the current agreements, or statutory certification becomes public. Do not repeat the Army policy-page search, the November 26 USAspending query, the December 11 or December 19 Federal Register exact-phrase searches, or the December 23 IMCOM FY2025 Playbook retrieval, which reported command-wide IGSA savings claims and no Fort Leonard Wood approval or certification record.
 hypothesis: "DOD's rapid expansion of intergovernmental support agreements may have outpaced the records needed to verify realized savings and calculate the amounts that the statute requires the services to return to installations for sustainment, restoration, and modernization."
 series: null
 part: null

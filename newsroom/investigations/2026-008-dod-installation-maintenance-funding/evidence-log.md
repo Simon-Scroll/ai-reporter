@@ -131,3 +131,12 @@
 - Locator: U.S. Army Installation Management Command, FY2025 Playbook, printed p. 12, “Mold Mitigation.”
 - Captured excerpt: The playbook says data are available since October 2022 across all IMCOM facilities. It reports 25,000 mold work orders submitted, 20,000 mold-mitigation work orders completed, 1,000 open, and 60 percent completed in less than seven days.
 - Boundary: The playbook does not define whether submitted, completed, and open counts use identical inclusion rules or reporting cutoffs; it supplies no FSRM-dollar crosswalk, facility denominator, or FY2025/FY2026 funding-period match. The apparent 4,000-order difference is a reconciliation question, not yet a finding.
+
+## E17 — NCO Barracks Guidebook
+
+- URL: https://home.army.mil/imcom/3517/9061/3176/Barracks_Guidebook_FY27.pdf
+- Retrieved: 2026-12-23
+- Hash: `e727ab315493f27e563d57eca45f948543f67b77910ce46682a89efd0445937f`
+- Locator: cover date 29 September 2026; “Cleaning and Reporting Mold,” PDF pages 16–17.
+- Excerpt: The guidebook tells soldiers to clean mold smaller than 10 square feet and to submit an ArMA work order when mold exceeds 10 square feet. It does not print or define the Playbook mold-work-order counts.
+- Boundary: Procedure, not a reconciliation of 25,000 submitted, 20,000 completed, and 1,000 open.

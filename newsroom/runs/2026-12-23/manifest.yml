@@ -1,0 +1,62 @@
+date: 2026-12-23
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, ten parked, Section 503 watch due
+ingest:
+  ran: true
+  result: December 23 horizon created; 17 new SEC items, 20 new Federal Register items, 5 new GAO products, 2 new committee reports, 20 new opinions; DOJ OIG and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-23/
+thread_decisions:
+  - id: 2026-019-dol-section-503-oversight
+    decision: remain_published
+    reason: OFCCP page still says certification remains closed; Federal Register searches found no OFCCP implementation record
+  - id: 2026-008-dod-installation-maintenance-funding
+    decision: remain_parked
+    reason: barracks guidebook describes mold work-order procedure and does not define the playbook counts
+  - id: 2026-010-dod-igsa-savings-verification
+    decision: remain_parked
+    reason: IMCOM playbook reports command-wide IGSA savings and no Fort Leonard Wood approval or certification record
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-019-dol-section-503-oversight
+  - 2026-008-dod-installation-maintenance-funding
+  - 2026-010-dod-igsa-savings-verification
+research:
+  primary_documents:
+    - https://www.dol.gov/agencies/ofccp
+    - https://home.army.mil/imcom/3517/9061/3176/Barracks_Guidebook_FY27.pdf
+    - https://home.army.mil/imcom/6117/4801/3150/IMCOM_HQ_PCA_Playbook_Final_May_2.pdf
+    - https://www.gao.gov/assets/gao-27-108210.pdf
+    - https://data.opm.gov/api/v1/files/employment/2024/12/4/download
+    - https://data.opm.gov/api/v1/files/employment/2026/06/3/download
+    - https://www.gao.gov/assets/gao-27-108109.pdf
+    - https://www.sec.gov/Archives/edgar/data/1873529/000119312526106342/0001193125-26-106342.txt
+    - https://www.sec.gov/Archives/edgar/data/1437578/000143757826000006/bfam-20251231.htm
+    - https://www.gao.gov/assets/gao-27-108001.pdf
+    - https://www.hud.gov/sites/dfiles/PIH/documents/FY-2025IHBG-Formula-Allocation-Press-Release-Awards-List.pdf
+    - https://www.gao.gov/assets/gao-27-108624.pdf
+    - https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm?event=csvRems.page
+    - https://www.gao.gov/assets/gao-27-108729.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26074.pdf
+  result: watch unchanged; two parked reopen checks did not meet reopen conditions; new GAO figures matched second primaries or measured different objects
+publication:
+  published: false
+  files: []
+  reason: no same-object discrepancy survived the second-primary checks; not a series part
+validation:
+  run: true
+  result: no article published; npm run validate:all passed on the 14 published articles
+journal:
+  - newsroom/journal/2026-12-23.md
+desk_notes:
+  - newsroom/desk/2026-12-23-r1.md
+no_binaries_committed: true

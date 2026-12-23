@@ -1,135 +1,155 @@
-# Horizon brief — 2026-12-22
+# Horizon brief — 2026-12-23
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-13 new of 21 since 2026-12-21.
+17 new of 23 since 2026-12-22.
 
-- NEW · **8-K - AUTOZONE INC (0000866787) (Filer)**
-  - when: 2026-12-21T17:30:18-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm
-  - Filed: 2026-12-21 AccNo: 0001171843-26-008203 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Boxlight Corp (0001624512) (Filer)**
-  - when: 2026-12-21T17:30:06-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm
-  - Filed: 2026-12-21 AccNo: 0001437749-26-040494 Size: 262 KB Item 1.01: Entry into a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - KKR Private Equity Conglomerate LLC (0001957845) (Filer)**
-  - when: 2026-12-21T17:26:40-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1957845/000195784526000108/0001957845-26-000108-index.htm
-  - Filed: 2026-12-21 AccNo: 0001957845-26-000108 Size: 219 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - XWELL, Inc. (0001410428) (Filer)**
-  - when: 2026-12-21T17:25:32-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm
-  - Filed: 2026-12-21 AccNo: 0001104659-26-139730 Size: 599 KB Item 2.01: Completion of Acquisition or Disposition of Assets Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - XBP Global Holdings, Inc. (0001839530) (Filer)**
-  - when: 2026-12-21T17:25:31-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1839530/000110465926139732/0001104659-26-139732-index.htm
-  - Filed: 2026-12-21 AccNo: 0001104659-26-139732 Size: 242 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
-- NEW · **8-K - Definitive Healthcare Corp. (0001861795) (Filer)**
-  - when: 2026-12-21T17:25:29-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm
-  - Filed: 2026-12-21 AccNo: 0001193125-26-505713 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Kartoon Studios Acquisition Corp (0002160422) (Filer)**
-  - when: 2026-12-21T17:25:19-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2160422/000110465926139729/0001104659-26-139729-index.htm
-  - Filed: 2026-12-21 AccNo: 0001104659-26-139729 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - MACROGENICS INC (0001125345) (Filer)**
-  - when: 2026-12-21T17:24:34-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1125345/000112534526000083/0001125345-26-000083-index.htm
-  - Filed: 2026-12-21 AccNo: 0001125345-26-000083 Size: 925 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Citigroup Commercial Mortgage Trust 2026-MFAM2 (0002161829) (Filer)**
-  - when: 2026-12-21T17:22:41-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2161829/000153949726003397/0001539497-26-003397-index.htm
-  - Filed: 2026-12-21 AccNo: 0001539497-26-003397 Size: 50 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - INTERNATIONAL FLAVORS & FRAGRANCES INC (0000051253) (Filer)**
-  - when: 2026-12-21T17:21:12-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/0001140361-26-049057-index.htm
-  - Filed: 2026-12-21 AccNo: 0001140361-26-049057 Size: 191 KB Item 1.02: Termination of a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)**
-  - when: 2026-12-21T17:19:10-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1979414/000182912626013678/0001829126-26-013678-index.htm
-  - Filed: 2026-12-21 AccNo: 0001829126-26-013678 Size: 252 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - OPTICAL CABLE CORP (0001000230) (Filer)**
-  - when: 2026-12-21T17:17:48-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1000230/000143774926040490/0001437749-26-040490-index.htm
-  - Filed: 2026-12-21 AccNo: 0001437749-26-040490 Size: 469 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Estrella Immunopharma, Inc. (0001844417) (Filer)**
+  - when: 2026-12-22T17:29:08-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1844417/000121390026131998/0001213900-26-131998-index.htm
+  - Filed: 2026-12-22 AccNo: 0001213900-26-131998 Size: 243 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant
+- NEW · **8-K - Arcutis Biotherapeutics, Inc. (0001787306) (Filer)**
+  - when: 2026-12-22T17:25:30-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/0001628280-26-080962-index.htm
+  - Filed: 2026-12-22 AccNo: 0001628280-26-080962 Size: 150 KB Item 8.01: Other Events
+- NEW · **8-K - DYNAMIC AEROSPACE SYSTEMS Corp (0001854526) (Filer)**
+  - when: 2026-12-22T17:25:00-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/0001437749-26-040602-index.htm
+  - Filed: 2026-12-22 AccNo: 0001437749-26-040602 Size: 230 KB Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - LEE ENTERPRISES, Inc (0000058361) (Filer)**
+  - when: 2026-12-22T17:22:12-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/58361/000005836126000089/0000058361-26-000089-index.htm
+  - Filed: 2026-12-22 AccNo: 0000058361-26-000089 Size: 8 MB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - MASTEC INC (0000015615) (Filer)**
+  - when: 2026-12-22T17:21:21-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/15615/000119312526507024/0001193125-26-507024-index.htm
+  - Filed: 2026-12-22 AccNo: 0001193125-26-507024 Size: 136 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
+- NEW · **8-K - TAP REAL ESTATE TECHNOLOGIES, INC. (0001119190) (Filer)**
+  - when: 2026-12-22T17:20:46-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1119190/000149315226057930/0001493152-26-057930-index.htm
+  - Filed: 2026-12-22 AccNo: 0001493152-26-057930 Size: 206 KB Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Constellation Energy Corp (0001868275) (Filer)**
+  - when: 2026-12-22T17:19:32-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm
+  - Filed: 2026-12-22 AccNo: 0001868275-26-000134 Size: 235 KB Item 8.01: Other Events
+- NEW · **8-K - CONSTELLATION ENERGY GENERATION LLC (0001168165) (Filer)**
+  - when: 2026-12-22T17:19:32-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1168165/000186827526000134/0001868275-26-000134-index.htm
+  - Filed: 2026-12-22 AccNo: 0001868275-26-000134 Size: 235 KB Item 8.01: Other Events
+- NEW · **8-K - Maison Solutions Inc. (0001892292) (Filer)**
+  - when: 2026-12-22T17:17:55-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1892292/000121390026131988/0001213900-26-131988-index.htm
+  - Filed: 2026-12-22 AccNo: 0001213900-26-131988 Size: 198 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Serapha Bio, Inc. (0001782303) (Filer)**
+  - when: 2026-12-22T17:17:24-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm
+  - Filed: 2026-12-22 AccNo: 0001193125-26-507016 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 2.02: Results of Operations and Financial Condition Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certain Officers
+- NEW · **8-K - Vistra Corp. (0001692819) (Filer)**
+  - when: 2026-12-22T17:16:15-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm
+  - Filed: 2026-12-22 AccNo: 0001140361-26-049274 Size: 168 KB Item 8.01: Other Events
+- NEW · **8-K - Ellington Financial Inc. (0001411342) (Filer)**
+  - when: 2026-12-22T17:14:22-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1411342/000162828026080957/0001628280-26-080957-index.htm
+  - Filed: 2026-12-22 AccNo: 0001628280-26-080957 Size: 209 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-0 new of 20 since 2026-12-21.
+20 new of 20 since 2026-12-22.
 
-- **Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in
-  - Social Security Administration — Proposed Rule — We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA househ
-- **1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz
-  - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Propos
-- **Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from
-  - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burden
-- **Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological
-  - Health and Human Services Department, Food and Drug Administration — Proposed Rule — The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended
-- **Federal Management Regulation; Disposition of Federal Firearms**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms
-  - General Services Administration — Rule — GSA is amending the Federal Management Regulation (FMR) to revise requirements governing the destruction of certain Federal firearms. This final rule instructs executive agencies not to destroy operable firearms classified under Federal Supply Class 1005, Guns, through 30mm (FSC 1005), that are excess or surplus to Federal needs, while GSA develops additional disposition procedures. This rule does not prohibit the destruction of firearms that are required
-- **Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish
-  - Commerce Department, National Oceanic and Atmospheric Administration — Proposed Rule — This action proposes implementing the New England Fishery Management Council's Framework Adjustment to revise Essential Fish Habitat designations for all life history stages of Atlantic herring, monkfish, Atlantic cod, smooth skate, thorny skate, barndoor skate, little skate, winter skate, clearnose skate, and rosette skate. This rule would adjust the Northeast Multispecies, Monkfish, Northeast Skate Complex a
-- **Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations
-  - Commerce Department, National Oceanic and Atmospheric Administration — Rule — In this final rule, NMFS removes the regulations regarding the pelagic and demersal indicator species lists in the Atlantic highly migratory species (HMS) pelagic and bottom longline fisheries. The term "indicator species" in this action refers to indicating the type of fishing gear used in HMS restricted areas and is not related in any way to ecosystem or environmental indicator species. These changes would directly i
-- **Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25962/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-final-results-of
-  - Commerce Department, International Trade Administration — Notice — On October 26, 2026, the U.S. Department of Commerce (Commerce) published the Initiation and Preliminary Results of the changed circumstances review (CCR) of the antidumping duty (AD) order on heavy-walled rectangular welded carbon steel pipes and tubes (HWR) from Mexico. For these final results, Commerce continues to find that Perfiles LM, S.A. de C.V. (PLM) is the successor-in-interest to Perfiles y Herrajes LM, S.A. de C.V. (P
-- **Marine Mammals and Endangered Species**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25961/marine-mammals-and-endangered-species
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — Notice is hereby given that permit amendments have been issued under the Marine Mammal Protection Act (MMPA) and the Endangered Species Act (ESA), as applicable.
-- **Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25960/certain-freight-rail-couplers-and-parts-thereof-from-mexico-preliminary-results-and-rescission-in
-  - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) preliminarily determines that Amsted Rail Company, Inc.; ASF-K de Mexico, S. de R.L. de C.V. (Amsted) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 22 companies. Interested parties are invited to comment on these preliminary results o
-- **Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water
-  - Commerce Department, National Oceanic and Atmospheric Administration — Rule — NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (A
-- **Potassium Phosphate Salts from China; Determinations**
-  - when: 2026-12-21
-  - url: https://www.federalregister.gov/documents/2026/12/21/2026-25958/potassium-phosphate-salts-from-china-determinations
-  - International Trade Commission, — Notice
+- NEW · **Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program
+  - Homeland Security Department — Rule — The Department of Homeland Security (DHS) is removing regulations related to the Irish Peace Process and Cultural Training Program, which was established on October 30, 1998 and expired on September 30, 2008.
+- NEW · **Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold
+  - Consumer Financial Protection Bureau — Rule — The Consumer Financial Protection Bureau (Bureau) is amending official commentary interpreting requirements of the Bureau's Regulation C to reflect the asset-size exemption threshold for banks, savings associations, and credit unions based on the annual percentage change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 3.5 average percent increase in the CPI-W for the 12-month period ending
+- NEW · **Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data
+  - Transportation Department, Federal Aviation Administration — Proposed Rule — The FAA proposes to designate certain Safety Management System (SMS) reports, data, and information as protected from public disclosure when an aviation organization voluntarily provides the information to the agency. Specifically, the FAA proposes to expand information protections under the United States Code (U.S.C.) of voluntarily-provided SMS-related data and designate it as protected using FAA regulations. This pro
+- NEW · **Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Great Kills Park, Gateway National Recreation Area, New York**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26083/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-great
+  - Interior Department, National Park Service — Notice — In accordance with the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended ("CERCLA"), notice is hereby given by the United States Department of the Interior, National Park Service ("NPS"), of a proposed cost recovery settlement agreement pursuant to CERCLA with the City of New York for past and future response costs related to the Great Kills Park Site located in Gateway National Recreation Area, New Yor
+- NEW · **Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Dead Horse Bay Site and Spring Creek Park Site, Gateway National Recreation Area, New York**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26082/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-dead
+  - Interior Department, National Park Service — Notice — In accordance with the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended ("CERCLA"), notice is hereby given by the United States Department of the Interior, National Park Service ("NPS"), of a proposed cost recovery settlement agreement pursuant to CERCLA with the City of New York for past and future response costs related to the Dead Horse Bay Site and the Spring Creek Park Site located in Gateway Nati
+- NEW · **Name of Information Collection: Community Surveys on Noise From a Supersonic Plane**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26081/name-of-information-collection-community-surveys-on-noise-from-a-supersonic-plane
+  - National Aeronautics and Space Administration — Notice — NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.
+- NEW · **Cost of Living Adjustment to Royalty Rates for New Subscription Services Statutory License**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26080/cost-of-living-adjustment-to-royalty-rates-for-new-subscription-services-statutory-license
+  - Library of Congress, Copyright Royalty Board — Rule — The Copyright Royalty Judges ("Judges") announce a cost of living adjustment ("COLA") in the royalty rates that new subscription services pay for eligible transmissions pursuant to the statutory licenses for the public performance of and for the making of ephemeral reproductions of sound recordings.
+- NEW · **Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26079/solicitation-of-proposals-for-new-and-modified-safe-harbors-and-special-fraud-alerts
+  - Health and Human Services Department, — Proposed Rule — In accordance with section 205 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA), this annual notification solicits proposals and recommendations for developing new, or modifying existing, safe harbor provisions under section 1128B(b) of the Social Security Act (the Act), the Federal anti-kickback statute, as well as developing new OIG Special Fraud Alerts.
+- NEW · **Agency Information Collection Activities: Submission for OMB Review; Comment Request**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26078/agency-information-collection-activities-submission-for-omb-review-comment-request
+  - Health and Human Services Department, Centers for Medicare & Medicaid Services — Notice — The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension or reinstatement of an existing collect
+- NEW · **Notice of OFAC Sanctions Action**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action
+  - Treasury Department, Foreign Assets Control Office — Notice — The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing updates to the identifying information of one person currently included on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) whose property and interests in property remain blocked.
+- NEW · **Revisions to the Safety and Environmental Management Systems Regulations**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations
+  - Interior Department, Safety and Environmental Enforcement Bureau — Proposed Rule — The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updating four documents previously incorporated by reference (IBR) and adding two new IBR documents, along with modifications to the regulatory text to reinforce risk awareness and controls, which are emphasized in the updat
+- NEW · **Notice of Department of State Sanctions Action**
+  - when: 2026-12-22
+  - url: https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action
+  - State Department — Notice — The U.S. Department of State is publishing the name of one entity that has been removed from the Department of the Treasury's List of Specially Designated Nationals and Blocked Persons (SDN List), administered by the Office of Foreign Assets Control (OFAC).
 
 ## gao
-2 new of 20 since 2026-12-21.
+5 new of 20 since 2026-12-22.
 
-- NEW · **Navy Submarine Construction Programs: Persistent Challenges Hinder Progress**
+- NEW · **Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response**
+  - when: Tue, 22 Dec 2026 07:24:32 -0500
+  - url: https://www.gao.gov/products/gao-27-108624
+  - pdf: https://www.gao.gov/assets/gao-27-108624.pdf
+  - What GAO Found For drugs with a risk of serious adverse events, the Food and Drug Administration (FDA) can require drug sponsors to establish a drug safety program known as arisk evaluation and mitigation strategy (REMS) program. REMS programs can require, for example, providers to receive training before prescribing the medication or patients to be monitored for adverse effects of the medication. The majority ofREMS programs are administered by a third party instead of the drug sponsor, accord
+- NEW · **Foreign Animal Diseases: USDA and DHS Could Improve Collaboration to Better Manage Risks**
+  - when: Tue, 22 Dec 2026 06:53:53 -0500
+  - url: https://www.gao.gov/products/gao-27-108210
+  - pdf: https://www.gao.gov/assets/gao-27-108210.pdf
+  - What GAO Found Through the Agricultural Quarantine Inspection program, the Animal and Plant Health Inspection Service (APHIS) and U.S. Customs and Border Protection (CBP) use risk-based approaches to prevent the introduction of foreign animal diseases and pests through U.S. ports of entry. For example, the agencies coordinate inspections of passengers and cargo to intercept diseases and pests and seize prohibited materials. The agencies adapt their approaches as circumstances change. For exampl
+- NEW · **Child Care: Options to Address Potential Benefits and Risks from Growth of Investor-Backed Providers**
+  - when: Tue, 22 Dec 2026 07:04:43 -0500
+  - url: https://www.gao.gov/products/gao-27-108109
+  - pdf: https://www.gao.gov/assets/gao-27-108109.pdf
+  - What GAO Found GAO’s analysis of available data indicates that eight of the 10 largest child care programs are owned by private equity firms or publicly traded. These programs expanded more quickly than the broader center-based child care sector over the last decade. These investor-backed child care programs reported an estimated combined capacity of over 765,000 slots across more than 5,200 centers in 2025. This represents an increase of about 22 percent in capacity and 20 percent in the numbe
+- NEW · **Native American Issues: Over 30 Federal Programs Provide Housing Support but Reach is Limited**
+  - when: Tue, 22 Dec 2026 06:59:16 -0500
+  - url: https://www.gao.gov/products/gao-27-108001
+  - pdf: https://www.gao.gov/assets/gao-27-108001.pdf
+  - What GAO Found Thirty-one federal programs can provide housing support targeted to Tribes, tribal citizens, or Native Hawaiians as of September 2025. Of these, 12 provide grants and 19 provide loan assistance through direct loans, loan guarantees, mortgage insurance, or other mechanisms. The buying power of the Indian Housing Block Grant Program—the largest federal grant program for Tribes that supports housing construction—declined by roughly 50 percent between fiscal year (FY) 2005 and FY 20
+- NEW · **Economic Development Administration: Selected Small Communities Face Challenges Applying for Grants**
+  - when: Tue, 22 Dec 2026 07:18:55 -0500
+  - url: https://www.gao.gov/products/gao-27-108729
+  - pdf: https://www.gao.gov/assets/gao-27-108729.pdf
+  - What GAO Found The Economic Development Administration (EDA) provides grants to support state and local economic development activities, including planning, technical assistance, and infrastructure construction. Applicants seeking EDA funding must demonstrate project readiness and financial and administrative capacity. Small communities (fewer than 10,000 residents) and other applicants may receive support in meeting these requirements from consultants, engineers, or economic development distri
+- **Navy Submarine Construction Programs: Persistent Challenges Hinder Progress**
   - when: Mon, 21 Dec 2026 07:20:55 -0500
   - url: https://www.gao.gov/products/gao-27-109418
   - pdf: https://www.gao.gov/assets/gao-27-109418.pdf
   - What GAO Found The Columbia class ballistic missile submarine—the sea-based leg of the nuclear triad—is the Department of Defense’s (DOD) top acquisition priority, and it is set to replace a retiring submarine to avoid a deterrence gap. Further, to retain its preeminence undersea, the U.S. will also need to rely on the technological superiority of Virginia class attack submarines. Achieving the Navy’s goal of producing one Columbia class submarine and two Virginia class submarines annually repr
-- NEW · **Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending**
+- **Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending**
   - when: Mon, 21 Dec 2026 07:02:05 -0500
   - url: https://www.gao.gov/products/gao-27-109030
   - pdf: https://www.gao.gov/assets/gao-27-109030.pdf
   - What GAO Found From 2013 through 2024, the Centers for Medicare &amp; Medicaid Services (CMS) added 881 new services to the Medicare Physician Fee Schedule (PFS). CMS estimated utilization for these new services. On average, CMS’s estimated utilization was above the actual utilization for about half of these services and below the actual utilization for the remaining half. The resulting estimated spending on new services exceeded actual spending by over $1 billion in 2013 and 2024. By law, upda
-- **Intercity Passenger Rail: Some Lessons from the Northeast Corridor Commission Are Applicable to the Midwest**
-  - when: Fri, 18 Dec 2026 07:07:09 -0500
-  - url: https://www.gao.gov/products/gao-27-109006
-  - pdf: https://www.gao.gov/assets/gao-27-109006.pdf
-  - What GAO Found Passenger rail service provides important mobility and economic benefits across the nation, including in the Midwest and on the Northeast Corridor between Washington, D.C. and Boston. Passenger rail service in the Midwest differs from that on the Northeast Corridor in terms of rail ownership and route structure. For example, private freight railroads own most of the Midwest rail infrastructure such as tracks and signals, while rail infrastructure in the Northeast Corridor is gene
-- **Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services**
-  - when: Fri, 18 Dec 2026 07:26:56 -0500
-  - url: https://www.gao.gov/products/gao-27-108512
-  - pdf: https://www.gao.gov/assets/gao-27-108512.pdf
-  - What GAO Found The Centers for Medicare &amp; Medicaid Services (CMS) sets fee-for-service Medicare payment rates for around 10,000 services in the physician fee schedule based on estimates of resources needed to provide each service—known as relative values. CMS’s process for setting and changing relative values includes obtaining input from the American Medical Association/Specialty Society Relative Value Scale Update Committee (RUC)—a group comprising representatives from different medical s
+- **Retirement Plans: Few Participants Have Used Funds for Disaster Recovery**
+  - when: Fri, 18 Dec 2026 07:09:50 -0500
+  - url: https://www.gao.gov/products/gao-27-107715
+  - pdf: https://www.gao.gov/assets/gao-27-107715.pdf
+  - What GAO Found Federal law permits individuals to use funds in their retirement accounts—via a withdrawal or loan—to recover from natural disasters in certain circumstances. GAO’s nongeneralizable survey of recordkeepers (companies that provide administrative services to employers that offer retirement plans to their staff) found limited implementation and use of these options as of September 30, 2025: Implementation in retirement plans. About 14 percent of plans represented in GAO’s survey,
 - **Small Business Contracting: Staff Levels in Selected Agency Advocacy Offices Decreased but Some Plan Hiring to Rebuild Capacity**
   - when: Fri, 18 Dec 2026 07:12:28 -0500
   - url: https://www.gao.gov/products/gao-27-108921
@@ -140,39 +160,19 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.gao.gov/products/gao-27-108626
   - pdf: https://www.gao.gov/assets/gao-27-108626.pdf
   - What GAO Found Grantee organizations and federal agencies GAO interviewed identified several strengths and weaknesses of Grants.gov. For example, users appreciated that the website provided a central location to find federal grants and offered helpful training materials. However, officials from most federal grantmaking agencies GAO interviewed reported that communication with the Department of Health and Human Services (HHS), which manages Grants.gov, regarding updates to the website had not be
-- **SBA Disaster Loans: Rule Change Was Associated with Higher Approval Rates and Fewer Applications**
-  - when: Fri, 18 Dec 2026 07:30:36 -0500
-  - url: https://www.gao.gov/products/gao-27-107916
-  - pdf: https://www.gao.gov/assets/gao-27-107916.pdf
-  - What GAO Found The Small Business Administration’s (SBA) Disaster Loan Program provides low-interest loans to businesses, nonprofits, homeowners, and renters to help repair, rebuild, and recover from physical and economic losses after a declared disaster. Before March 2024, certain disaster survivors had to first apply for an SBA loan—and be denied or approved for only partial funding—before receiving some types of disaster assistance from the Federal Emergency Management Agency (FEMA). FEMA pu
+- **Intercity Passenger Rail: Some Lessons from the Northeast Corridor Commission Are Applicable to the Midwest**
+  - when: Fri, 18 Dec 2026 07:07:09 -0500
+  - url: https://www.gao.gov/products/gao-27-109006
+  - pdf: https://www.gao.gov/assets/gao-27-109006.pdf
+  - What GAO Found Passenger rail service provides important mobility and economic benefits across the nation, including in the Midwest and on the Northeast Corridor between Washington, D.C. and Boston. Passenger rail service in the Midwest differs from that on the Northeast Corridor in terms of rail ownership and route structure. For example, private freight railroads own most of the Midwest rail infrastructure such as tracks and signals, while rail infrastructure in the Northeast Corridor is gene
 - **Generic Drugs: Considerations as HHS Takes Actions to Support Domestic Manufacturing**
   - when: Fri, 18 Dec 2026 08:43:17 -0500
   - url: https://www.gao.gov/products/gao-27-108791
   - pdf: https://www.gao.gov/assets/gao-27-108791.pdf
   - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
-- **Retirement Plans: Few Participants Have Used Funds for Disaster Recovery**
-  - when: Fri, 18 Dec 2026 07:09:50 -0500
-  - url: https://www.gao.gov/products/gao-27-107715
-  - pdf: https://www.gao.gov/assets/gao-27-107715.pdf
-  - What GAO Found Federal law permits individuals to use funds in their retirement accounts—via a withdrawal or loan—to recover from natural disasters in certain circumstances. GAO’s nongeneralizable survey of recordkeepers (companies that provide administrative services to employers that offer retirement plans to their staff) found limited implementation and use of these options as of September 30, 2025: Implementation in retirement plans. About 14 percent of plans represented in GAO’s survey,
-- **Tribal Issues: HUD Should Address Challenges with Using Homelessness Assistance**
-  - when: Fri, 18 Dec 2026 07:22:27 -0500
-  - url: https://www.gao.gov/products/gao-27-108024
-  - pdf: https://www.gao.gov/assets/gao-27-108024.pdf
-  - What GAO Found About 3 percent of the people experiencing homelessness in shelters or on the street on a single night in 2025 identified as American Indian or Alaska Native, according to Department of Housing and Urban Development (HUD) estimates. In addition, prior HUD and GAO research, along with the 19 Tribes and tribal organizations GAO contacted, identified widespread doubling up (or temporarily staying with others) in tribal communities. These Tribes and tribal organizations described usi
-- **Defense Health Care: DOD Can Strengthen Tools to Support Civilian Personnel Hiring and Retention**
-  - when: Thu, 17 Dec 2026 07:21:31 -0500
-  - url: https://www.gao.gov/products/gao-27-108107
-  - pdf: https://www.gao.gov/assets/gao-27-108107.pdf
-  - What GAO Found The Department of Defense (DOD) can use a variety of hiring authorities and incentives—both DOD-specific and government-wide—to recruit and retain civilian health care personnel. From fiscal year 2023 through fiscal year 2025, DOD medical facilities used the government-wide and DOD-specific direct-hire authorities to hire civilian personnel for more than 85 percent of hiring actions (see figure). DOD also increased its use of monetary and nonmonetary incentives during that period
-- **Military Officer Performance: Actions Needed to Strengthen Reserve and Guard Evaluation Processes**
-  - when: Thu, 17 Dec 2026 07:31:52 -0500
-  - url: https://www.gao.gov/products/gao-27-108424
-  - pdf: https://www.gao.gov/assets/gao-27-108424.pdf
-  - What GAO Found The military services have developed and implemented service-specific systems and processes for evaluating and documenting officer performance. These systems and processes are similar for active and reserve component officer performance evaluations, with minor variations in the timing of the ratings across services and among components. Military service guidance indicates that an officer evaluation should be an accurate and timely summary of performance. However, GAO’s analysis
 
 ## doj-oig
-0 new of 10 since 2026-12-21.
+0 new of 10 since 2026-12-22.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,169 +216,169 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-21.
+2 new of 20 since 2026-12-22.
 
-- **H. Rept. 119-902 — U.S. VETS OF THE FAS ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt902
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt902/pdf/CRPT-119hrpt902.pdf
-  - Committee on Veterans&apos; Affairs
-- **S. Rept. 119-179 — CHILDREN&apos;S HEALTH, ADVANCEMENT, TRUST, BOUNDARIES, AND OVERSIGHT IN TECHNOLOGY ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt179
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt179/pdf/CRPT-119srpt179.pdf
+- NEW · **S. Rept. 119-163 — INSTITUTE FOR TELECOMMUNICATION SCIENCES CODIFICATION ACT**
+  - when: 2026-11-16
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt163
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt163/pdf/CRPT-119srpt163.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-178 — YOUTH AI PRIVACY ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt178
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt178/pdf/CRPT-119srpt178.pdf
+- NEW · **S. Rept. 119-156 — NASA TRANSITION AUTHORIZATION ACT OF 2026**
+  - when: 2026-11-09
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt156
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt156/pdf/CRPT-119srpt156.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-180 — RUNWAY SURFACE AWARENESS AND FOCUSED, EFFECTIVE TRAINING AND TECHNOLOGY ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt180
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt180/pdf/CRPT-119srpt180.pdf
+- **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
+  - when: 2026-11-20
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt167
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt167/pdf/CRPT-119srpt167.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-176 — KIDS ONLINE SAFETY ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt176
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt176/pdf/CRPT-119srpt176.pdf
+- **H. Rept. 119-886 — INTELLIGENCE AUTHORIZATION ACT FOR FISCAL YEAR 2027**
+  - when: 2026-11-18
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt886
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt886/pdf/CRPT-119hrpt886.pdf
+  - House Permanent Select Committee on Intelligence
+- **H. Rept. 119-882 — PREVENTIVE HEALTH SAVINGS ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt882
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt882/pdf/CRPT-119hrpt882.pdf
+  - Committee on the Budget
+- **S. Rept. 119-164 — STOP THE SCROLL ACT OF 2026**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt164
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt164/pdf/CRPT-119srpt164.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-177 — AIR TRAFFIC SITUATIONAL AWARENESS ENHANCEMENT ACT**
-  - when: 2026-12-03
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt177
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt177/pdf/CRPT-119srpt177.pdf
+- **H. Rept. 119-883 — STOP DC CAPITAL AUTHORITARIAN MOTORVEHICLE ENFORCEMENT AND RESTORATION OF AUTONOMY ACT**
+  - when: 2026-11-17
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt883
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt883/pdf/CRPT-119hrpt883.pdf
+  - Committee on Oversight and Government Reform
+- **S. Rept. 119-162 — NATIONAL QUANTUM INITIATIVE REAUTHORIZATION ACT OF 2026**
+  - when: 2026-11-16
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt162
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt162/pdf/CRPT-119srpt162.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-173 — AN ACT TO AUTHORIZE, RATIFY, AND CONFIRM THE AGREEMENT OF SETTLEMENT AND COMPROMISE TO RESOVLE THE AKWESASNE MOHAWK LAND CLAIM IN THE STATE OF NEW YORK**
-  - when: 2026-12-02
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt173
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt173/pdf/CRPT-119srpt173.pdf
-  - Committee on Indian Affairs
-- **S. Rept. 119-172 — EASTERN BAND OF CHEROKEE HISTORIC LANDS REACQUISITION ACT**
-  - when: 2026-12-02
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt172
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt172/pdf/CRPT-119srpt172.pdf
-  - Committee on Indian Affairs
-- **S. Rept. 119-175 — AN ACT TO TAKE CERTAIN LAND IN THE STATE OF CALIFORNIA INTO TRUST FOR THE BENEFIT OF THE PECHANGA BAND OF INDIANS**
-  - when: 2026-12-02
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt175
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt175/pdf/CRPT-119srpt175.pdf
-  - Committee on Indian Affairs
-- **S. Rept. 119-174 — AN ACT TO AMEND THE CATAWBA INDIAN TRIBE OF SOUTH CAROLINA LAND CLAIMS SETTLEMENT ACT OF 1993**
-  - when: 2026-12-02
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt174
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt174/pdf/CRPT-119srpt174.pdf
-  - Committee on Indian Affairs
-- **S. Rept. 119-171 — VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT**
-  - when: 2026-12-01
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt171
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt171/pdf/CRPT-119srpt171.pdf
+- **S. Rept. 119-160 — SUPERSONIC AVIATION MODERNIZATION ACT**
+  - when: 2026-11-10
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt160
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt160/pdf/CRPT-119srpt160.pdf
   - Committee on Commerce, Science, and Transportation
-- **S. Rept. 119-168 — SATELLITE AND TELECOMMUNICATIONS STREAMLINING ACT**
-  - when: 2026-11-30
-  - url: https://www.govinfo.gov/app/details/CRPT-119srpt168
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt168/pdf/CRPT-119srpt168.pdf
+- **S. Rept. 119-159 — DISASTER COMMUNICATIONS COORDINATION AND PREPAREDNESS ACT**
+  - when: 2026-11-09
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt159
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt159/pdf/CRPT-119srpt159.pdf
   - Committee on Commerce, Science, and Transportation
+- **H. Rept. 119-870 — LESS BUREAUCRACY, BETTER FOREIGN MEDICAL ACCREDITATION ACT**
+  - when: 2026-11-05
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt870
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/pdf/CRPT-119hrpt870.pdf
+  - Committee on Education and Workforce
+- **H. Rept. 119-876 — NRC STAFF PAY ALIGNMENT ACT**
+  - when: 2026-11-05
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt876
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt876/pdf/CRPT-119hrpt876.pdf
+  - Committee on Energy and Commerce
 
 ## courtlistener
-20 new of 20 since 2026-12-21.
+20 new of 20 since 2026-12-22.
 
-- NEW · **Uyte v. Mammoth Hockey**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452406/uyte-v-mammoth-hockey/
-  - Appellate Case: 25-4166 Document: 35 Date Filed: 12/21/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 21, 2026 Original document
-- NEW · **Penny Baker v. Madison Cnty. Fiscal Ct.**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452576/penny-baker-v-madison-cnty-fiscal-ct/
-  - RECOMMENDED FOR PUBLICATION Pursuant to Sixth Circuit I.O.P. 32.1(b) File Name: 26a0329p.06 UNITED STATES COURT OF APPEALS FOR THE SIXTH CIRCUIT ┐ PENNY BAKER, Administratrix of the Estate of │ Brandon Baker, Original document
-- NEW · **Clarus Corp. v. HAP Trading, LLC**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452285/clarus-corp-v-hap-trading-llc/
-  - 25-826 Clarus Corp. v. HAP Trading, LLC United States Court of Appeals For the Second Circuit August Term 2025 Argued: February 12, 2026 Decided: December 21, 2026 No. 25-826 CLARUS CORPORATION, Plaintiff-Appellant Original document
-- NEW · **Nabatmama v. Ross Morgan and Company, Inc.**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452358/nabatmama-v-ross-morgan-and-company-inc/
-  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT JEFFREY NABATMAMA, No. 25-2755 D.C. No. Plaintiff - Appellant, 2:24-cv-09509- MCS-E v. ROSS MORGAN &amp; COMPANY, OPINION INC., Defendant - Appellee, DOES, 1-10, Defendant Original document
-- NEW · **Kelsi Wasson v. Frank Bisignano**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452352/kelsi-wasson-v-frank-bisignano/
-  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 26-1045 KELSI R. WASSON, Plaintiﬀ-Appellant, v. FRANK BISIGNANO, Commissioner of Social Security, Defendant-Appellee. ____________________ Appeal from the United States District Court for the Original document
-- NEW · **United States v. Gonzalez-Rivera**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452570/united-states-v-gonzalez-rivera/
-  - United States Court of Appeals For the First Circuit No. 24-1121 UNITED STATES, Appellee, v. ALVIN GONZÁLEZ-RIVERA, Defendant, Appellant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF PUERTO RICO [Hon. Raúl M. Arias-Marxuach, U.S. District Judge] Original document
-- NEW · **Cemco, LLC v. Kpsi Innovations Inc.**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452319/cemco-llc-v-kpsi-innovations-inc/
-  - Case: 25-1623 Document: 70 Page: 1 Filed: 12/21/2026 United States Court of Appeals for the Federal Circuit ______________________ CEMCO, LLC, Plaintiff-Appellee v. KPSI INNOVATIONS INC., Defendant SERINA KLEIN, KEVIN KLEIN, JAMES A. KLEIN, Defendants-Appellants ______________________ 2025-1623 Original document
-- NEW · **National Tps Alliance v. Mullin**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452400/national-tps-alliance-v-mullin/
-  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT NATIONAL TPS ALLIANCE; No. 25-5724 MARIELA GONZALEZ; FREDDY D.C. No. ARAPE RIVAS; M.H.; CECILIA 3:25-cv-01766- GONZALEZ HERRERA; ALBA EMC PURICA HERNANDEZ; E. R.; HENDRINA VIVAS CASTILLO; VILES DORSAINVIL; A.C.A.; SHERIKA BLANC, Original document
-- NEW · **United States v. Scott Delaet**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452355/united-states-v-scott-delaet/
-  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-2403 ___________________________ United States of America, lllllllllllllllllllllPlaintiff - Appellee, v. Scott Delaet, lllllllllllllllllllllDefendant - Appellant Original document
-- NEW · **Turkey Merck v. JD E-Commerce America Limited**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452350/turkey-merck-v-jd-e-commerce-america-limited/
-  - 25-1109-cv (L) Turkey Merck et al. v. JD E-Commerce America Limited et al. UNITED STATES COURT OF APPEALS FOR THE SECOND CIRCUIT August Term, 2025 (Argued: April 14, 2026 Decided: December 21, 2026) Docket Nos. 25-1109-cv (L), 25-1111 (Con), 25-1115 (Con), 25-1117 (Con) TURKEY MERCK LTD., COLLIS ECOMMERCE LTD., CINDY D. CHINN, DBA THE SAW LADY, OMNIA STUDIOS Original document
-- NEW · **Erwine v. Westbrook**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452401/erwine-v-westbrook/
-  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT MICHAEL ERWINE, No. 25-3136 D.C. No. Plaintiff - Appellant, 3:24-cv-00045- MMD-CSD v. ZACHARY WESTBROOK; JOHN ORDER AND LEONARD; MICHEL HALL; AMENDED GENE M. BURKE, OPINION Original document
-- NEW · **Rogers v. Executive Office for United States Attorneys**
-  - when: 2026-12-21T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11452510/rogers-v-executive-office-for-united-states-attorneys/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA KEITH ROGERS, Plaintiff, v. Case No. 25-cv-2866 (CRC) EXECUTIVE OFFICE FOR UNITED STATES ATTORNEYS. Defendant. OPINION In June 2025, the Executive Office for United States Attorneys (“EOUSA”) received a Freedom of Information Act Original document
+- NEW · **United States v. Donald**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452781/united-states-v-donald/
+  - Original document
+- NEW · **In Re Subpoena to Jack Smith**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452967/in-re-subpoena-to-jack-smith/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA IN RE SUBPOENA TO JACK SMITH BRITISH BROADCASTING CORP., Petitioner, v. Misc. Action No. 26-188 (JEB) UNITED STATES DEPARTMENT OF JUSTICE – CIVIL DIVISION, FEDERAL PROGRAMS BRANCH, Respondent. MEMORANDUM OPINION This action concerns a third-party subpoena issued by the Original document
+- NEW · **Doe v. McHenry**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11453216/doe-v-mchenry/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA JANE DOE, et al., Plaintiffs, Case No. 1:25-cv-286-RCL v. Case No. 1:25-cv-401-RCL (consolidated) Case No. 1:25-cv-653-RCL (consolidated) TODD BLANCHE, in his official capacity as Acting Attorney General of the United States, et al., Defendants. MEMORANDUM OPINION In these consolidated cases, Plaintiffs challenge the Bureau of Prisons’ implementation of the President’s Executive Order 14168 directing the Attorney General to ensure that Or
+- NEW · **United States v. J.S., a juvenile male**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11453253/united-states-v-js-a-juvenile-male/
+  - United States Court of Appeals For the First Circuit No. 25-2090 UNITED STATES, Appellee, v. J.S., a juvenile male, Defendant, Appellant. APPEAL FROM THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF MAINE [Hon. John A. Woodcock, Jr., U.S. District Judge] Before Original document
+- NEW · **United States v. Ronald Carstarphen**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452956/united-states-v-ronald-carstarphen/
+  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 25-3375 United States of America v. Ronald Carstarphen, Appellant _____________________________ On Appeal from the U.S. District Court, D.N.J. Chief Judge Renée M. Bumb, No. 1:21-cr-00355-001 Before: KRAUSE, PORTER, AND AMBRO, Circuit Judges Submitted: Sept. 25, 2026; Filed: Original document
+- NEW · **Larry McDonald v. DC**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452867/larry-mcdonald-v-dc/
+  - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT Argued September 23, 2026 Decided December 22, 2026 No. 25-7135 LARRY MCDONALD, ET AL., APPELLEES v. DISTRICT OF COLUMBIA, A MUNICIPAL CORPORATION, APPELLANT Appeal from the United States District Court for the District of Columbia (No. 1:10-cv-02250) Original document
+- NEW · **The Green Pet Shop Enterprises, LLC v. Comfort Revolution**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452793/the-green-pet-shop-enterprises-llc-v-comfort-revolution/
+  - Case: 25-1780 Document: 45 Page: 1 Filed: 12/22/2026 United States Court of Appeals for the Federal Circuit ______________________ THE GREEN PET SHOP ENTERPRISES, LLC, Plaintiff-Appellant v. COMFORT REVOLUTION, Defendant-Appellee ______________________ 2025-1780 ______________________ Appeal from the United Original document
+- NEW · **Trilleras Gomez v. Mullin**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452869/trilleras-gomez-v-mullin/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ANGELICA PAOLA TRILLERAS GOMEZ et al., Case No. 26-cv-2364 (JMC) Plaintiffs, v. MARKWAYNE MULLIN et al., Defendants. MEMORANDUM OPINION AND ORDER Plaintiffs—Angelica Paola Trilleras Gomez and Original document
+- NEW · **Georgia Appellate Practice and Educational Resource Center v. Drug Enforcement Administration**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11453256/georgia-appellate-practice-and-educational-resource-center-v-drug/
+  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ____________________________________ ) GEORGIA APPELLATE PRACTICE ) AND EDUCATIONAL RESOURCE ) CENTER, ) ) Plaintiff, ) ) v. ) Civil Action No. 25-580 (RBW) Original document
+- NEW · **Gracia Gracia v. FOMB**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11453255/gracia-gracia-v-fomb/
+  - United States Court of Appeals For the First Circuit No. 25-1155 IN RE: THE FINANCIAL OVERSIGHT AND MANAGEMENT BOARD FOR PUERTO RICO, as representative for the Commonwealth of Puerto Rico; THE FINANCIAL OVERSIGHT AND MANAGEMENT BOARD FOR PUERTO RICO, as representative for the Employees Retirement System of the Government of the Commonwealth of Puerto Rico; THE FINANCIAL OVERSIGHT AND MANAGEMENT BOARD FOR PUERTO RICO, as representative for the Puerto Original document
+- NEW · **Mark Edwards v. PRC**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452866/mark-edwards-v-prc/
+  - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT Argued October 19, 2026 Decided December 22, 2026 No. 24-1370 MARK ALLAN EDWARDS, PETITIONER v. POSTAL REGULATORY COMMISSION, RESPONDENT UNITED STATES POSTAL SERVICE, INTERVENOR On Petition for Review of Orders of Original document
+- NEW · **United States v. Kendall White Tail**
+  - when: 2026-12-22T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11452859/united-states-v-kendall-white-tail/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-2694 ___________________________ United States of America Plaintiff - Appellee v. Kendall Lee White Tail Original document
 
 ## fda-enforcement
-21 new of 22 since 2026-12-21.
+0 new of 22 since 2026-12-22.
 
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0225-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0213-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0213-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0213-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0216-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0216-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0216-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0218-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0218-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0218-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0208-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0208-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0208-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] Granules Pharmaceuticals Inc. — D-0202-2027**
+- **[DRUG Class II] Granules Pharmaceuticals Inc. — D-0202-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0202-2027"
   - CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit. | Quantity: 21,744 bottles | Distribution: Nationwide within the U.S.A.
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0221-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0221-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0221-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DRUG Class II] EPM Packaging, Inc. — D-0207-2027**
+- **[DRUG Class II] EPM Packaging, Inc. — D-0207-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/drug/enforcement.json?search=recall_number:"D-0207-2027"
   - CGMP Deviations | Distribution: US Nationwide
-- NEW · **[DEVICE Class II] Integra LifeSciences Corp. (NeuroSciences) — Z-0635-2027**
+- **[DEVICE Class II] Integra LifeSciences Corp. (NeuroSciences) — Z-0635-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0635-2027"
   - The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO 11737-3. The possible harms can include mild transient localized inflammation and transient low-grade fever. | Quantity: 96 | Distribution: US Nationwide distribution including in the states of California, Colorado, Florida, Georgia, Illinois, Indiana, Kentucky, Maryland, Massachusetts, Missouri, Nevada, New Jersey, New York, Ohio, Pennsylvania, Tennessee, Texas, Utah, Virginia, Washington, Wisconsin.
-- NEW · **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0642-2027**
+- **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0642-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0642-2027"
   - Plastic particulates may be present in bone putty. | Quantity: 153 units | Distribution: US: CA, FL, IN, MI, NY, OH, TN, TX OUS: Canada, South Africa, Spain
-- NEW · **[DEVICE Class II] PHILIPS MEDICAL SYSTEMS NEDERLAND B.V. — Z-0596-2027**
+- **[DEVICE Class II] PHILIPS MEDICAL SYSTEMS NEDERLAND B.V. — Z-0596-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0596-2027"
   - Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90, Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura systems where there is a possibility of temporary unintended radiation exposure. | Distribution: U.S.
-- NEW · **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0641-2027**
+- **[DEVICE Class II] IsoTis OrthoBiologics, Inc. — Z-0641-2027**
   - when: 2026-12-16
   - url: https://api.fda.gov/device/enforcement.json?search=recall_number:"Z-0641-2027"
   - Plastic particulates may be present in bone putty. | Quantity: 246 units | Distribution: US: CA, FL, IN, MI, NY, OH, TN, TX OUS: Canada, South Africa, Spain

@@ -79,3 +79,12 @@
 - Locator: “Manpower and Agreements” section.
 - Excerpt: The Directorate says its Manpower and Agreements function negotiates, develops, and concludes agreements involving reimbursable relationships and conducts regular reviews of existing agreements, updating or terminating them as necessary.
 - Boundary: The page describes organizational responsibility, not the underlying Fort Leonard Wood IGSA files, actual costs, realized savings, or statutory recapture.
+
+## E11 — IMCOM FY2025 Playbook IGSA snapshot
+
+- URL: https://home.army.mil/imcom/6117/4801/3150/IMCOM_HQ_PCA_Playbook_Final_May_2.pdf
+- Retrieved: 2026-12-23
+- Hash: `f01b038ff9e1502bc5588f9a4814045443405dd2d10774799ef4c8d1bf0e4a23`
+- Locator: “Intergovernmental Support Agreements,” printed page 13.
+- Excerpt: Since 2018, 182 IGSAs approved and 168 executed. In FY24, three renewals and 41 new agreements, with annual cost savings of over $111 million. Anticipated total cost savings of close to $200 million by the end of 2026.
+- Boundary: Command-wide claims, not a Fort Leonard Wood approval, payment, or certification record.

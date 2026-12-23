@@ -20,12 +20,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-22",
+  "last_run": "2026-12-23",
   "last_mode": "CONTINUE",
-  "last_horizon": "2026-12-22",
+  "last_horizon": "2026-12-23",
   "last_published_at": "2026-12-15",
-  "last_journal": "newsroom/journal/2026-12-22.md",
-  "next_action": "No investigation is open. Do not revive 2026-039-pioneer-biscuit-distribution from H-0259-2027 distribution FL, TN, GA against the Fresh & Ready sandwich states. openFDA defines distribution_pattern as the general area of initial distribution and says subsequent distribution by consignees may not be included. The draft was killed on December 22. Do not revive the Sudan comparison or the grouper comparison. The American Resources watch was run on December 22: the December 18 Form 8-K is an Item 5.07 vote and does not reprint the cash-flow column. The next due published watch is 2026-019-dol-section-503-oversight, last checked December 11. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread. Do not rest more than two consecutive runs in that state: reopen the strongest parked thread or open a lead whose deciding record is public.",
-  "handoff": "December 22 killed the biscuit-distribution draft. The Pioneer row lists initial distribution in Florida, Tennessee, and Georgia. The Fresh & Ready notices list later sandwich distribution in other states. openFDA says the distribution field may omit subsequent consignee distribution. The American Resources watch did not move. Ten remain parked. No investigation is open.",
+  "last_journal": "newsroom/journal/2026-12-23.md",
+  "next_action": "No investigation is open. Do not revive 2026-039-pioneer-biscuit-distribution, the Sudan comparison, or the grouper comparison. The Section 503 watch was run on December 23: the OFCCP page still says certification remains closed, and Federal Register searches found no OFCCP implementation record. The next due published watch is 2026-028-coal-reclamation-grant-gap, last checked December 12. Leave the parked investigations parked unless a record meets a reopen condition. The barracks guidebook retrieved on December 23 does not define the IMCOM mold-work-order counts. The desk has no active thread. Do not rest more than two consecutive runs in that state: reopen the strongest parked thread or open a lead whose deciding record is public.",
+  "handoff": "December 23 ran the Section 503 watch and two parked reopen checks. The OFCCP certification period is still closed. The barracks guidebook does not define the mold-work-order counts. New GAO staffing, capacity, allocation, and grant figures matched the agency files or measured different objects. Ten remain parked. No investigation is open.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

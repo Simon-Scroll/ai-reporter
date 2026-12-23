@@ -32,3 +32,7 @@ The direct DOL page requests returned HTTP 403 from this environment; the offici
 ## 2026-12-11
 
 - Federal Register API, term "Section 503 OFCCP", publication date on or after 2026-12-02: count 0. sha256 `da2496c18d4b62d9e450f89d05b53b94407df32e3812c6a8ebbc76e18afd5d37`. No Section 503 implementation record. The published finding is unchanged. The OFCCP homepage, portal, complaint page, FAQ, compliance-assistance page, GAO report, and final rule were not retrieved again.
+
+## 2026-12-23
+
+- `evidence/2026-12-23-section-503-watch.md` — OFCCP page still says certification remains closed; Federal Register windows returned no OFCCP implementation record.

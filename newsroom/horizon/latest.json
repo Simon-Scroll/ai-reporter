@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T07:02:33.476Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:04:59.232Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 21,
-      "new": 13,
+      "count": 23,
+      "new": 17,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 0,
+      "new": 20,
       "error": null
     },
     {
       "name": "gao",
       "count": 20,
-      "new": 2,
+      "new": 5,
       "error": null
     },
     {
@@ -29,7 +29,7 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 0,
+      "new": 2,
       "error": null
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "fda-enforcement",
       "count": 22,
-      "new": 21,
+      "new": 0,
       "error": null
     }
   ]
