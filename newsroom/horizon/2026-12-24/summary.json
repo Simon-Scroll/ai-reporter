@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T07:05:07.191Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:03:55.052Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 23,
-      "new": 16,
+      "count": 25,
+      "new": 14,
       "error": null
     },
     {
@@ -17,13 +17,13 @@
     {
       "name": "gao",
       "count": 20,
-      "new": 7,
+      "new": 0,
       "error": null
     },
     {
       "name": "doj-oig",
       "count": 10,
-      "new": 2,
+      "new": 0,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 16,
+      "new": 20,
       "error": null
     },
     {

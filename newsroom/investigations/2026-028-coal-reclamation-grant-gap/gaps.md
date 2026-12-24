@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-24 watch
+
+**Remain published. No series part.** The grants-page HTML hash changed, and the 2026 Title V link did not. It is still `/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf`. No FY2027 Title V table is linked. A Federal Register search for OSMRE published on or after December 12, 2026 returned count 0. The six distribution tables were not re-fetched.
+
 ## 2026-12-12 watch
 
 **Remain published. No series part.** The grants-page HTML hash changed, and the 2026 Title V link did not. It is still `/sites/default/files/inline-files/FY-2026-Regulatory-Distribution-Table.pdf`. No FY2027 Title V table is linked. A Federal Register search for OSMRE published on or after December 3, 2026 returned count 0. The six distribution tables were not re-fetched.

@@ -1,0 +1,56 @@
+date: 2026-12-24
+mode: PUBLISH
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, ten parked, coal-grant watch due; 2026-008 status.yml quoted so the board could parse
+ingest:
+  ran: true
+  result: December 24 horizon created; 14 new SEC items, 20 new Federal Register items, 20 new opinions; GAO, DOJ OIG, committee reports, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-24/
+thread_decisions:
+  - id: 2026-028-coal-reclamation-grant-gap
+    decision: remain_published
+    reason: FY2026 Title V link unchanged; no FY2027 table; OSMRE Federal Register search count 0
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: CRS RL32418 HTML hash unchanged and still dated January 26, 2026
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+  - id: 2026-040-peptide-503a-enforcement
+    decision: publish
+    reason: interim and final HHS non-enforcement sentences name different compounders; final policy and notice do not flag the change
+investigations:
+  - 2026-028-coal-reclamation-grant-gap
+  - 2026-005-navy-submarine-maintenance
+  - 2026-040-peptide-503a-enforcement
+research:
+  primary_documents:
+    - https://www.osmre.gov/resources/grants-resources
+    - https://www.congress.gov/crs_external_products/RL/HTML/RL32418.html
+    - https://www.hhs.gov/sites/default/files/hhs-enforcement-discretion-policy-regarding-503a-compounding-pharmacies-peptide-drug-substances.pdf
+    - https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy.pdf
+    - https://www.hhs.gov/sites/default/files/hhs-503a-peptide-enforcement-discretion-policy-appendix-b.pdf
+    - https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26219.pdf
+    - https://www.fda.gov/media/174456/download
+    - https://www.fda.gov/media/94155/download
+  result: published the interim-versus-final peptide sentence comparison after two killed broader drafts
+publication:
+  published: true
+  files:
+    - newsroom/published/hhs-peptide-compounders.md
+  reason: measured change between successive HHS policy versions; cadence met
+validation:
+  run: true
+  result: published file validated; npm run validate:all passed on 15 published articles
+journal:
+  - newsroom/journal/2026-12-24.md
+desk_notes:
+  - newsroom/desk/2026-12-24-r1.md
+no_binaries_committed: true

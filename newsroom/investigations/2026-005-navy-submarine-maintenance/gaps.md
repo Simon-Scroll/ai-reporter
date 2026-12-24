@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-24 reopen check
+
+**Remain parked.** The CRS HTML edition of RL32418, sha256 `944e3b626f20d746ea3e8de2bd26f472713ef5b742b2fb69f44fa1dbd0cc88fc`, is unchanged from December 20 and is still dated January 26, 2026. It does not supply a dated SSN maintenance-or-awaiting-maintenance count after FY2024. The same-object test still fails.
+
 ## 2026-12-22 horizon check
 
 **Remain parked.** GAO-27-109418, retrieved from `https://www.gao.gov/assets/gao-27-109418.pdf`, sha256 `13474f7971b747cd3dc025781814ba0a81a2789262c1d64218e2a9002222b1ac`, is a construction summary. It does not supply a dated SSN maintenance-or-awaiting-maintenance count or a stable denominator. The December 20 CRS retrieval was not repeated. The same-object test still fails.

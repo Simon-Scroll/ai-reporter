@@ -1,0 +1,56 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The HHS interim policy says that, under the listed circumstances, HHS does not intend to take action against a State-licensed pharmacy, Federal facility, or licensed physician compounding a drug product using a peptide bulk drug substance in Appendix A."
+    status: supported
+    evidence: [E8]
+  - id: C2
+    type: fact
+    text: "Appendix A of the interim policy lists BPC-157, Epitalon, KPV, MOTS-c, Semax, and TB-500."
+    status: supported
+    evidence: [E8]
+  - id: C3
+    type: fact
+    text: "The final policy announced December 23, 2026 says that, under the listed circumstances, HHS does not intend to take action against a State-licensed pharmacy compounding a drug product using a peptide bulk drug substance in Appendix A. That sentence does not name a Federal facility or a licensed physician. The final policy title adds the words by Pharmacies."
+    status: supported
+    evidence: [E1, E7]
+  - id: C4
+    type: fact
+    text: "Appendix A of the final policy lists BPC-157 acetate, epitalon acetate, KPV acetate, MOTS-c acetate, Semax (free base), and TB-500 acetate."
+    status: supported
+    evidence: [E1]
+  - id: C5
+    type: fact
+    text: "The final policy retrieved on December 24, 2026 does not contain the word interim and does not say the interim policy is withdrawn. The Federal Register notice calls the earlier document the original interim enforcement discretion and says to use the final PDF URL to find the most current version of the policy."
+    status: supported
+    evidence: [E1, E7]
+  - id: C6
+    type: fact
+    text: "The interim policy lists 10 numbered circumstances. The final policy lists 11. The interim policy already required compounders to report products compounded. The final policy moves that duty into its own condition and adds a twice-yearly schedule, an electronic format, and more data fields."
+    status: supported
+    evidence: [E8, E1]
+  - id: C7
+    type: fact
+    text: "The interim Appendix B already limits BPC-157 discretion to the acetate form for specified routes. Semax is identified as free base in the interim Appendix B and in the final policy. The Appendix A name change from BPC-157 to BPC-157 acetate is not, by itself, a new salt-form limit."
+    status: supported
+    evidence: [E8, E1]
+  - id: C8
+    type: fact
+    text: "On December 24, 2026, the interim PDFs and the final PDF were retrievable at their HHS.gov URLs."
+    status: supported
+    evidence: [E8, E1]
+  - id: C9
+    type: fact
+    text: "Both the interim and final policies say the non-enforcement lasts until a peptide bulk drug substance is addressed in a final rule as being included or not included on the 503A bulks list. Both also say HHS may revisit the policy in whole or in part. The final policy is not a final rule adding or excluding the peptides from the 503A bulks list."
+    status: supported
+    evidence: [E8, E1]
+  - id: C10
+    type: fact
+    text: "The first sentence of the interim Background describes section 503A as covering compounding by a licensed pharmacist in a State-licensed pharmacy or Federal facility, or by a licensed physician. The first sentence of the final Background describes section 503A as covering compounding by a licensed pharmacist in a State-licensed pharmacy. The next paragraph of the final Background still says a licensed pharmacist or licensed physician compounds the drug product."
+    status: supported
+    evidence: [E8, E1]
+  - id: C11
+    type: fact
+    text: "Neither the final policy nor the December 23 Federal Register notice states that federal facilities or licensed physicians were named in the interim non-enforcement sentence and omitted from the final one."
+    status: supported
+    evidence: [E1, E7]

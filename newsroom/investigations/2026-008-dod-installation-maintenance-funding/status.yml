@@ -3,7 +3,7 @@ opened: 2026-09-03
 updated: 2026-12-23
 status: parked
 mode: PARK
-next_action: Reopen only when a public IMCOM source definition, FSRM funding crosswalk, or other dated Army execution record reconciles the Playbook's 25,000 submitted, 20,000 completed, and 1,000 open mold work orders. Do not repeat the FY2025 Playbook. Do not repeat the 2026-12-23 guidebook retrieval: both the IMCOM and Devens copies hashed to e727ab315493f27e563d57eca45f948543f67b77910ce46682a89efd0445937f and describe mold work-order procedure without defining those three counts.
+next_action: "Reopen only when a public IMCOM source definition, FSRM funding crosswalk, or other dated Army execution record reconciles the Playbook's 25,000 submitted, 20,000 completed, and 1,000 open mold work orders. Do not repeat the FY2025 Playbook. Do not repeat the 2026-12-23 guidebook retrieval: both the IMCOM and Devens copies hashed to e727ab315493f27e563d57eca45f948543f67b77910ce46682a89efd0445937f and describe mold work-order procedure without defining those three counts."
 hypothesis: "DOD's 90-percent installation-maintenance funding goal may not be a reliable proxy for reducing the facilities backlog because service budget requests, funded requirements, and executed work may measure different populations or time periods."
 series: null
 part: null

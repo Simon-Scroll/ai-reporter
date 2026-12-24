@@ -20,12 +20,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-23",
-  "last_mode": "CONTINUE",
-  "last_horizon": "2026-12-23",
-  "last_published_at": "2026-12-15",
-  "last_journal": "newsroom/journal/2026-12-23.md",
-  "next_action": "No investigation is open. Do not revive 2026-039-pioneer-biscuit-distribution, the Sudan comparison, or the grouper comparison. The Section 503 watch was run on December 23: the OFCCP page still says certification remains closed, and Federal Register searches found no OFCCP implementation record. The next due published watch is 2026-028-coal-reclamation-grant-gap, last checked December 12. Leave the parked investigations parked unless a record meets a reopen condition. The barracks guidebook retrieved on December 23 does not define the IMCOM mold-work-order counts. The desk has no active thread. Do not rest more than two consecutive runs in that state: reopen the strongest parked thread or open a lead whose deciding record is public.",
-  "handoff": "December 23 ran the Section 503 watch and two parked reopen checks. The OFCCP certification period is still closed. The barracks guidebook does not define the mold-work-order counts. New GAO staffing, capacity, allocation, and grant figures matched the agency files or measured different objects. Ten remain parked. No investigation is open.",
+  "last_run": "2026-12-24",
+  "last_mode": "PUBLISH",
+  "last_horizon": "2026-12-24",
+  "last_published_at": "2026-12-24",
+  "last_journal": "newsroom/journal/2026-12-24.md",
+  "next_action": "No investigation is open. Do not revive the killed FDA-versus-HHS peptide draft or the claim that a physician cannot tell which HHS text is current. The published piece is hhs-peptide-compounders. Watch for an HHS statement that explains why the final non-enforcement sentence dropped federal facilities and licensed physicians. The next due published watch is 2026-022-nnsa-workforce-capacity, last checked December 13. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread.",
+  "handoff": "December 24 published a comparison of the interim and final HHS peptide policies. The interim non-enforcement sentence named a pharmacy, a federal facility, or a licensed physician. The final sentence names only a pharmacy. The coal-grant watch did not move. The Navy CRS edition is unchanged. Ten remain parked. No investigation is open.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }
