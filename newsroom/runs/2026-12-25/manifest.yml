@@ -1,0 +1,48 @@
+date: 2026-12-25
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, ten parked, NNSA workforce watch due
+ingest:
+  ran: true
+  result: December 25 horizon created; 20 new Federal Register items, 1 new committee report, 6 new opinions; SEC, GAO, DOJ OIG, and FDA enforcement unchanged
+  horizon: newsroom/horizon/2026-12-25/
+thread_decisions:
+  - id: 2026-022-nnsa-workforce-capacity
+    decision: remain_published
+    reason: documents page and budget-proposal list unchanged; Federal Register search count 0
+  - id: 2026-027-sba-recovery-gap
+    decision: park
+    reason: FY2026 records reproduce agency recovery totals; program records still lack recovery-activities amounts
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-022-nnsa-workforce-capacity
+  - 2026-027-sba-recovery-gap
+research:
+  primary_documents:
+    - https://www.energy.gov/nnsa/nnsa-documents
+    - https://www.energy.gov/nnsa/recent-budget-proposals
+    - https://paymentaccuracy.gov/agency/SBA
+    - https://cdn.www.sba.gov/app/uploads/2026/11/14204316/SBA%20FY%202026%20Agency%20Financial%20Report.pdf
+    - https://paymentaccuracy.gov/assets/files/FY2026_Dataset.xlsx
+  result: NNSA watch unchanged; SBA recovery totals reproduce and still cannot be joined to program records
+publication:
+  published: false
+  files: []
+  reason: cadence closed until December 30; no same-object discrepancy
+validation:
+  run: true
+  result: npm run validate:all passed on 15 published articles
+journal:
+  - newsroom/journal/2026-12-25.md
+desk_notes:
+  - newsroom/desk/2026-12-25-r1.md
+no_binaries_committed: true

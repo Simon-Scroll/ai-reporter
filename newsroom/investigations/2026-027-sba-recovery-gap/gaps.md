@@ -11,3 +11,9 @@
 ## Decision — 2026-11-12
 
 Parked after a same-day retrieval of six official SBA/OMB program records. The records add a documented scope boundary but do not provide a same-object program-level recovery comparison. Reopen only for a public recovery-activities breakdown or reconciliation; do not repeat these unchanged program pages.
+
+## Decision — 2026-12-25
+
+Reopened because PaymentAccuracy now publishes FY2026. The agency page, the FY2026 AFR, and the FY2025 and FY2026 datasets reproduce the recovery totals: FY2025 $616.18 million identified and $3.81 million recovered; FY2026 $15.37 million identified and $0.3 million recovered. The six current program pages and the program questionnaire still do not report program-level recovery-activities amounts. FY2025 program overpayment estimates sum to $4,792.686 million, and FY2026 program overpayment estimates sum to $206.09 million. Those PIIA estimates are a different object from recovery-activities amounts.
+
+Parked. Do not publish the agency's own recovery rate, the year-to-year drop in identified recoveries, or a comparison of recovery totals with overpayment estimates. Reopen only for a program-level recovery-activities table or reconciliation.

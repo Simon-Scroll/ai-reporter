@@ -1,114 +1,114 @@
-# Horizon brief — 2026-12-24
+# Horizon brief — 2026-12-25
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-14 new of 25 since 2026-12-23.
+0 new of 25 since 2026-12-24.
 
-- NEW · **8-K - IONIS PHARMACEUTICALS INC (0000874015) (Filer)**
+- **8-K - IONIS PHARMACEUTICALS INC (0000874015) (Filer)**
   - when: 2026-12-23T17:27:01-05:00
   - url: https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/0001140361-26-049478-index.htm
   - Filed: 2026-12-23 AccNo: 0001140361-26-049478 Size: 152 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Legacy Education Inc. (0001836754) (Filer)**
+- **8-K - Legacy Education Inc. (0001836754) (Filer)**
   - when: 2026-12-23T17:25:27-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/0001493152-26-058236-index.htm
   - Filed: 2026-12-23 AccNo: 0001493152-26-058236 Size: 11 MB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Kairos Pharma, LTD. (0001962011) (Filer)**
+- **8-K - Kairos Pharma, LTD. (0001962011) (Filer)**
   - when: 2026-12-23T17:25:14-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1962011/000149315226058235/0001493152-26-058235-index.htm
   - Filed: 2026-12-23 AccNo: 0001493152-26-058235 Size: 228 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - G-INFRA LP (0002060192) (Filer)**
+- **8-K - G-INFRA LP (0002060192) (Filer)**
   - when: 2026-12-23T17:24:46-05:00
   - url: https://www.sec.gov/Archives/edgar/data/2060192/000119312526508838/0001193125-26-508838-index.htm
   - Filed: 2026-12-23 AccNo: 0001193125-26-508838 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure
-- NEW · **8-K - G-Private Equity LP (0002060316) (Filer)**
+- **8-K - G-Private Equity LP (0002060316) (Filer)**
   - when: 2026-12-23T17:23:14-05:00
   - url: https://www.sec.gov/Archives/edgar/data/2060316/000119312526508834/0001193125-26-508834-index.htm
   - Filed: 2026-12-23 AccNo: 0001193125-26-508834 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure
-- NEW · **8-K - Commerce.com, Inc. (0001626450) (Filer)**
+- **8-K - Commerce.com, Inc. (0001626450) (Filer)**
   - when: 2026-12-23T17:22:51-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm
   - Filed: 2026-12-23 AccNo: 0001193125-26-508832 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - ALICO, INC. (0000003545) (Filer)**
+- **8-K - ALICO, INC. (0000003545) (Filer)**
   - when: 2026-12-23T17:21:13-05:00
   - url: https://www.sec.gov/Archives/edgar/data/3545/000119312526508828/0001193125-26-508828-index.htm
   - Filed: 2026-12-23 AccNo: 0001193125-26-508828 Size: 132 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
-- NEW · **8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)**
+- **8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)**
   - when: 2026-12-23T17:20:14-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm
   - Filed: 2026-12-23 AccNo: 0001213900-26-132617 Size: 323 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)**
+- **8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)**
   - when: 2026-12-23T17:20:14-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm
   - Filed: 2026-12-23 AccNo: 0001213900-26-132618 Size: 333 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - SUI Group Holdings Ltd. (0001425355) (Filer)**
+- **8-K - SUI Group Holdings Ltd. (0001425355) (Filer)**
   - when: 2026-12-23T17:18:34-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm
   - Filed: 2026-12-23 AccNo: 0001140361-26-049475 Size: 966 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 5.05: Amendments to the Registrant's Code of Ethics, or Waiver of a Provision of the Code of Ethics Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - DAILY JOURNAL CORP (0000783412) (Filer)**
+- **8-K - DAILY JOURNAL CORP (0000783412) (Filer)**
   - when: 2026-12-23T17:17:58-05:00
   - url: https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm
   - Filed: 2026-12-23 AccNo: 0001437749-26-040702 Size: 360 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - iSpecimen Inc. (0001558569) (Filer)**
+- **8-K - iSpecimen Inc. (0001558569) (Filer)**
   - when: 2026-12-23T17:16:51-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1558569/000121390026132611/0001213900-26-132611-index.htm
   - Filed: 2026-12-23 AccNo: 0001213900-26-132611 Size: 287 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-20 new of 20 since 2026-12-23.
+20 new of 20 since 2026-12-24.
 
-- NEW · **Presidential Declaration of a Major Disaster for Public Assistance Only for the State of Alabama**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26236/presidential-declaration-of-a-major-disaster-for-public-assistance-only-for-the-state-of-alabama
-  - Small Business Administration — Notice — This is notice of the Presidential declaration of a major disaster for Public Assistance Only for the state of ALABAMA (FEMA- 4963-DR), dated December 1, 2026. Incident: Hurricane Isaias.
-- NEW · **Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes
-  - Transportation Department, Federal Aviation Administration — Rule — The FAA is adopting a new airworthiness directive (AD) for all ATR--GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This AD was prompted by reports of uncommanded nose landing gear (NLG) retraction. This AD requires a leakage test of certain landing gear selector valves (LGSVs) and replacement, as applicable, and limits the installation of affected parts under certain conditions. The FAA is issuing this
-- NEW · **Airworthiness Directives; Bombardier, Inc. Airplanes**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes
-  - Transportation Department, Federal Aviation Administration — Rule — The FAA is adopting a new airworthiness directive (AD) for certain Bombardier, Inc., Model BD-700-2A12 airplanes. This AD was prompted by reports of fuel leakage near rib 6 during production pressure testing. An investigation found oversized holes in a certain outboard shear-tie. This AD requires an inspection of the fasteners and fastener holes at rib 6 for discrepancies and applicable on-condition actions. The FAA is issuing t
-- NEW · **Sunshine Act Meetings**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26228/sunshine-act-meetings
-  - National Council on Disability — Notice
-- NEW · **Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone National Ambient Air Quality Standards**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26227/reconsideration-of-reclassification-of-areas-in-illinois-indiana-michigan-and-wisconsin-to-serious
-  - Environmental Protection Agency — Proposed Rule — The U.S. Environmental Protection Agency (EPA) is seeking comment on a determination that the Allegan County, Michigan (MI); Berrien County, MI; Chicago, Illinois-Indiana-Wisconsin (IL-IN-WI); Milwaukee, WI; Muskegon County, MI; Sheboygan County, WI; and the Illinois portion of the St. Louis, Missouri (MO)-IL areas did not attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by the applicable attainment date. The effect of not att
-- NEW · **Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure
-  - Health and Human Services Department, Food and Drug Administration — Rule — The Food and Drug Administration (FDA) is classifying the anal fistula closure device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the anal fistula closure device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assura
-- NEW · **60-Day Notice of Proposed Information Collection: Community Compass Technical Assistance Needs Assessment Tool**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26225/60-day-notice-of-proposed-information-collection-community-compass-technical-assistance-needs
-  - Housing and Urban Development Department — Notice — HUD is seeking approval from the Office of Management and Budget (OMB) for the information collection described below. In accordance with the Paperwork Reduction Act, HUD is requesting comments from all interested parties on the proposed collection of information. The purpose of this notice is to allow for 60 days of public comment.
-- NEW · **Submission for Office of Management and Budget Review; Annual Model Plan by the Low Income Home Energy Assistance Program**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26224/submission-for-office-of-management-and-budget-review-annual-model-plan-by-the-low-income-home
-  - Health and Human Services Department, Children and Families Administration — Notice — The Office of Community Services (OCS), Administration for Children and Families (ACF), Department of Health and Human Services, is requesting approval from the Office of Management and Budget (OMB) for revisions to the Low Income Home Energy Assistance Program (LIHEAP) Model Plan Application (OMB #: 0970-0075, expiration February 28, 2027). This notice outlines proposed revisions to the Model Plan Application
-- NEW · **Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees
-  - Environmental Protection Agency — Proposed Rule — The Environmental Protection Agency (EPA) is proposing to approve revisions to the Allegheny County portion of the Pennsylvania state implementation plan (SIP) for the attainment and maintenance of the national ambient air quality standards (NAAQS). This proposed revision amends multiple sections of Allegheny County Health Department (ACHD), Article XXI, Air Pollution Control Rules and Regulations, as they relate to fees for permit applications,
-- NEW · **Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from Venture Global CP2 LNG, LLC (CP2 LNG) for authorization to take marine mammals incidental to in-water pile driving associated with the CP2 liquefied natural gas (LNG) Expansion Project on Monkey Island in Cameron Parish, Louisiana (LA). NMFS is requesting comments on its proposal to issue the requested incidental harassment authoriz
-- NEW · **Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26221/air-quality-state-implementation-plan-approval-arizona-infrastructure-requirements-for-the-2010
-  - Environmental Protection Agency — Proposed Rule — Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA or "the Agency") is proposing to approve the portion of the State Implementation Plan (SIP) submittal from the State of Arizona demonstrating that the State satisfies the interstate transport requirements of CAA section 110(a)(2)(D)(i)(I), also known as the "good neighbor" provision, for the 2010 1-hour sulfur dioxide (SO 2 ) primary Nat
-- NEW · **Reef Fish Fishery of the Gulf of America; Amendment 58B**
-  - when: 2026-12-23
-  - url: https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b
-  - Commerce Department, National Oceanic and Atmospheric Administration — Rule — NMFS issues regulations to implement management measures described in Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). For the deep-water grouper (DWG) complex, this final rule revises the catch limits, sets a recreational annual catch limit (ACL), and revises the recreational accountability measure (AM). Amendment 58B also revises the status determination criteria and sector
+- NEW · **Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional
+  - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satel
+- NEW · **Agency Information Collection Activities: Proposed Collection Renewal; Comment Request**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26379/agency-information-collection-activities-proposed-collection-renewal-comment-request
+  - Federal Deposit Insurance Corporation — Notice — The FDIC, as part of its obligations under the Paperwork Reduction Act of 1995, invites the general public and other Federal agencies to take this opportunity to comment on the request to renew the existing information collections described below (OMB Control No. 3064-0143;-0182;-0204). The notices of proposed renewal for these information collections were previously published in the Federal Register on October 26, 2026, allowing for a 60-day comm
+- NEW · **Streamlined Option Rulemaking-Mid-Market-Non-Published Rates Negotiated Service Agreements**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26366/streamlined-option-rulemaking-mid-market-non-published-rates-negotiated-service-agreements
+  - Postal Regulatory Commission — Notice — The Commission is acknowledging a recent Postal Service filing requesting the Commission initiate a proceeding for a streamlined option rulemaking to support the establishment of a new non-published rates (NPR) product. This document informs the public of the filing, invites public comment, and takes other administrative steps.
+- NEW · **Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge
+  - Social Security Administration — Proposed Rule — We propose two changes to help standardize and streamline the process for requesting and scheduling a hearing before an administrative law judge (ALJ): requiring claimants to use our prescribed form or our designated online service portal to request a hearing, and requiring claimants to indicate any objection(s) or agreement to a manner of appearance when they request a hearing. We anticipate that these actions would not only standardize and strea
+- NEW · **Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest
+  - International Trade Commission — Notice — Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof, DN 3962; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
+- NEW · **Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest
+  - International Trade Commission — Notice — Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semaglutide Compounds and Products Containing Same, DN 3961; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
+- NEW · **Agency Information Collection Activities: Proposed Collection; Comment Request; Disaster Assistance Registration**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26362/agency-information-collection-activities-proposed-collection-comment-request-disaster-assistance
+  - , Federal Emergency Management Agency — Notice — The Federal Emergency Management Agency (FEMA), as part of its ongoing commitment to managing paperwork and respondent requirements, invites the general public to take this opportunity to comment on an extension, with change, of a currently approved information collection. In accordance with the Paperwork Reduction Act of 1995, this notice seeks comments concerning the Disaster Assistance Registration collection instruments, which collect informat
+- NEW · **Magnuson-Stevens Fishery Conservation and Management Act Provisions; Atlantic Coastal Fisheries Cooperative Management Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries
+  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The Assistant Regional Administrator for Sustainable Fisheries, Greater Atlantic Region, NMFS, has made a preliminary determination that an Exempted Fishing Permit (EFP) application contains all of the required information and warrants further consideration. The EFP would allow federally permitted fishing vessels to fish outside fishery regulations in support of exempted fishing activities proposed by the Lobster Fou
+- NEW · **South Atlantic Fishery Management Council-Public Meetings**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26360/south-atlantic-fishery-management-council-public-meetings
+  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 40 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.
+- NEW · **Pacific Fishery Management Council; Public Meeting**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26359/pacific-fishery-management-council-public-meeting
+  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The Pacific Fishery Management Council (Pacific Council) will host an online meeting of the Area 2A Pacific halibut governmental management entities that is open to the public.
+- NEW · **South Atlantic Fishery Management Council-Public Meetings**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26358/south-atlantic-fishery-management-council-public-meetings
+  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 38 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.
+- NEW · **1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction**
+  - when: 2026-12-28
+  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction
+  - Federal Communications Commission — Proposed Rule — The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.
 
 ## gao
-0 new of 20 since 2026-12-23.
+0 new of 20 since 2026-12-24.
 
 - **Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response**
   - when: Tue, 22 Dec 2026 07:24:32 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
 
 ## doj-oig
-0 new of 10 since 2026-12-23.
+0 new of 10 since 2026-12-24.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,8 +216,13 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-23.
+1 new of 20 since 2026-12-24.
 
+- NEW · **H. Rept. 119-899 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE MIKE COLLINS**
+  - when: 2026-11-24
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt899
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt899/pdf/CRPT-119hrpt899.pdf
+  - Committee on Ethics
 - **S. Rept. 119-167 — HURRICANE HUNTER AIRCRAFT RECAPITALIZAITON ACT**
   - when: 2026-11-20
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt167
@@ -273,66 +278,61 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt870
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/pdf/CRPT-119hrpt870.pdf
   - Committee on Education and Workforce
-- **H. Rept. 119-876 — NRC STAFF PAY ALIGNMENT ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt876
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt876/pdf/CRPT-119hrpt876.pdf
-  - Committee on Energy and Commerce
 
 ## courtlistener
-20 new of 20 since 2026-12-23.
+6 new of 20 since 2026-12-24.
 
-- NEW · **US, ex rel. Pacira BioSciences, Inc. v. QuVa Pharma, Inc.**
+- NEW · **United States v. Hockridge**
+  - when: 2026-12-24T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456182/united-states-v-hockridge/
+  - Case: 25-11332 Document: 108-1 Page: 1 Date Filed: 12/24/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 25-11332 December 24, 2026 Original document
+- NEW · **Generic Pharmaceuticals Pricing Antitrust v.**
+  - when: 2026-12-24T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456227/generic-pharmaceuticals-pricing-antitrust-v/
+  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT Nos. 25-2220 and 25-2222 In re: Generic Pharmaceuticals Pricing Antitrust Litigation In re: Clobetasol Cases (End-Payer) Wockhardt USA LLC; Morton Grove Pharmaceuticals, Inc.; Actavis Holdco U.S., Inc.; Actavis Pharma, Inc.; and Taro Pharmaceuticals U.S.A., Inc., Appellants in 25-2220 In re: Generic Pharmaceuticals Pricing Antitrust Litigation In re: Clomipramine Original document
+- NEW · **United States v. James Williams**
+  - when: 2026-12-24T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456117/united-states-v-james-williams/
+  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 24-2201 UNITED STATES OF AMERICA v. JAMES WILLIAMS, Appellant _____________________________ On Appeal from the U.S. District Court, M.D. Pa. Judge Robert D. Mariani, No. 3:21-cr-00034-001 Before: PORTER, MATEY, and AMBRO, Circuit Judges Submitted: June Original document
+- NEW · **Generic Pharmaceuticals Pricing Antitrust v.**
+  - when: 2026-12-24T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456118/generic-pharmaceuticals-pricing-antitrust-v/
+  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT Nos. 25-2219 &amp; 25-2221 IN RE: GENERIC PHARMACEUTICALS PRICING ANTITRUST LITIGATION IN RE: CLOBETASOL CASES (DIRECT PURCHASER) WOCKHARDT USA LLC; MORTON GROVE PHARMACEUTICALS, INC.; AND ACTAVIS HOLDCO U.S., INC., Appellants in No. 25-2219 (No. 2:16-md-02724) IN RE: GENERIC PHARMACEUTICALS PRICING ANTITRUST Original document
+- NEW · **Ricardo Hernandez-Mendez v. Todd Blanche**
+  - when: 2026-12-23T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456239/ricardo-hernandez-mendez-v-todd-blanche/
+  - USCA4 Appeal: 25-2410 Doc: 50 Filed: 12/23/2026 Pg: 1 of 29 PUBLISHED UNITED STATES COURT OF APPEALS FOR THE FOURTH CIRCUIT No. 25-1648 RICARDO HERNANDEZ-MENDEZ, Petitioner, v. TODD BLANCHE, Attorney General, Respondent. Original document
+- NEW · **Ricardo Hernandez-Mendez v. Todd Blanche**
+  - when: 2026-12-23T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456240/ricardo-hernandez-mendez-v-todd-blanche/
+  - USCA4 Appeal: 25-1648 Doc: 88 Filed: 12/23/2026 Pg: 1 of 29 PUBLISHED UNITED STATES COURT OF APPEALS FOR THE FOURTH CIRCUIT No. 25-1648 RICARDO HERNANDEZ-MENDEZ, Petitioner, v. TODD BLANCHE, Attorney General, Respondent. Original document
+- **US, ex rel. Pacira BioSciences, Inc. v. QuVa Pharma, Inc.**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454770/us-ex-rel-pacira-biosciences-inc-v-quva-pharma-inc/
   - United States Court of Appeals For the First Circuit No. 25-1973 UNITED STATES, ex rel. PACIRA BIOSCIENCES, INC., Plaintiff, Appellant, v. QUVA PHARMA, INC.; VENTIS PHARMA, INC.; NUBRATORI, INC., d/b/a Nubratori RX; NEPHRON STERILE COMPOUNDING CENTER, LLC; W. BRADLEY WORTHINGTON, Defendants, Appellees, NEPHRON PHARMACEUTICALS CORPORATION; INFUSYSTEM HOLDINGS Original document
-- NEW · **RK Holdings LLP v. Seth Grebbien**
+- **RK Holdings LLP v. Seth Grebbien**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454639/rk-holdings-llp-v-seth-grebbien/
   - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 25-3226 RK HOLDINGS LLP, doing business as Rural King, Petitioner-Appellant, v. SETH GREBBIEN, individually and on behalf of all others simi- larly situated, Respondent-Appellee. ____________________ Appeal Original document
-- NEW · **W.E.B. Production & Fabricating, Inc. v. Insurance Company of the West**
+- **W.E.B. Production & Fabricating, Inc. v. Insurance Company of the West**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454638/web-production-fabricating-inc-v-insurance-company-of-the-west/
   - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 25-2823 W.E.B. PRODUCTION &amp; FABRICATING, INC., Plaintiff-Appellant, v. INSURANCE COMPANY OF THE WEST, Defendant-Appellee. ____________________ Appeal from the United States District Original document
-- NEW · **United States v. John Wheeler**
+- **United States v. John Wheeler**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454642/united-states-v-john-wheeler/
   - USCA11 Case: 24-14084 Document: 44-1 Date Filed: 12/23/2026 Page: 1 of 19 FOR PUBLICATION In the United States Court of Appeals For the Eleventh Circuit ____________________ No. 24-14084 ____________________ UNITED STATES OF AMERICA, Original document
-- NEW · **Wailes v. Jefferson County Public Schools**
+- **Wailes v. Jefferson County Public Schools**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454578/wailes-v-jefferson-county-public-schools/
   - Appellate Case: 25-1341 Document: 108-1 Date Filed: 12/23/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 23, 2026 Original document
-- NEW · **National Federation of Federal Employees, Iam, Afl-Cio v. United States Department of Agricu**
+- **National Federation of Federal Employees, Iam, Afl-Cio v. United States Department of Agricu**
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454641/national-federation-of-federal-employees-iam-afl-cio-v-united-states/
   - FOR PUBLICATION FILED UNITED STATES COURT OF APPEALS DEC 23 2026 MOLLY C. DWYER, CLERK U.S. COURT OF APPEALS FOR THE NINTH CIRCUIT NATIONAL FEDERATION OF No. 26-8113 FEDERAL EMPLOYEES, IAM, AFL-CIO; Original document
-- NEW · **United States v. Ronald Carstarphen**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454577/united-states-v-ronald-carstarphen/
-  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 25-3375 United States of America v. Ronald Carstarphen, Appellant (U.S. District Court for the District of N.J. 1:21-cr-00355-001) ORDER AMENDING OPINION At the direction of Original document
-- NEW · **Acdmy of Allergy v. LA Health Service**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11455358/acdmy-of-allergy-v-la-health-service/
-  - Case: 23-30925 Document: 132-1 Page: 1 Date Filed: 12/23/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED December 23, 2026 No. 23-30925 Original document
-- NEW · **Mustafa v. Byars**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454127/mustafa-v-byars/
-  - 25-897 Mustafa v. Byars United States Court of Appeals For the Second Circuit August Term 2025 Argued: February 9, 2026 Decided: December 23, 2026 No. 25-897 JUSTIN C. MUSTAFA, Plaintiff, Original document
-- NEW · **Keith E. Sonderling v. John Fernandez**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454773/keith-e-sonderling-v-john-fernandez/
-  - In the United States Court of Appeals for the Seventh Circuit ____________________ Nos. 23-2758 &amp; 23-3290 KEITH E. SONDERLING, * Secretary of Labor, Plaintiff-Appellee, v. JOHN FERNANDEZ and GARY MEYERS, Defendants-Appellants. ____________________ Original document
-- NEW · **United States v. Christopher Roberts**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454445/united-states-v-christopher-roberts/
-  - RECOMMENDED FOR PUBLICATION Pursuant to Sixth Circuit I.O.P. 32.1(b) File Name: 26a0334p.06 UNITED STATES COURT OF APPEALS FOR THE SIXTH CIRCUIT ┐ UNITED STATES OF AMERICA, │ Original document
-- NEW · **Bolivarian Republic of Venezuela v. Williams Companies International Holdings B v.**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454774/bolivarian-republic-of-venezuela-v-williams-companies-international/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA BOLIVARIAN REPUBLIC OF VENEZUELA, Petitioner, v. Civil Action No. 26-4303 WILLIAMS COMPANIES INTERNATIONAL HOLDINGS B.V., et al., Respondents. MEMORANDUM OPINION AND ORDER Petitioner Bolivarian Republic of Venezuela has moved to file under seal a Petition to Vacate Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-23.
+0 new of 22 since 2026-12-24.
 
 - **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16

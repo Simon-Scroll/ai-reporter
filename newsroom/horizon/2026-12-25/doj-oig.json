@@ -2,6 +2,33 @@
   {
     "source": "doj-oig",
     "type": "government",
+    "title": "Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients",
+    "url": "https://oig.justice.gov/reports/notification-gaps-regarding-whistleblower-reprisal-protections-employees-federal-bureau",
+    "published": "Thu, 17 Dec 2026 15:00:00 +0000",
+    "summary": "Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients @media only screen and (min-width: px) { { height: px; } } mbarnes Thu, 12/17/2026 - 10:00 Posted Date December 17, 2026 Report Number 27-016 Component Federal Bureau of Investigation Other Component Report Type Management Advisory Memorandum Number of Recommendations 0 Number of Recommendations 1",
+    "is_new": false
+  },
+  {
+    "source": "doj-oig",
+    "type": "government",
+    "title": "DOJ OIG Releases Management Advisory Memorandum Regarding Gaps in the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients",
+    "url": "https://oig.justice.gov/news/doj-oig-releases-management-advisory-memorandum-regarding-gaps-whistleblower-reprisal",
+    "published": "Thu, 17 Dec 2026 14:38:58 +0000",
+    "summary": "DOJ OIG Releases Management Advisory Memorandum Regarding Gaps in the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients mbarnes Thu, 12/17/2026 - 09:38 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of a management advisory memorandum to the Office of the Deputy Attorney General and the Federal Bureau of Investigation (FBI) regarding gaps in whistleblower reprisal protect",
+    "is_new": false
+  },
+  {
+    "source": "doj-oig",
+    "type": "government",
+    "title": "Informe semestral al Congreso del 1 de abril de 2026 al 30 de septiembre de 2026",
+    "url": "https://oig.justice.gov/informe-semestral-al-congreso-del-1-de-abril-de-2026-al-30-de-septiembre-de-2026",
+    "published": "Wed, 16 Dec 2026 22:00:02 +0000",
+    "summary": "Informe semestral al Congreso del 1 de abril de 2026 al 30 de septiembre de 2026 Lea el informe mbarnes Wed, 12/16/2026 - 17:00 Fecha de publicación November 23, 2026 Tipo de informe Semiannual Report Costos cuestionados $6,167,845 Número de recomendaciones 256 Informe semestral al Congreso (inglés) Semiannual Report to Congress April 1, 2026–September 30, 2026",
+    "is_new": false
+  },
+  {
+    "source": "doj-oig",
+    "type": "government",
     "title": "Investigative Summary: Finding of Misconduct by a then Federal Bureau of Investigation Special Agent in Charge for Federal Ethics Violation",
     "url": "https://oig.justice.gov/reports/investigative-summary-finding-misconduct-then-federal-bureau-investigation-special-agent",
     "published": "Wed, 09 Dec 2026 17:00:00 +0000",
@@ -14,7 +41,7 @@
     "title": "Investigative Summary: Findings of Misconduct by Two Deputy U.S. Marshals for Consumption of Alcohol While on Duty, One of Whom Engaged in Conduct Prejudicial to the Government",
     "url": "https://oig.justice.gov/reports/investigative-summary-findings-misconduct-two-deputy-us-marshals-consumption-alcohol-while",
     "published": "Wed, 09 Dec 2026 15:00:00 +0000",
-    "summary": "Investigative Summary: Findings of Misconduct by Two Deputy U.S. Marshals for Consumption of Alcohol While on Duty, One of Whom Engaged in Conduct Prejudicial to the Government @media only screen and (min-width: px) { { height: px; } } mbarnes Wed, 12/09/2026 - 10:00 Posted Date December 9, 2026 Report Number 27-015 Component United States Marshals Service Report Type Investigation Number of Recommendations 0",
+    "summary": "Investigative Summary: Findings of Misconduct by Two Deputy U.S. Marshals for Consumption of Alcohol While on Duty, One of Whom Engaged in Conduct Prejudicial to the Government @media only screen and (min-width: px) { { height: px; } } mbarnes Wed, 12/09/2026 - 10:00 Posted Date December 9, 2026 Report Number 27-015 Description This summary was originally posted in error as Investigative Summary 27-004 on November&nbsp;2,&nbsp;2026. No changes were made to the summary upon reposting the summary ",
     "is_new": false
   },
   {
@@ -60,33 +87,6 @@
     "url": "https://oig.justice.gov/reports/audit-assets-forfeiture-fund-and-seized-asset-deposit-fund-annual-financial-statements-12",
     "published": "Tue, 24 Nov 2026 17:11:06 +0000",
     "summary": "Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4",
-    "is_new": false
-  },
-  {
-    "source": "doj-oig",
-    "type": "government",
-    "title": "Audit of the U.S. Department of Justice Annual Financial Statements Fiscal Year 2026",
-    "url": "https://oig.justice.gov/reports/audit-us-department-justice-annual-financial-statements-fiscal-year-2026",
-    "published": "Tue, 24 Nov 2026 16:46:01 +0000",
-    "summary": "Audit of the U.S. Department of Justice Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 11:46 Posted Date November 24, 2026 Report Number 27-008 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 7",
-    "is_new": false
-  },
-  {
-    "source": "doj-oig",
-    "type": "government",
-    "title": "Audit of the Office on Violence Against Women Grant Awarded to the West Virginia Foundation for Rape Information and Services, Inc., Fairmont, West Virginia",
-    "url": "https://oig.justice.gov/reports/audit-office-violence-against-women-grant-awarded-west-virginia-foundation-rape-information",
-    "published": "Tue, 24 Nov 2026 15:11:40 +0000",
-    "summary": "Audit of the Office on Violence Against Women Grant Awarded to the West Virginia Foundation for Rape Information and Services, Inc., Fairmont, West Virginia @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 10:11 Posted Date November 24, 2026 Report Number 27-007 Component Office on Violence Against Women Report Type Audit Number of Recommendations 0",
-    "is_new": false
-  },
-  {
-    "source": "doj-oig",
-    "type": "government",
-    "title": "DOJ OIG Releases Semiannual Report to Congress, April 1, 2026–September 30, 2026",
-    "url": "https://oig.justice.gov/news/doj-oig-releases-semiannual-report-congress-april-1-2026-september-30-2026",
-    "published": "Mon, 23 Nov 2026 21:50:37 +0000",
-    "summary": "DOJ OIG Releases Semiannual Report to Congress, April 1, 2026–September 30, 2026 adomasik Mon, 11/23/2026 - 16:50 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the release of the OIG’s latest Semiannual Report to Congress, which covers the period from April 1, 2026–September 30, 2026. The report, which is required by the Inspector General Act of 1978, includes details about the OIG’s work and accomplishments over these 6 months, information about the OIG, ",
     "is_new": false
   }
 ]

@@ -12,14 +12,15 @@ claims:
       - "https://paymentaccuracy.gov/agency/SBA"
     locator: "FY2025 Recovery information; Identification and recovery of overpayments table"
   - id: C3
-    status: open
+    status: unsupported
     claim: "The agency-level recovery gap can be reproduced from program-level primary records and localized to programs or recovery methods without mixing reporting-year definitions."
     sources:
       - "https://paymentaccuracy.gov/agency/SBA"
       - "https://paymentaccuracy.gov/program/sba-7-a-loan-guarantees-approvals"
       - "https://paymentaccuracy.gov/program/sba-7-a-loan-guarantees-purchases"
       - "https://paymentaccuracy.gov/program/sba-disaster-assistance-loans"
-    locator: "Program-level FY2025 recovery tables to be compared"
+      - "https://paymentaccuracy.gov/assets/files/FY2026_Dataset.xlsx"
+    locator: "Program pages and FY2026 dataset All Program Results / Program Questionnaire; no program-level recovery-activities amount as of 2026-12-25"
   - id: C4
     status: open
     claim: "SBA's public program-level compliance and recovery-audit explanations identify a documented control or reporting difference that helps explain the recovery rate."

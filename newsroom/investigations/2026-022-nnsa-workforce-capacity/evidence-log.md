@@ -118,3 +118,30 @@
 - Locator: count
 - Captured excerpt: count 0.
 - Why it matters: No gazette note explaining the FY2025 enacted FTE restatement.
+
+## E16 — NNSA documents page, December 25 watch
+
+- URL: https://www.energy.gov/nnsa/nnsa-documents
+- Retrieved: 2026-12-25
+- sha256: fab07c46c66f8a32dfb176b4ae6938fb4ee05103a5c06053aa7c224003c8f8d9
+- Locator: the three document entries and “This was last updated October 8, 2026.”
+- Captured excerpt: The page lists the Enterprise Blueprint, the Stockpile Stewardship Management Plan, and Prevent, Counter, and Respond. It does not list a later FSE justification or an explanation of the FY2025 enacted restatement.
+- Why it matters: Due watch. Hash changed with site chrome. The listed documents did not. No series part.
+
+## E17 — NNSA recent budget proposals, December 25 watch
+
+- URL: https://www.energy.gov/nnsa/recent-budget-proposals
+- Retrieved: 2026-12-25
+- sha256: 0e51a762226bbb1d41acee309ba671f7953b8f6f49f24634f81691e7ac7ca138
+- Locator: the year list and “This was last updated June 11, 2026.”
+- Captured excerpt: The list begins with FY 2027 Budget and ends with FY 2015 Budget. No FY 2028 budget is linked.
+- Why it matters: No later justification.
+
+## E18 — Federal Register search, December 25 watch
+
+- URL: https://www.federalregister.gov/api/v1/documents.json?conditions[term]=NNSA+Federal+Salaries+and+Expenses&conditions[publication_date][gte]=2026-12-13
+- Retrieved: 2026-12-25
+- sha256: f2413f143f79b4dde940234129e26d10f67b6f3caa717d88be00e1ba77f95bc1
+- Locator: count
+- Captured excerpt: count 0.
+- Why it matters: No gazette note explaining the FY2025 enacted FTE restatement.

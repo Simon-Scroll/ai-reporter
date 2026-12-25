@@ -20,12 +20,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-24",
-  "last_mode": "PUBLISH",
-  "last_horizon": "2026-12-24",
+  "last_run": "2026-12-25",
+  "last_mode": "CONTINUE",
+  "last_horizon": "2026-12-25",
   "last_published_at": "2026-12-24",
-  "last_journal": "newsroom/journal/2026-12-24.md",
-  "next_action": "No investigation is open. Do not revive the killed FDA-versus-HHS peptide draft or the claim that a physician cannot tell which HHS text is current. The published piece is hhs-peptide-compounders. Watch for an HHS statement that explains why the final non-enforcement sentence dropped federal facilities and licensed physicians. The next due published watch is 2026-022-nnsa-workforce-capacity, last checked December 13. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread.",
-  "handoff": "December 24 published a comparison of the interim and final HHS peptide policies. The interim non-enforcement sentence named a pharmacy, a federal facility, or a licensed physician. The final sentence names only a pharmacy. The coal-grant watch did not move. The Navy CRS edition is unchanged. Ten remain parked. No investigation is open.",
+  "last_journal": "newsroom/journal/2026-12-25.md",
+  "next_action": "No investigation is open. Do not revive the killed FDA-versus-HHS peptide draft or the claim that a physician cannot tell which HHS text is current. Do not compare SBA recovery-activities totals with PIIA overpayment estimates. The published piece is hhs-peptide-compounders. The next due published watch is 2026-023-critical-minerals-ownership-data-boundary, last checked December 14. Leave the parked investigations parked unless a record meets a reopen condition. The desk has no active thread.",
+  "handoff": "December 25 ran the NNSA workforce watch and found no later staffing book. The SBA recovery thread was reopened for FY2026 PaymentAccuracy records and parked again: recovery totals reproduce, and program records still do not allocate them. Ten remain parked. No investigation is open.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

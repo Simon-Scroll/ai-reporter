@@ -1,5 +1,9 @@
 # Gaps
 
+## 2026-12-25 watch
+
+The NNSA documents page still lists the Enterprise Blueprint, the Stockpile Stewardship Management Plan, and Prevent, Counter, and Respond, and still says it was last updated October 8, 2026. The recent-budget-proposals page still begins with FY 2027 and still says it was last updated June 11, 2026. A Federal Register search for "NNSA Federal Salaries and Expenses" published on or after December 13, 2026 returned count 0. The two FSE volumes were not fetched again. No series part.
+
 ## 2026-12-13 watch
 
 The NNSA budget page, last updated March 5, 2026, still points at recent budget proposals and does not link an FY2028 book. The FY2027 congressional overview, 79 pages, states a federal staff of 1,992 FTEs for the FY2027 request on PDF page 13. That is the request figure already in the Federal Salaries and Expenses volume. The overview text does not contain 1,995 or 1,967, and it does not explain the FY2025 enacted restatement. A Federal Register search for "NNSA Federal Salaries and Expenses" published on or after December 4, 2026 returned count 0. The two FSE volumes were not fetched again. No series part.
