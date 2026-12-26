@@ -57,6 +57,14 @@
 - Excerpt: Child sums match the rollup to the cent. Transactions before 2026-09-15 sum to $275,183,854.58. Transactions on or after that date sum to −$861,364.79. Order 693KA726F00029 is now obligated at $58,568,298; its base-and-all-options value is still $290,346,940.54.
 - Boundary: Transaction history used here does not include base-and-all-options changes.
 
+## E9 — FPDS and USAspending obligation totals, 26 December 2026
+
+- See `evidence/2026-12-26-fpds-usaspending-obligation-gap.md`
+- Retrieved: 2026-12-26
+- Locator: FPDS P00003 on 693KA826F00053 and P00004 on 697DCK26F00350; USAspending award and transaction records for those two orders; 18-order comparison
+- Excerpt: FPDS latest totals sum to $321,696,257.12. USAspending child obligations sum to $315,144,325.12. Sixteen orders match. The two gaps are $6,444,000 and $107,932.
+- Boundary: Account-obligation fields match the lower USAspending award totals. They do not match the FPDS totals.
+
 ## E8 — GAO ceiling footnote
 
 - URL: https://www.gao.gov/assets/gao-26-107992.pdf

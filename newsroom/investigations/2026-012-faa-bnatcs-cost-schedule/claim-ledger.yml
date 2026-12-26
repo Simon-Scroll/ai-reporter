@@ -29,27 +29,33 @@ claims:
     status: supported
     evidence:
       - E3
-  - id: C6
+  - id: C9
     type: fact
-    text: "USAspending reports $317,185,966.58 in combined obligations and $1,752,456,094.08 in combined potential award amounts across 18 child awards under the Peraton BNATCS integrator IDV."
+    text: "FPDS shows order 693KA826F00053 P00003, signed 2026-11-10, as a $6,444,000 funding-only action, with totalObligatedAmount $28,599,161 still reported on P00004 signed 2026-12-22."
     status: supported
     evidence:
-      - E4
-  - id: C7
+      - E9
+  - id: C10
+    type: fact
+    text: "USAspending on 2026-12-26 reports $22,155,161 obligated on 693KA826F00053 and does not list P00003, while listing P00004."
+    status: supported
+    evidence:
+      - E9
+  - id: C11
+    type: fact
+    text: "FPDS shows order 697DCK26F00350 P00004, signed 2026-11-18, as a $107,932 change order, with totalObligatedAmount $6,293,121.66. USAspending reports $6,185,189.66 and does not list P00004."
+    status: supported
+    evidence:
+      - E9
+  - id: C12
+    type: fact
+    text: "Sixteen of the 18 child orders match to the cent. FPDS latest obligation totals sum to $321,696,257.12. USAspending child obligations sum to $315,144,325.12. The difference is $6,551,932."
+    status: supported
+    evidence:
+      - E9
+  - id: C13
     type: inference
-    text: "The current public award totals cannot yet be compared directly with GAO's approximately $876 million negotiated integrator price because the IDV page aggregates child awards and potential values, and the underlying needs-package scope is not yet visible."
+    text: "USAspending currently undercounts the FPDS obligation totals on this integrator vehicle by $6,551,932. The records do not show that the money was not obligated."
     status: provisional
     evidence:
-      - E1
-      - E4
-      - E5
-  - id: C8
-    type: inference
-    text: "The first document comparison establishes a tractable contract-to-plan audit question, but not evidence of waste, fraud, delay, or noncompliance."
-    status: provisional
-    evidence:
-      - E1
-      - E2
-      - E3
-      - E4
-      - E5
+      - E9

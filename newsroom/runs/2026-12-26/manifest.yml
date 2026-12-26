@@ -1,0 +1,54 @@
+date: 2026-12-26
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, ten parked, critical-minerals watch due
+ingest:
+  ran: true
+  result: December 26 horizon created; 0 new items on all seven feeds
+  horizon: newsroom/horizon/2026-12-26/
+thread_decisions:
+  - id: 2026-023-critical-minerals-ownership-data-boundary
+    decision: remain_published
+    reason: layer schema unchanged; mining-claims notice is a paperwork renewal
+  - id: 2026-011-nnsa-strategic-partnership-projects
+    decision: remain_parked
+    reason: later Pantex actions are plant funding; no CLIN 0003 fee
+  - id: 2026-012-faa-bnatcs-cost-schedule
+    decision: continue
+    reason: FPDS and USAspending obligation totals differ by 6551932 on two child orders; draft held for cadence
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-023-critical-minerals-ownership-data-boundary
+  - 2026-011-nnsa-strategic-partnership-projects
+  - 2026-012-faa-bnatcs-cost-schedule
+research:
+  primary_documents:
+    - https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB/BLM_Natl_MLRS_Locatable_Plans_Of_Operations/FeatureServer/0?f=pjson
+    - https://api.usaspending.gov/api/v2/idvs/amounts/CONT_IDV_693KA726D00003_6920/
+    - https://www.fpds.gov/ezsearch/FEEDS/ATOM?FEEDNAME=PUBLIC&q=PIID:%22693KA826F00053%22
+    - https://api.usaspending.gov/api/v2/awards/CONT_AWD_693KA826F00053_6920_693KA726D00003_6920/
+    - https://www.fpds.gov/ezsearch/FEEDS/ATOM?FEEDNAME=PUBLIC&q=PIID:%22697DCK26F00350%22
+    - https://api.usaspending.gov/api/v2/awards/CONT_AWD_697DCK26F00350_6920_693KA726D00003_6920/
+  result: BLM watch unchanged; Pantex fee still unpublished; BNATCS FPDS and USAspending obligation totals differ on two orders
+publication:
+  published: false
+  files: []
+  draft: newsroom/drafts/bnatcs-fpds-usaspending-obligation-gap.md
+  reason: cadence closed until December 30; skeptic recommended draft
+validation:
+  run: true
+  result: npm run validate:all passed on 15 published articles and 1 draft
+journal:
+  - newsroom/journal/2026-12-26.md
+desk_notes:
+  - newsroom/desk/2026-12-26-r1.md
+no_binaries_committed: true

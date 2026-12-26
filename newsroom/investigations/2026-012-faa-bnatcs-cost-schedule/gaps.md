@@ -1,5 +1,11 @@
 # Gaps
 
+## 2026-12-26 decision
+
+**Reopened, written, held for cadence.** The November 22 rollup moved. USAspending now reports $315,144,325.12 obligated across the same 18 child orders. FPDS latest obligation totals sum to $321,696,257.12. Sixteen orders match to the cent. Two do not: 693KA826F00053 is $6,444,000 higher on FPDS, and 697DCK26F00350 is $107,932 higher on FPDS. Combined gap $6,551,932. The same-object test passes. The draft is held until December 30. Do not revive the September 15 duplicate-row subtraction. Do not treat the potential-value drop as a finding: later modifications removed directly allocated costs, and the potential fields match after FPDS pagination.
+
+## 2026-11-22 decision
+
 - The full BNATCS integrator contract and the needs-package statements of work have not yet been retrieved.
 - The comparability of GAO's approximately $876 million negotiated integrator price and USAspending's $1.752 billion combined potential award amount is unresolved.
 - USAspending's parent IDV page reports combined current and obligated amounts across 18 child awards, so those totals cannot yet be treated as the integrator's price or as the full BNATCS program cost.

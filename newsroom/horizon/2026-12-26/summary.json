@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:06:15.302Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:05:14.354Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 21,
-      "new": 13,
+      "count": 25,
+      "new": 0,
       "error": null
     },
     {
       "name": "federal-register",
       "count": 20,
-      "new": 20,
+      "new": 0,
       "error": null
     },
     {
       "name": "gao",
       "count": 20,
-      "new": 5,
+      "new": 0,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 18,
+      "new": 0,
       "error": null
     },
     {

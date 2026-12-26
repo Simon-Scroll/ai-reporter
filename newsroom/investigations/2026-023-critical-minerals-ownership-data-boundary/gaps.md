@@ -8,6 +8,10 @@
 - Foreign-parent ownership was determined by GAO from company, state, SEC, and commercial records; that does not mean MLRS itself contains the ownership chain.
 - The GAO samples are nongeneralizable. No company may be named as unqualified, foreign-controlled, or a national-security concern without a primary record that supports the exact statement.
 
+## 2026-12-26 watch
+
+**Remain published.** The public plans-of-operations layer is still `currentVersion` 11.5, with the same 28 fields and no citizenship, parent, owner, or foreign field. Since December 14, the Land Management Bureau has seven Federal Register documents, including a mining-claims paperwork renewal. None adds a claimant-ownership field. A term search for mining claimant citizenship, MLRS ownership, or parent ownership in that window returned count 0.
+
 ## 2026-12-14 watch
 
 **Remain published.** The public plans-of-operations layer is still `currentVersion` 11.5, with the same 28 fields and no citizenship, parent, owner, or foreign field. The November 16 count and recent-row queries were not repeated. Since December 5, the Land Management Bureau has four Federal Register notices: a Fort Huachuca withdrawal, two survey-plat filings, and a grazing-use information collection. None adds a claimant-ownership field. A term search for mining claimant citizenship, MLRS ownership, or parent ownership in that window returned count 0.

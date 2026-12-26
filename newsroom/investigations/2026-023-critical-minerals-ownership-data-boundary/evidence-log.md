@@ -36,3 +36,12 @@ The current layer metadata and recent-record query were retrieved for the watch 
 | E13 | https://www.federalregister.gov/api/v1/documents.json?conditions[term]=mining claimant citizenship OR MLRS ownership OR parent ownership&conditions[publication_date][gte]=2026-12-05 | 2026-12-14 | Count 0. sha256 `022c1d4457f1dd876c38979fc9ae70202a41dc293cc831390c20d04e28e08cc3`. | No new ownership or citizenship notice in that window. |
 
 No PDF, zip, data dump, secret, email, or source PII was committed.
+
+## 2026-12-26 watch check
+
+| ID | Source | Retrieved | Locator | Use |
+|---|---|---|---|---|
+| E14 | https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB/BLM_Natl_MLRS_Locatable_Plans_Of_Operations/FeatureServer/0?f=pjson | 2026-12-26 | Layer metadata, sha256 `5d1ef1f366a8054cc72cface2123383ed6395aa265bfa9a13e6e3329d840c568`. `currentVersion` 11.5. Twenty-eight fields. No citizenship, parent, owner, or foreign field. | Schema check only. |
+| E15 | https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions[agencies][]=land-management-bureau&conditions[publication_date][gte]=2026-12-14 | 2026-12-26 | Count 7. sha256 `953aea3ee7c73bebb37957c277a767df77519e2b29f860994af81181a60106a4`. Includes mining-claims paperwork renewal 2026-26322. | No claimant-ownership crosswalk. |
+| E16 | https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26322.pdf | 2026-12-26 | PDF sha256 `15e40a1188d46d45b802a8918597a2b1f9d75e37d03dbe64caed4e93eb6a18c1`. OMB control number 1004-0114 extension. | Confirms the mining-claims notice is a paperwork renewal. |
+| E17 | https://www.federalregister.gov/api/v1/documents.json?conditions[term]=mining claimant citizenship OR MLRS ownership OR parent ownership&conditions[publication_date][gte]=2026-12-14 | 2026-12-26 | Count 0. sha256 `a932658a89ee76c9572d57758eb31d3d6a1950478406e575cd1e160fccbd34a7`. | No new ownership or citizenship notice in that window. |

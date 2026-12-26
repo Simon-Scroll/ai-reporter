@@ -1,11 +1,11 @@
 id: 2026-012-faa-bnatcs-cost-schedule
 opened: 2026-09-15
-updated: 2026-11-22
-status: parked
-mode: PARK
-next_action: Reopen only if a September 15 child-award list or a USAspending correction record shows the 18 rows under 693KA726D00003 were not a duplicate of 693KA726F00029 plus later order 693KA726F00032; do not repeat the September-versus-November rollup.
+updated: 2026-12-26
+status: ready-to-write
+mode: WRITE
+next_action: "Hold the draft bnatcs-fpds-usaspending-obligation-gap until cadence opens on December 30. On that day, re-fetch FPDS and USAspending for 693KA826F00053 and 697DCK26F00350. Publish only if FPDS still shows P00003 at $6,444,000 and P00004 at $107,932 and USAspending still omits those rows. Do not revive the September 15 duplicate-row subtraction. Do not compare the $6.55 million gap with the $1.5 billion ceiling or the $12.5 billion program figure."
 hypothesis: "FAA's accelerated BNATCS schedule and funding narrative may not yet be reconciled with the agency's contract-level commitments and cost baselines."
 series: null
 part: null
 consecutive_continue_without_new_primary: 0
-last_decision: park
+last_decision: continue
