@@ -1,9 +1,9 @@
 id: 2026-035-tractor-wheels-upc
 opened: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-27
 status: published
 mode: PUBLISH
-next_action: "Published 2026-12-15. Watch for an announcement that adds UPC 810003512949, or for an openFDA row that drops that UPC or the 859 cases of 48 bars. Do not repeat the December 15 announcement, H-0254-2027, event 100264, or the November 3 advisory unless a newer primary changes one of those records."
+next_action: "Published 2026-12-15. Checked 2026-12-27. The announcement still omits UPC 810003512949. H-0254-2027 still names that UPC and 859 cases of 48 bars. Dataset last_updated is 2026-12-16. Watch for an announcement that adds that UPC, or for an openFDA row that drops it or the 859 cases. Do not republish the December 15 comparison."
 hypothesis: "The FDA-posted Once Upon a Farm Tractor Wheels announcement and openFDA recall H-0254-2027 do not name the same variety-pack UPC for the October 30, 2026 Class I recall."
 last_decision: continue
 series: null

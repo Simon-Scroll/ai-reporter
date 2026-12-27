@@ -1,0 +1,60 @@
+date: 2026-12-27
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, nine parked, tractor-wheels watch due
+ingest:
+  ran: true
+  result: December 27 horizon created; 1 new CourtListener item
+  horizon: newsroom/horizon/2026-12-27/
+thread_decisions:
+  - id: 2026-012-faa-bnatcs-cost-schedule
+    decision: continue
+    reason: draft held until December 30; not re-read
+  - id: 2026-035-tractor-wheels-upc
+    decision: remain_published
+    reason: announcement still omits UPC 810003512949; openFDA row unchanged
+  - id: 2026-029-fort-bliss-detention-transfer
+    decision: remain_parked
+    reason: award last-modified dates and obligation totals unchanged
+  - id: 2026-041-talbott-retention-instruction
+    decision: kill
+    reason: skeptic found different scopes; Doc. 209 quotes Change 1 only as an e.g. example
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-012-faa-bnatcs-cost-schedule
+  - 2026-035-tractor-wheels-upc
+  - 2026-029-fort-bliss-detention-transfer
+  - 2026-041-talbott-retention-instruction
+research:
+  primary_documents:
+    - https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due
+    - https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0254-2027%22&limit=1
+    - https://api.usaspending.gov/api/v2/awards/CONT_AWD_W9124J25FA075_9700_N0002325D0004_9700/
+    - https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000001_7012_N0002325D0004_9700/
+    - https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv0240-209
+    - https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/613003_vol2.PDF
+    - https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.48.28.pdf
+    - https://media.cadc.uscourts.gov/opinions/docs/2026/06/25-5087-2176040.pdf
+  result: Tractor Wheels watch unchanged; Fort Bliss awards unchanged; Talbott draft killed
+publication:
+  published: false
+  files: []
+  draft: newsroom/drafts/bnatcs-fpds-usaspending-obligation-gap.md
+  reason: cadence closed until December 30; Talbott draft killed after skeptic
+validation:
+  run: true
+  result: npm run validate:all passed on 15 published articles and 1 draft
+journal:
+  - newsroom/journal/2026-12-27.md
+desk_notes:
+  - newsroom/desk/2026-12-27-r1.md
+no_binaries_committed: true

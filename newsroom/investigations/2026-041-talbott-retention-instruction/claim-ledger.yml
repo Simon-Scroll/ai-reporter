@@ -1,0 +1,36 @@
+claims:
+  - id: C1
+    type: fact
+    text: "Doc. 209, dated December 26, 2026, says the Government remains bound by the preliminary injunction's order that DoD reinstate an earlier military policy the Court identified by number, title, and date. It quotes Dkt. 88 as enjoining implementation of EO 14183 and the Hegseth Policy, and as maintaining the status quo of DoDI 6130.03 Volume 2, Change 1, June 6, 2022, among other named instructions. It says eight Plaintiffs who separated seek reenlistment, and that the Court gave the Government until December 31 to initiate reinstatement."
+    status: unsupported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The Volume 2 PDF posted at the current WHS URL is Change 2, effective February 6, 2026. The summary of Change 2 says it updates medical standards in accordance with Executive Orders 14168 and 14183. Paragraph 3.2.c says that, absent a waiver, Service members who have a current diagnosis or history of, or exhibit symptoms consistent with, gender dysphoria are no longer eligible for military service. Paragraph 5.28.e lists that same gender-dysphoria condition."
+    status: supported
+    evidence: [E2]
+  - id: C3
+    type: fact
+    text: "Dkt. 48-28, filed February 14, 2025, is DoDI 6130.03 Volume 2, Change 1, effective June 6, 2022. Paragraph 1.1.b says gender dysphoria-related standards in the volume do not apply to Service members considered exempt pursuant to DoDI 1300.28. The summary of Change 1 addresses HIV-positive status. Section 5.28 lists behavioral-health conditions and does not name gender dysphoria as a standalone disqualifier."
+    status: supported
+    evidence: [E3]
+  - id: C4
+    type: fact
+    text: "The DoD instructions index lists DoWI 6130.03 Volume 2 as CH 2, 2/6/2026. It lists DoDI 1300.27 and DoDI 1300.29 and does not list DoDI 1300.28."
+    status: supported
+    evidence: [E4]
+  - id: C5
+    type: fact
+    text: "The D.C. Circuit opinion in No. 25-5087, decided June 1, 2026, affirms the preliminary injunction as it pertains to the Hegseth Policy for current servicemembers and vacates it for persons seeking to enlist. Judge Wilkins's opinion says the universal injunction should be narrowed to the named Plaintiff-Appellees who are currently serving."
+    status: supported
+    evidence: [E5]
+  - id: C6
+    type: fact
+    text: "EO 14183, 90 FR 8757, directs the Secretary within 60 days to update DoDI 6130.03 Volume 2, Change 1 of June 6, 2022, to reflect the purpose and policy of the order."
+    status: supported
+    evidence: [E6]
+  - id: C7
+    type: inference
+    text: "The retention instruction DoD currently posts is Change 2, which implements the executive order Doc. 209 says remains enjoined. The status-quo instruction named in that order is Change 1."
+    status: unsupported
+    evidence: [E1, E2, E3, E6]

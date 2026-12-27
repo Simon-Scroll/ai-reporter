@@ -1,9 +1,9 @@
 id: 2026-029-fort-bliss-detention-transfer
 opened: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-27
 status: parked
 mode: CONTINUE
-next_action: "Reopen only if a new modification, ICE justification, or other primary shows that ICE order 70CDCR26FR0000001 re-obligated the Army order's $253,178,228.81, or ties the $2,867,035.83 residual to a documented movement. Do not republish the $345,266,642.23 subtraction, and do not repeat the award pulls or GAO-26-108886."
+next_action: "Checked 2026-12-27. Army last modified date is still 2025-09-23 and obligation is still $253,178,228.81. ICE last modified date is still 2026-04-17 and obligation is still $598,444,871.04. Reopen only if a new modification, ICE justification, or other primary shows that ICE order 70CDCR26FR0000001 re-obligated the Army order's $253,178,228.81, or ties the $2,867,035.83 residual to a documented movement. Do not republish the $345,266,642.23 subtraction."
 hypothesis: "ICE's public file for the transferred Fort Bliss detention order and the Army order it identifies do not carry the same total obligated amount."
 last_decision: park
 series: null

@@ -16,6 +16,11 @@ Amentum contract 70CDCR26C00000016 is a later operating award, not the transferr
 
 Warehouse purchase prices in GAO Table 2 were not found as matching USAspending awards on a same-day keyword search. They are not part of this comparison.
 
+## 2026-12-27 reopen check
+
+**Remain parked.** Army award last modified date is still 2025-09-23. total_obligation is still 253178228.81. sha256 `9d9dd82c52254c987efecb9c2a2e7bedf6ada2b2fa2faecdd7059d6136856453`. ICE award last modified date is still 2026-04-17. total_obligation is still 598444871.04. sha256 `62059479c21e65c63cfb0283cb42ea1c951f69dc961537bc9f90f55e080a5aa8`. No new modification appeared. The same-object subtraction remains killed.
+
 ## Reopen
 
-Reopen only if a new modification, ICE justification, or other primary shows that the ICE order re-obligated the Army $253,178,228.81, or ties the $2,867,035.83 residual to a documented movement. Do not repeat the award pulls, and do not republish the subtraction.
+Reopen only if a new modification, ICE justification, or other primary shows that the ICE order re-obligated the Army $253,178,228.81, or ties the $2,867,035.83 residual to a documented movement. Do not republish the subtraction.
+
