@@ -1,10 +1,10 @@
-# Horizon brief — 2026-12-27
+# Horizon brief — 2026-12-28
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 25 since 2026-12-26.
+0 new of 25 since 2026-12-27.
 
 - **8-K - IONIS PHARMACEUTICALS INC (0000874015) (Filer)**
   - when: 2026-12-23T17:27:01-05:00
@@ -56,7 +56,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Filed: 2026-12-23 AccNo: 0001213900-26-132611 Size: 287 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-0 new of 20 since 2026-12-26.
+0 new of 20 since 2026-12-27.
 
 - **Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities**
   - when: 2026-12-28
@@ -108,7 +108,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Federal Communications Commission — Proposed Rule — The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.
 
 ## gao
-0 new of 20 since 2026-12-26.
+0 new of 20 since 2026-12-27.
 
 - **Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response**
   - when: Tue, 22 Dec 2026 07:24:32 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
 
 ## doj-oig
-0 new of 10 since 2026-12-26.
+0 new of 10 since 2026-12-27.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,7 +216,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-26.
+0 new of 20 since 2026-12-27.
 
 - **H. Rept. 119-899 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE MIKE COLLINS**
   - when: 2026-11-24
@@ -280,9 +280,13 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Committee on Education and Workforce
 
 ## courtlistener
-1 new of 20 since 2026-12-26.
+1 new of 20 since 2026-12-27.
 
-- NEW · **Talbott v. Trump**
+- NEW · **Nicolas Talbott v. United States**
+  - when: 2026-12-27T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456467/nicolas-talbott-v-united-states/
+  - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT ____________ No. 26-5444 September Term, 2026 1:25-cv-00240-ACR Filed On: December 27, 2026 Nicolas Talbott, et al., Appellees v. United States of America Original document
+- **Talbott v. Trump**
   - when: 2026-12-26T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11456391/talbott-v-trump/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA NICOLAS TALBOTT, et al., Plaintiffs, v. Civil Action No. 25-cv-240-ACR UNITED STATES, et al., Defendants. MEMORANDUM OPINION AND ORDER The Government reads the preliminary injunction as permitting the very conduct it prohibits Original document
@@ -326,13 +330,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - when: 2026-12-23T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11454578/wailes-v-jefferson-county-public-schools/
   - Appellate Case: 25-1341 Document: 108-1 Date Filed: 12/23/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 23, 2026 Original document
-- **National Federation of Federal Employees, Iam, Afl-Cio v. United States Department of Agricu**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454641/national-federation-of-federal-employees-iam-afl-cio-v-united-states/
-  - FOR PUBLICATION FILED UNITED STATES COURT OF APPEALS DEC 23 2026 MOLLY C. DWYER, CLERK U.S. COURT OF APPEALS FOR THE NINTH CIRCUIT NATIONAL FEDERATION OF No. 26-8113 FEDERAL EMPLOYEES, IAM, AFL-CIO; Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-26.
+0 new of 22 since 2026-12-27.
 
 - **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16

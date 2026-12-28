@@ -1,6 +1,6 @@
 id: 2026-012-faa-bnatcs-cost-schedule
 opened: 2026-09-15
-updated: 2026-12-26
+updated: 2026-12-28
 status: ready-to-write
 mode: WRITE
 next_action: "Hold the draft bnatcs-fpds-usaspending-obligation-gap until cadence opens on December 30. On that day, re-fetch FPDS and USAspending for 693KA826F00053 and 697DCK26F00350. Publish only if FPDS still shows P00003 at $6,444,000 and P00004 at $107,932 and USAspending still omits those rows. Do not revive the September 15 duplicate-row subtraction. Do not compare the $6.55 million gap with the $1.5 billion ceiling or the $12.5 billion program figure."

@@ -1,0 +1,58 @@
+date: 2026-12-28
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, nine parked, NIH foreign-interference watch due
+ingest:
+  ran: true
+  result: December 28 horizon created; 1 new CourtListener item
+  horizon: newsroom/horizon/2026-12-28/
+thread_decisions:
+  - id: 2026-012-faa-bnatcs-cost-schedule
+    decision: continue
+    reason: draft held until December 30; not re-read
+  - id: 2026-024-nih-foreign-interference-data-continuity
+    decision: remain_published
+    reason: data page still reports 273 contacted cases through June 12, 2026
+  - id: 2026-010-dod-igsa-savings-verification
+    decision: remain_parked
+    reason: Federal Register search since December 23 returned count 0
+  - id: 2026-041-talbott-retention-instruction
+    decision: remain_killed
+    reason: stay denial still covers named plaintiffs; 2025 cancellation is department-wide
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-012-faa-bnatcs-cost-schedule
+  - 2026-024-nih-foreign-interference-data-continuity
+  - 2026-010-dod-igsa-savings-verification
+  - 2026-041-talbott-retention-instruction
+research:
+  primary_documents:
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/fi-data
+    - https://grants.nih.gov/policy-and-compliance/policy-topics/foreign-interference/notices-statements-reports
+    - https://media.cadc.uscourts.gov/orders/docs/2026/12/26-5444LDSN3.pdf
+    - https://www.esd.whs.mil/Directives/issuances/dodi/
+    - https://www.defense.gov/Portals/1/Spotlight/2025/Guidance_For_Federal_Policies/Prioritizing_Military_Excellence_and_Readiness_P&R_Guidance.pdf
+    - https://api.fda.gov/drug/enforcement.json?search=event_id:%22100417%22&limit=10
+  result: NIH watch unchanged; IGSA Federal Register check empty; Talbott stay denial not a same-object finding
+publication:
+  published: false
+  files: []
+  draft: newsroom/drafts/bnatcs-fpds-usaspending-obligation-gap.md
+  reason: cadence closed until December 30; NIH totals unchanged; Talbott stay denial not opened
+validation:
+  run: true
+  result: npm run validate:all passed on 15 published articles and 1 draft
+journal:
+  - newsroom/journal/2026-12-28.md
+desk_notes:
+  - newsroom/desk/2026-12-28-r1.md
+no_binaries_committed: true

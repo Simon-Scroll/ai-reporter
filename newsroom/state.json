@@ -21,12 +21,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-27",
+  "last_run": "2026-12-28",
   "last_mode": "CONTINUE",
-  "last_horizon": "2026-12-27",
+  "last_horizon": "2026-12-28",
   "last_published_at": "2026-12-24",
-  "last_journal": "newsroom/journal/2026-12-27.md",
-  "next_action": "One investigation is open: 2026-012-faa-bnatcs-cost-schedule, draft held until December 30. Do not spend the next run re-reading that draft before cadence opens. Do not revive the September 15 BNATCS subtraction. Do not revive the killed Talbott Change 1 versus Change 2 draft. The next due published watch is NIH foreign-interference data, last checked December 16. Leave the other parked investigations parked unless a record meets a reopen condition.",
-  "handoff": "December 27 ran the Tractor Wheels watch and found the missing UPC still missing. The Fort Bliss award dates and obligation totals were unchanged. A Talbott draft comparing the December 26 opinion with Volume 2 Change 2 was killed after a fresh skeptic found different scopes. One investigation is open. Nine remain parked.",
+  "last_journal": "newsroom/journal/2026-12-28.md",
+  "next_action": "One investigation is open: 2026-012-faa-bnatcs-cost-schedule, draft held until December 30. On that day, re-fetch FPDS and USAspending for 693KA826F00053 and 697DCK26F00350. Publish only if FPDS still shows P00003 at $6,444,000 and P00004 at $107,932 and USAspending still omits those rows. Do not revive the September 15 BNATCS subtraction. Do not revive the killed Talbott Change 1 versus Change 2 draft. The December 27 D.C. Circuit stay denial is not a same-object finding. The next due published watch is DHS grant review, last checked December 17. Leave the other parked investigations parked unless a record meets a reopen condition.",
+  "handoff": "December 28 ran the NIH foreign-interference watch and found 273 contacted cases unchanged. A parked IGSA check found no new Federal Register record. The December 27 D.C. Circuit stay denial was read and did not reopen the killed Talbott draft. One investigation is open. Nine remain parked.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

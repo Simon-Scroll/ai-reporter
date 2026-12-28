@@ -17,6 +17,10 @@ No retrieved record shows Change 2 applied to a covered plaintiff. The live disp
 - DoDI 1300.28 is absent from the current instructions index. The WHS PDF returned HTTP 404. The cancelled-issuances database requires a CAC. Absence is not proof of cancellation.
 - Dkt. 88 is not public on ECF.
 
+## 2026-12-28 horizon check
+
+**Remain killed.** D.C. Circuit No. 26-5444, filed December 27, 2026, denied a stay. The per curiam says the December 17 directive reiterated applying DoDI 1300.28. The Walker concurrence describes orders covering certain plaintiffs. A February 26, 2025 P&R memorandum still posted on the department site cancels DoDI 1300.28 department-wide. Those records state different scopes. The current instructions index still omits 1300.28. The WHS PDF paths still return HTTP 404. The FOIA reading-room PDF is the September 4, 2020 issuance, not Change 1 of December 20, 2022. ECF Doc. 203 was not public. Absence of a posted file is not a finding. The killed draft is not revived.
+
 ## Do not revive
 
 Do not republish the Change 1 versus Change 2 comparison as a department-wide discrepancy. Reopen only with a new hypothesis and a primary showing that Change 2 was applied to a covered plaintiff.
