@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T07:02:12.577Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:01:15.479Z",
   "sources": [
     {
       "name": "sec-edgar",
-      "count": 25,
-      "new": 0,
+      "count": 26,
+      "new": 16,
       "error": null
     },
     {
@@ -29,13 +29,13 @@
     {
       "name": "govinfo-crpt",
       "count": 20,
-      "new": 0,
+      "new": 1,
       "error": null
     },
     {
       "name": "courtlistener",
       "count": 20,
-      "new": 1,
+      "new": 10,
       "error": null
     },
     {

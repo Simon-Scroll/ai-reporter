@@ -13,6 +13,10 @@ The primary documents now support a concise, labeled finding: GAO's 2025 USCIS t
 
 A changed current query used the broader keyword `Citizenship` and extended the period through November 10, 2026. It returned 19 older `22CICET` and `23CICET` awards and no newer 2025- or 2026-prefixed result. This does not supply the 111 USCIS identifiers or explain the mismatch, so the follow-up does not move to a new series part. Continue to wait for award identifiers, transaction histories, or an official reporting explanation; do not repeat the same query without a changed filter question.
 
+## 2026-12-29 watch check
+
+The check asked whether assistance listing 97.010 shows any DHS grant action after December 17, whether a 25CICET or 26CICET award is now in the public file, and whether the Federal Register has a new CICET notice. The award search for December 18 through December 29 returned no results. Both keyword searches were empty. The Federal Register count was 0. No series part. Do not repeat this window unless a new award identifier or a termination-coded deobligation appears.
+
 ## 2026-12-17 watch check
 
 The check asked whether assistance listing 97.010 shows any DHS grant action after December 6, and whether the Federal Register has a new CICET notice. The award search for December 7 through December 17 returned no results. The Federal Register count was 0. No 25CICET or 26CICET award, and no new termination-coded deobligation, appeared. No series part. Do not repeat this window unless a new award identifier or a termination-coded deobligation appears.

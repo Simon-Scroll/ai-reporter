@@ -1,0 +1,41 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The December 1, 2026 Form 8-K, Item 4.02, says the restatement is not expected to affect the company's total assets, cash, or net cash used in operating activities or provided by financing activities for either year."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "The October 13, 2026 Form 10-K prints, for the year ended June 30, 2025, net cash used in operating activities of $411,177, proceeds from short term note payable of $569,200, net cash provided by financing activities of $462,865, and a net increase in cash of $51,688. Cash at June 30, 2025 is $60,144. MD&A says fiscal 2025 interest paid was $20,016."
+    status: supported
+    evidence: [E2]
+  - id: C3
+    type: fact
+    text: "The December 28, 2026 Form 10-K/A explanatory note says the restatement has no effect on total assets, cash, net cash used in operating activities or net cash provided by financing activities for either year."
+    status: supported
+    evidence: [E3]
+  - id: C4
+    type: fact
+    text: "The restated cash-flow statement prints, for the year ended June 30, 2025, net cash used in operating activities of $351,977, proceeds from short term note payable of $510,000, net cash provided by financing activities of $403,665, and a net increase in cash of $51,688. Cash at June 30, 2025 remains $60,144. MD&A says fiscal 2025 interest paid was $48,679, as restated."
+    status: supported
+    evidence: [E3]
+  - id: C5
+    type: inference
+    text: "Fiscal 2025 operating cash use and financing cash each differ by $59,200. Those are desk calculations: 411,177 minus 351,977, and 462,865 minus 403,665. Short-term note proceeds differ by the same $59,200."
+    status: supported
+    evidence: [E2, E3]
+  - id: C6
+    type: fact
+    text: "Note 2 of the Form 10-K/A says the restatement does not affect cash for either year, or fiscal 2026 operating or financing cash, and that the fiscal 2025 original-issue-discount correction reduces both fiscal 2025 cash-flow totals by $59,200, from $411,177 to $351,977 and from $462,865 to $403,665."
+    status: supported
+    evidence: [E3]
+  - id: C7
+    type: fact
+    text: "Both the original Form 10-K and the Form 10-K/A print fiscal 2026 net cash used in operating activities of $913,888 and net cash provided by financing activities of $875,956. Both print total assets of $30,252 at June 30, 2026 and cash of $22,212."
+    status: supported
+    evidence: [E2, E3]
+  - id: C8
+    type: fact
+    text: "The Form 10-K/A reports restated fiscal 2026 results as a net loss of $853,239, against net income of $856,102 in the original filing, and restated current liabilities of $4,541,929 at June 30, 2026, against $1,981,544. The company reported no revenue from TruContext or any other product in fiscal 2026 or 2025."
+    status: supported
+    evidence: [E2, E3]

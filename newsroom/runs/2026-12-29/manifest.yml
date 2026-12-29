@@ -1,0 +1,58 @@
+date: 2026-12-29
+mode: CONTINUE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: one open investigation, nine parked, DHS grant-review watch due
+ingest:
+  ran: true
+  result: December 29 horizon created; 16 new SEC items, 1 new congressional report, 10 new CourtListener items
+  horizon: newsroom/horizon/2026-12-29/
+thread_decisions:
+  - id: 2026-012-faa-bnatcs-cost-schedule
+    decision: continue
+    reason: draft held until December 30; not re-read
+  - id: 2026-014-dhs-grant-review
+    decision: remain_published
+    reason: no 97.010 action after December 17 and no 25CICET or 26CICET award
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: CRS RL32418 still the January 26, 2026 edition
+  - id: 2026-042-visium-fy2025-cash-flow
+    decision: kill
+    reason: Note 2 of the December 28 Form 10-K/A already prints the fiscal 2025 cash-flow change
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-012-faa-bnatcs-cost-schedule
+  - 2026-014-dhs-grant-review
+  - 2026-005-navy-submarine-maintenance
+  - 2026-042-visium-fy2025-cash-flow
+research:
+  primary_documents:
+    - https://api.usaspending.gov/api/v2/search/spending_by_award/
+    - https://www.congress.gov/crs_external_products/RL/HTML/RL32418.html
+    - https://www.sec.gov/Archives/edgar/data/1082733/000165495426010838/vism_10ka.htm
+    - https://www.sec.gov/Archives/edgar/data/1082733/000165495426008927/vism_10k.htm
+    - https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm
+    - https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2023cv0329-65
+  result: DHS watch unchanged; CRS edition unchanged; Visium draft killed as a recap of Note 2
+publication:
+  published: false
+  files: []
+  draft: newsroom/drafts/bnatcs-fpds-usaspending-obligation-gap.md
+  reason: cadence closed until December 30; DHS totals unchanged; Visium draft killed
+validation:
+  run: true
+  result: npm run validate:all passed on 15 published articles and 1 draft
+journal:
+  - newsroom/journal/2026-12-29.md
+desk_notes:
+  - newsroom/desk/2026-12-29-r1.md
+no_binaries_committed: true

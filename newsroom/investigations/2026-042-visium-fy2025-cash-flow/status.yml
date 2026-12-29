@@ -1,0 +1,11 @@
+id: 2026-042-visium-fy2025-cash-flow
+opened: 2026-12-29
+updated: 2026-12-29
+status: killed
+mode: KILL
+next_action: "Killed 2026-12-29. Do not revive the claim that Visium hid a $59,200 fiscal 2025 cash-flow change. Note 2 of the December 28 Form 10-K/A already prints the move from $411,177 to $351,977 and from $462,865 to $403,665. A later investigation needs a new hypothesis and a primary that changes those restated totals or reprints a live either-year sentence after that note."
+hypothesis: "Visium's December 1 non-reliance notice and the December 28 amendment's explanatory note both say the restatement does not change operating or financing cash for either year, while the restated fiscal 2025 cash-flow statement reduces both totals by $59,200."
+series: null
+part: null
+consecutive_continue_without_new_primary: 0
+last_decision: kill

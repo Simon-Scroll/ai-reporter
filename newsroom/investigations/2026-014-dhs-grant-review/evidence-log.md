@@ -49,3 +49,7 @@
 ## E8 — Assistance listing 97.010 after December 6
 
 - `evidence/2026-12-17-aln-97010-window.md` — actions from December 7 through December 17 on listing 97.010 returned no awards. A Federal Register search for CICET since December 7 returned count 0. The published article was not changed.
+
+## E9 — Assistance listing 97.010 after December 17
+
+- `evidence/2026-12-29-aln-97010-window.md` — actions from December 18 through December 29 on listing 97.010 returned no awards. Keyword searches for 25CICET and 26CICET through December 29 returned no awards. A Federal Register search for CICET since December 18 returned count 0. The published article was not changed.

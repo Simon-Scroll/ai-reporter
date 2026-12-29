@@ -1,62 +1,62 @@
-# Horizon brief — 2026-12-28
+# Horizon brief — 2026-12-29
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-0 new of 25 since 2026-12-27.
+16 new of 26 since 2026-12-28.
 
-- **8-K - IONIS PHARMACEUTICALS INC (0000874015) (Filer)**
-  - when: 2026-12-23T17:27:01-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/0001140361-26-049478-index.htm
-  - Filed: 2026-12-23 AccNo: 0001140361-26-049478 Size: 152 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- **8-K - Legacy Education Inc. (0001836754) (Filer)**
-  - when: 2026-12-23T17:25:27-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/0001493152-26-058236-index.htm
-  - Filed: 2026-12-23 AccNo: 0001493152-26-058236 Size: 11 MB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - Kairos Pharma, LTD. (0001962011) (Filer)**
-  - when: 2026-12-23T17:25:14-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1962011/000149315226058235/0001493152-26-058235-index.htm
-  - Filed: 2026-12-23 AccNo: 0001493152-26-058235 Size: 228 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - G-INFRA LP (0002060192) (Filer)**
-  - when: 2026-12-23T17:24:46-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2060192/000119312526508838/0001193125-26-508838-index.htm
-  - Filed: 2026-12-23 AccNo: 0001193125-26-508838 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure
-- **8-K - G-Private Equity LP (0002060316) (Filer)**
-  - when: 2026-12-23T17:23:14-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2060316/000119312526508834/0001193125-26-508834-index.htm
-  - Filed: 2026-12-23 AccNo: 0001193125-26-508834 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure
-- **8-K - Commerce.com, Inc. (0001626450) (Filer)**
-  - when: 2026-12-23T17:22:51-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm
-  - Filed: 2026-12-23 AccNo: 0001193125-26-508832 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - ALICO, INC. (0000003545) (Filer)**
-  - when: 2026-12-23T17:21:13-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/3545/000119312526508828/0001193125-26-508828-index.htm
-  - Filed: 2026-12-23 AccNo: 0001193125-26-508828 Size: 132 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
-- **8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)**
-  - when: 2026-12-23T17:20:14-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm
-  - Filed: 2026-12-23 AccNo: 0001213900-26-132617 Size: 323 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- **8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)**
-  - when: 2026-12-23T17:20:14-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm
-  - Filed: 2026-12-23 AccNo: 0001213900-26-132618 Size: 333 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- **8-K - SUI Group Holdings Ltd. (0001425355) (Filer)**
-  - when: 2026-12-23T17:18:34-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm
-  - Filed: 2026-12-23 AccNo: 0001140361-26-049475 Size: 966 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 5.05: Amendments to the Registrant's Code of Ethics, or Waiver of a Provision of the Code of Ethics Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- **8-K - DAILY JOURNAL CORP (0000783412) (Filer)**
-  - when: 2026-12-23T17:17:58-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm
-  - Filed: 2026-12-23 AccNo: 0001437749-26-040702 Size: 360 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits
-- **8-K - iSpecimen Inc. (0001558569) (Filer)**
-  - when: 2026-12-23T17:16:51-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1558569/000121390026132611/0001213900-26-132611-index.htm
-  - Filed: 2026-12-23 AccNo: 0001213900-26-132611 Size: 287 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - AI Financial Corp (0000862861) (Filer)**
+  - when: 2026-12-28T17:29:04-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/0001493152-26-058522-index.htm
+  - Filed: 2026-12-28 AccNo: 0001493152-26-058522 Size: 280 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - NRX Pharmaceuticals, Inc. (0001719406) (Filer)**
+  - when: 2026-12-28T17:27:58-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/0001437749-26-040778-index.htm
+  - Filed: 2026-12-28 AccNo: 0001437749-26-040778 Size: 211 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Swarmer, Inc (0002092574) (Filer)**
+  - when: 2026-12-28T17:27:26-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2092574/000110465926141047/0001104659-26-141047-index.htm
+  - Filed: 2026-12-28 AccNo: 0001104659-26-141047 Size: 228 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - PERPETUA RESOURCES CORP. (0001526243) (Filer)**
+  - when: 2026-12-28T17:26:33-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/0001104659-26-141046-index.htm
+  - Filed: 2026-12-28 AccNo: 0001104659-26-141046 Size: 330 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - DAWSON GEOPHYSICAL CO (0000799165) (Filer)**
+  - when: 2026-12-28T17:24:21-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/799165/000110465926141045/0001104659-26-141045-index.htm
+  - Filed: 2026-12-28 AccNo: 0001104659-26-141045 Size: 198 KB Item 5.07: Submission of Matters to a Vote of Security Holders
+- NEW · **8-K - KKR Infrastructure Conglomerate LLC (0001948056) (Filer)**
+  - when: 2026-12-28T17:20:26-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1948056/000194805626000098/0001948056-26-000098-index.htm
+  - Filed: 2026-12-28 AccNo: 0001948056-26-000098 Size: 137 KB Item 3.02: Unregistered Sales of Equity Securities
+- NEW · **8-K - Kairos Pharma, LTD. (0001962011) (Filer)**
+  - when: 2026-12-28T17:20:15-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1962011/000149315226058514/0001493152-26-058514-index.htm
+  - Filed: 2026-12-28 AccNo: 0001493152-26-058514 Size: 228 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Southland Holdings, Inc. (0001883814) (Filer)**
+  - when: 2026-12-28T17:19:41-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1883814/000182912626013861/0001829126-26-013861-index.htm
+  - Filed: 2026-12-28 AccNo: 0001829126-26-013861 Size: 280 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - GameSquare Holdings, Inc. (0001714562) (Filer)**
+  - when: 2026-12-28T17:19:13-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1714562/000149315226058513/0001493152-26-058513-index.htm
+  - Filed: 2026-12-28 AccNo: 0001493152-26-058513 Size: 209 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - SILVER BOW MINING CORP. (0002067674) (Filer)**
+  - when: 2026-12-28T17:17:31-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2067674/000153949726003420/0001539497-26-003420-index.htm
+  - Filed: 2026-12-28 AccNo: 0001539497-26-003420 Size: 587 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.03: Material Modifications to Rights of Security Holders Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Expion Energy, Inc. (0001894954) (Filer)**
+  - when: 2026-12-28T17:16:50-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1894954/000190359626000463/0001903596-26-000463-index.htm
+  - Filed: 2026-12-28 AccNo: 0001903596-26-000463 Size: 318 KB Item 2.01: Completion of Acquisition or Disposition of Assets Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - AXE COMPUTE INC. (0001446159) (Filer)**
+  - when: 2026-12-28T17:15:16-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/0001171843-26-008281-index.htm
+  - Filed: 2026-12-28 AccNo: 0001171843-26-008281 Size: 184 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-0 new of 20 since 2026-12-27.
+0 new of 20 since 2026-12-28.
 
 - **Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities**
   - when: 2026-12-28
@@ -108,7 +108,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Federal Communications Commission — Proposed Rule — The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.
 
 ## gao
-0 new of 20 since 2026-12-27.
+0 new of 20 since 2026-12-28.
 
 - **Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response**
   - when: Tue, 22 Dec 2026 07:24:32 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
 
 ## doj-oig
-0 new of 10 since 2026-12-27.
+0 new of 10 since 2026-12-28.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,8 +216,13 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-0 new of 20 since 2026-12-27.
+1 new of 20 since 2026-12-28.
 
+- NEW · **H. Rept. 119-896 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE JIMMY GOMEZ**
+  - when: 2026-11-24
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt896
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt896/pdf/CRPT-119hrpt896.pdf
+  - Committee on Ethics
 - **H. Rept. 119-899 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE MIKE COLLINS**
   - when: 2026-11-24
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt899
@@ -273,16 +278,51 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt159
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt159/pdf/CRPT-119srpt159.pdf
   - Committee on Commerce, Science, and Transportation
-- **H. Rept. 119-870 — LESS BUREAUCRACY, BETTER FOREIGN MEDICAL ACCREDITATION ACT**
-  - when: 2026-11-05
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt870
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt870/pdf/CRPT-119hrpt870.pdf
-  - Committee on Education and Workforce
 
 ## courtlistener
-1 new of 20 since 2026-12-27.
+10 new of 20 since 2026-12-28.
 
-- NEW · **Nicolas Talbott v. United States**
+- NEW · **United States v. Alexander**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456538/united-states-v-alexander/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT UNITED STATES OF AMERICA, No. 24-5052 D.C. No. Plaintiff - Appellee, 4:21-cr-02972- v. JAS-EJM-1 MAURICE FITZGERALD ALEXANDER, Jr., AKA Maurice Fitzgerald Alexander, OPINION Original document
+- NEW · **DeSelle v. Lafayette City-Parish**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456673/deselle-v-lafayette-city-parish/
+  - Case: 26-30179 Document: 56-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED Original document
+- NEW · **Santiago-Cortes v. Commonwealth of Puerto Rico**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456505/santiago-cortes-v-commonwealth-of-puerto-rico/
+  - United States Court of Appeals For the First Circuit No. 24-1875 LUIS SANTIAGO-CORTÉS, Plaintiff, Appellant, v. COMMONWEALTH OF PUERTO RICO; PUERTO RICO POLICE DEPARTMENT; DAVID E. BEAUCHAMP-PAGAN, Defendants, Appellees, INSURANCE COMPANY XYZ; COMPANY ABC; JANE DOE, Defendants. APPEAL FROM THE UNITED Original document
+- NEW · **Willowbend at Marion LLC v. Rebecca Adelman**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456507/willowbend-at-marion-llc-v-rebecca-adelman/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3238 ___________________________ Willowbend at Marion LLC, doing business as Willowbend Healthcare and Rehabilitation; Arkansas Elder Outreach of Little Rock, Inc.; AEO Holdings, LLC; Marion Healthcare Arkansas, LLC; Douglas M. Walsh; Jude C. Sittig; Todd C. Cole; Jennifer R. Taylor Original document
+- NEW · **Fisher v. Yellen**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456574/fisher-v-yellen/
+  - Original document
+- NEW · **Tarver v. Hernandez**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456670/tarver-v-hernandez/
+  - Case: 26-40070 Document: 67-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED Original document
+- NEW · **United States v. Zavion McGee**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456509/united-states-v-zavion-mcgee/
+  - United States Court of Appeals For the Eighth Circuit ______________________________ No. 25-1264 ______________________________ United States of America Plaintiff - Appellee v. Zavion McGee Original document
+- NEW · **Bryan Pennington v. Carl Hefner**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456514/bryan-pennington-v-carl-hefner/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3374 ___________________________ Bryan O. Pennington; Tylla Pennington; B.P. 2, next friend Bryan O. Pennington; E.P., next friend Bryan O. Pennington; B.P. 1, next friend Bryan O. Pennington; S.P., next friend Bryan O. Pennington Original document
+- NEW · **United States v. Johnson**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456669/united-states-v-johnson/
+  - Case: 24-30442 Document: 150-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED December 28, 2026 Original document
+- NEW · **Roldan-Cruz v. Commonwealth of Puerto Rico**
+  - when: 2026-12-28T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11456506/roldan-cruz-v-commonwealth-of-puerto-rico/
+  - United States Court of Appeals For the First Circuit No. 24-1803 SYLVIA ROLDÁN-CRUZ, Plaintiff, Appellant, v. COMMONWEALTH OF PUERTO RICO; PUERTO RICO POLICE DEPARTMENT, Defendants, Appellees, AGENT SARMIENTO; AGENT SANTIAGO; AGENT PEÑA; AGENT ISAIAS ORTIZ VALENTIN; AGENT CARLOS CRUZ; INSURANCE COMPANY XYZ; COMPANY ABC; JOHN DOE; JANE DOE Original document
+- **Nicolas Talbott v. United States**
   - when: 2026-12-27T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11456467/nicolas-talbott-v-united-states/
   - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT ____________ No. 26-5444 September Term, 2026 1:25-cv-00240-ACR Filed On: December 27, 2026 Nicolas Talbott, et al., Appellees v. United States of America Original document
@@ -290,49 +330,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - when: 2026-12-26T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11456391/talbott-v-trump/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA NICOLAS TALBOTT, et al., Plaintiffs, v. Civil Action No. 25-cv-240-ACR UNITED STATES, et al., Defendants. MEMORANDUM OPINION AND ORDER The Government reads the preliminary injunction as permitting the very conduct it prohibits Original document
-- **United States v. Hockridge**
-  - when: 2026-12-24T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456182/united-states-v-hockridge/
-  - Case: 25-11332 Document: 108-1 Page: 1 Date Filed: 12/24/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 25-11332 December 24, 2026 Original document
-- **Generic Pharmaceuticals Pricing Antitrust v.**
-  - when: 2026-12-24T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456227/generic-pharmaceuticals-pricing-antitrust-v/
-  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT Nos. 25-2220 and 25-2222 In re: Generic Pharmaceuticals Pricing Antitrust Litigation In re: Clobetasol Cases (End-Payer) Wockhardt USA LLC; Morton Grove Pharmaceuticals, Inc.; Actavis Holdco U.S., Inc.; Actavis Pharma, Inc.; and Taro Pharmaceuticals U.S.A., Inc., Appellants in 25-2220 In re: Generic Pharmaceuticals Pricing Antitrust Litigation In re: Clomipramine Original document
-- **United States v. James Williams**
-  - when: 2026-12-24T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456117/united-states-v-james-williams/
-  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 24-2201 UNITED STATES OF AMERICA v. JAMES WILLIAMS, Appellant _____________________________ On Appeal from the U.S. District Court, M.D. Pa. Judge Robert D. Mariani, No. 3:21-cr-00034-001 Before: PORTER, MATEY, and AMBRO, Circuit Judges Submitted: June Original document
-- **Generic Pharmaceuticals Pricing Antitrust v.**
-  - when: 2026-12-24T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456118/generic-pharmaceuticals-pricing-antitrust-v/
-  - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT Nos. 25-2219 &amp; 25-2221 IN RE: GENERIC PHARMACEUTICALS PRICING ANTITRUST LITIGATION IN RE: CLOBETASOL CASES (DIRECT PURCHASER) WOCKHARDT USA LLC; MORTON GROVE PHARMACEUTICALS, INC.; AND ACTAVIS HOLDCO U.S., INC., Appellants in No. 25-2219 (No. 2:16-md-02724) IN RE: GENERIC PHARMACEUTICALS PRICING ANTITRUST Original document
-- **US, ex rel. Pacira BioSciences, Inc. v. QuVa Pharma, Inc.**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454770/us-ex-rel-pacira-biosciences-inc-v-quva-pharma-inc/
-  - United States Court of Appeals For the First Circuit No. 25-1973 UNITED STATES, ex rel. PACIRA BIOSCIENCES, INC., Plaintiff, Appellant, v. QUVA PHARMA, INC.; VENTIS PHARMA, INC.; NUBRATORI, INC., d/b/a Nubratori RX; NEPHRON STERILE COMPOUNDING CENTER, LLC; W. BRADLEY WORTHINGTON, Defendants, Appellees, NEPHRON PHARMACEUTICALS CORPORATION; INFUSYSTEM HOLDINGS Original document
-- **RK Holdings LLP v. Seth Grebbien**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454639/rk-holdings-llp-v-seth-grebbien/
-  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 25-3226 RK HOLDINGS LLP, doing business as Rural King, Petitioner-Appellant, v. SETH GREBBIEN, individually and on behalf of all others simi- larly situated, Respondent-Appellee. ____________________ Appeal Original document
-- **Ricardo Hernandez-Mendez v. Todd Blanche**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456239/ricardo-hernandez-mendez-v-todd-blanche/
-  - USCA4 Appeal: 25-2410 Doc: 50 Filed: 12/23/2026 Pg: 1 of 29 PUBLISHED UNITED STATES COURT OF APPEALS FOR THE FOURTH CIRCUIT No. 25-1648 RICARDO HERNANDEZ-MENDEZ, Petitioner, v. TODD BLANCHE, Attorney General, Respondent. Original document
-- **W.E.B. Production & Fabricating, Inc. v. Insurance Company of the West**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454638/web-production-fabricating-inc-v-insurance-company-of-the-west/
-  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 25-2823 W.E.B. PRODUCTION &amp; FABRICATING, INC., Plaintiff-Appellant, v. INSURANCE COMPANY OF THE WEST, Defendant-Appellee. ____________________ Appeal from the United States District Original document
-- **United States v. John Wheeler**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454642/united-states-v-john-wheeler/
-  - USCA11 Case: 24-14084 Document: 44-1 Date Filed: 12/23/2026 Page: 1 of 19 FOR PUBLICATION In the United States Court of Appeals For the Eleventh Circuit ____________________ No. 24-14084 ____________________ UNITED STATES OF AMERICA, Original document
-- **Wailes v. Jefferson County Public Schools**
-  - when: 2026-12-23T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11454578/wailes-v-jefferson-county-public-schools/
-  - Appellate Case: 25-1341 Document: 108-1 Date Filed: 12/23/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 23, 2026 Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-27.
+0 new of 22 since 2026-12-28.
 
 - **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16
