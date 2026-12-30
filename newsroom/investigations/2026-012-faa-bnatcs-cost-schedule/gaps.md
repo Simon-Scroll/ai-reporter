@@ -1,6 +1,11 @@
 # Gaps
 
+## 2026-12-30 decision
+
+**Published.** The December 30 re-fetch reproduced the December 26 comparison. FPDS latest obligation totals still sum to $321,696,257.12. USAspending child obligations still sum to $315,144,325.12. Sixteen orders match to the cent. The two dollar gaps remain $6,444,000 and $107,932. Combined gap $6,551,932. USAspending also omits 697DCK26F00265 P00005, a $0 change order that does not change the dollar totals. Account-funding rows stop at fiscal year 2026, month 12, and are not the finding. Do not revive the September 15 duplicate-row subtraction. Watch for a USAspending file that adds the missing modifications.
+
 ## 2026-12-26 decision
+
 
 **Reopened, written, held for cadence.** The November 22 rollup moved. USAspending now reports $315,144,325.12 obligated across the same 18 child orders. FPDS latest obligation totals sum to $321,696,257.12. Sixteen orders match to the cent. Two do not: 693KA826F00053 is $6,444,000 higher on FPDS, and 697DCK26F00350 is $107,932 higher on FPDS. Combined gap $6,551,932. The same-object test passes. The draft is held until December 30. Do not revive the September 15 duplicate-row subtraction. Do not treat the potential-value drop as a finding: later modifications removed directly allocated costs, and the potential fields match after FPDS pagination.
 

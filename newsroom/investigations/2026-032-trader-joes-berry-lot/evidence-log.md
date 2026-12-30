@@ -31,3 +31,7 @@ See `evidence/2026-12-06-openfda-event.md`. Byte-identical to the December 1 res
 ## Watch — 2026-12-18
 
 See `evidence/2026-12-18-watch.md`. Announcement and outbreak page still name lot 6 051 01 and February 20, 2028. H-0225-2027 still names lot 6 031 01 and January 31, 2028. openFDA last_updated is 2026-12-09.
+
+## Watch — 2026-12-30
+
+See `evidence/2026-12-30-watch.md`. Announcement and outbreak page still name lot 6 051 01 and February 20, 2028. H-0225-2027 still names lot 6 031 01 and January 31, 2028. openFDA last_updated is 2026-12-16.

@@ -1,115 +1,125 @@
-# Horizon brief — 2026-12-29
+# Horizon brief — 2026-12-30
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-16 new of 26 since 2026-12-28.
+19 new of 32 since 2026-12-29.
 
-- NEW · **8-K - AI Financial Corp (0000862861) (Filer)**
-  - when: 2026-12-28T17:29:04-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/0001493152-26-058522-index.htm
-  - Filed: 2026-12-28 AccNo: 0001493152-26-058522 Size: 280 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - NRX Pharmaceuticals, Inc. (0001719406) (Filer)**
-  - when: 2026-12-28T17:27:58-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/0001437749-26-040778-index.htm
-  - Filed: 2026-12-28 AccNo: 0001437749-26-040778 Size: 211 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Swarmer, Inc (0002092574) (Filer)**
-  - when: 2026-12-28T17:27:26-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2092574/000110465926141047/0001104659-26-141047-index.htm
-  - Filed: 2026-12-28 AccNo: 0001104659-26-141047 Size: 228 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - PERPETUA RESOURCES CORP. (0001526243) (Filer)**
-  - when: 2026-12-28T17:26:33-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/0001104659-26-141046-index.htm
-  - Filed: 2026-12-28 AccNo: 0001104659-26-141046 Size: 330 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - DAWSON GEOPHYSICAL CO (0000799165) (Filer)**
-  - when: 2026-12-28T17:24:21-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/799165/000110465926141045/0001104659-26-141045-index.htm
-  - Filed: 2026-12-28 AccNo: 0001104659-26-141045 Size: 198 KB Item 5.07: Submission of Matters to a Vote of Security Holders
-- NEW · **8-K - KKR Infrastructure Conglomerate LLC (0001948056) (Filer)**
-  - when: 2026-12-28T17:20:26-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1948056/000194805626000098/0001948056-26-000098-index.htm
-  - Filed: 2026-12-28 AccNo: 0001948056-26-000098 Size: 137 KB Item 3.02: Unregistered Sales of Equity Securities
-- NEW · **8-K - Kairos Pharma, LTD. (0001962011) (Filer)**
-  - when: 2026-12-28T17:20:15-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1962011/000149315226058514/0001493152-26-058514-index.htm
-  - Filed: 2026-12-28 AccNo: 0001493152-26-058514 Size: 228 KB Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Southland Holdings, Inc. (0001883814) (Filer)**
-  - when: 2026-12-28T17:19:41-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1883814/000182912626013861/0001829126-26-013861-index.htm
-  - Filed: 2026-12-28 AccNo: 0001829126-26-013861 Size: 280 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - GameSquare Holdings, Inc. (0001714562) (Filer)**
-  - when: 2026-12-28T17:19:13-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1714562/000149315226058513/0001493152-26-058513-index.htm
-  - Filed: 2026-12-28 AccNo: 0001493152-26-058513 Size: 209 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - SILVER BOW MINING CORP. (0002067674) (Filer)**
-  - when: 2026-12-28T17:17:31-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/2067674/000153949726003420/0001539497-26-003420-index.htm
-  - Filed: 2026-12-28 AccNo: 0001539497-26-003420 Size: 587 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.03: Material Modifications to Rights of Security Holders Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Expion Energy, Inc. (0001894954) (Filer)**
-  - when: 2026-12-28T17:16:50-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1894954/000190359626000463/0001903596-26-000463-index.htm
-  - Filed: 2026-12-28 AccNo: 0001903596-26-000463 Size: 318 KB Item 2.01: Completion of Acquisition or Disposition of Assets Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - AXE COMPUTE INC. (0001446159) (Filer)**
-  - when: 2026-12-28T17:15:16-05:00
-  - url: https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/0001171843-26-008281-index.htm
-  - Filed: 2026-12-28 AccNo: 0001171843-26-008281 Size: 184 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - TruGolf Holdings, Inc. (0001857086) (Filer)**
+  - when: 2026-12-29T17:30:18-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1857086/000149315226058622/0001493152-26-058622-index.htm
+  - Filed: 2026-12-29 AccNo: 0001493152-26-058622 Size: 224 KB Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - Local Bounti Corporation/DE (0001840780) (Filer)**
+  - when: 2026-12-29T17:30:14-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1840780/000162828026081436/0001628280-26-081436-index.htm
+  - Filed: 2026-12-29 AccNo: 0001628280-26-081436 Size: 207 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - MN8 Energy Holdings LLC (0002136853) (Filer)**
+  - when: 2026-12-29T17:29:08-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/0002136853-26-000017-index.htm
+  - Filed: 2026-12-29 AccNo: 0002136853-26-000017 Size: 508 KB Item 2.02: Results of Operations and Financial Condition
+- NEW · **8-K - Dream Finders Homes, Inc. (0001825088) (Filer)**
+  - when: 2026-12-29T17:28:51-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/0001628280-26-081433-index.htm
+  - Filed: 2026-12-29 AccNo: 0001628280-26-081433 Size: 1 MB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - First Breach, Inc. (0001892704) (Filer)**
+  - when: 2026-12-29T17:27:58-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1892704/000149315226058621/0001493152-26-058621-index.htm
+  - Filed: 2026-12-29 AccNo: 0001493152-26-058621 Size: 367 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - McKinley Acquisition Corp (0002067592) (Filer)**
+  - when: 2026-12-29T17:23:32-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/2067592/000121390026133627/0001213900-26-133627-index.htm
+  - Filed: 2026-12-29 AccNo: 0001213900-26-133627 Size: 414 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - CONSUMERS BANCORP INC /OH/ (0001006830) (Filer)**
+  - when: 2026-12-29T17:20:57-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1006830/000143774926040855/0001437749-26-040855-index.htm
+  - Filed: 2026-12-29 AccNo: 0001437749-26-040855 Size: 197 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - COLONY BANKCORP INC (0000711669) (Filer)**
+  - when: 2026-12-29T17:20:30-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/711669/000110465926141407/0001104659-26-141407-index.htm
+  - Filed: 2026-12-29 AccNo: 0001104659-26-141407 Size: 260 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - SILVER BULL RESOURCES, INC. (0001031093) (Filer)**
+  - when: 2026-12-29T17:17:15-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1031093/000107997326001666/0001079973-26-001666-index.htm
+  - Filed: 2026-12-29 AccNo: 0001079973-26-001666 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - WAFD INC (0000936528) (Filer)**
+  - when: 2026-12-29T17:17:09-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/936528/000114036126049763/0001140361-26-049763-index.htm
+  - Filed: 2026-12-29 AccNo: 0001140361-26-049763 Size: 310 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - BioNexus Gene Lab Corp (0001737523) (Filer)**
+  - when: 2026-12-29T17:15:41-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/1737523/000147793226007800/0001477932-26-007800-index.htm
+  - Filed: 2026-12-29 AccNo: 0001477932-26-007800 Size: 337 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits
+- NEW · **8-K - GEE Group Inc. (0000040570) (Filer)**
+  - when: 2026-12-29T17:15:29-05:00
+  - url: https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/0001477932-26-007799-index.htm
+  - Filed: 2026-12-29 AccNo: 0001477932-26-007799 Size: 388 KB Item 2.02: Results of Operations and Financial Condition
 
 ## federal-register
-0 new of 20 since 2026-12-28.
+20 new of 20 since 2026-12-29.
 
-- **Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional
-  - Federal Communications Commission — Proposed Rule — In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satel
-- **Agency Information Collection Activities: Proposed Collection Renewal; Comment Request**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26379/agency-information-collection-activities-proposed-collection-renewal-comment-request
-  - Federal Deposit Insurance Corporation — Notice — The FDIC, as part of its obligations under the Paperwork Reduction Act of 1995, invites the general public and other Federal agencies to take this opportunity to comment on the request to renew the existing information collections described below (OMB Control No. 3064-0143;-0182;-0204). The notices of proposed renewal for these information collections were previously published in the Federal Register on October 26, 2026, allowing for a 60-day comm
-- **Streamlined Option Rulemaking-Mid-Market-Non-Published Rates Negotiated Service Agreements**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26366/streamlined-option-rulemaking-mid-market-non-published-rates-negotiated-service-agreements
-  - Postal Regulatory Commission — Notice — The Commission is acknowledging a recent Postal Service filing requesting the Commission initiate a proceeding for a streamlined option rulemaking to support the establishment of a new non-published rates (NPR) product. This document informs the public of the filing, invites public comment, and takes other administrative steps.
-- **Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge
-  - Social Security Administration — Proposed Rule — We propose two changes to help standardize and streamline the process for requesting and scheduling a hearing before an administrative law judge (ALJ): requiring claimants to use our prescribed form or our designated online service portal to request a hearing, and requiring claimants to indicate any objection(s) or agreement to a manner of appearance when they request a hearing. We anticipate that these actions would not only standardize and strea
-- **Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26364/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest
-  - International Trade Commission — Notice — Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain LED Lighting Devices, Connected Lighting Systems, Products Containing the Same, and Components Thereof, DN 3962; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
-- **Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26363/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest
-  - International Trade Commission — Notice — Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semaglutide Compounds and Products Containing Same, DN 3961; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
-- **Agency Information Collection Activities: Proposed Collection; Comment Request; Disaster Assistance Registration**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26362/agency-information-collection-activities-proposed-collection-comment-request-disaster-assistance
-  - , Federal Emergency Management Agency — Notice — The Federal Emergency Management Agency (FEMA), as part of its ongoing commitment to managing paperwork and respondent requirements, invites the general public to take this opportunity to comment on an extension, with change, of a currently approved information collection. In accordance with the Paperwork Reduction Act of 1995, this notice seeks comments concerning the Disaster Assistance Registration collection instruments, which collect informat
-- **Magnuson-Stevens Fishery Conservation and Management Act Provisions; Atlantic Coastal Fisheries Cooperative Management Act Provisions; General Provisions for Domestic Fisheries; Application for Exempted Fishing Permits**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The Assistant Regional Administrator for Sustainable Fisheries, Greater Atlantic Region, NMFS, has made a preliminary determination that an Exempted Fishing Permit (EFP) application contains all of the required information and warrants further consideration. The EFP would allow federally permitted fishing vessels to fish outside fishery regulations in support of exempted fishing activities proposed by the Lobster Fou
-- **South Atlantic Fishery Management Council-Public Meetings**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26360/south-atlantic-fishery-management-council-public-meetings
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 40 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.
-- **Pacific Fishery Management Council; Public Meeting**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26359/pacific-fishery-management-council-public-meeting
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The Pacific Fishery Management Council (Pacific Council) will host an online meeting of the Area 2A Pacific halibut governmental management entities that is open to the public.
-- **South Atlantic Fishery Management Council-Public Meetings**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26358/south-atlantic-fishery-management-council-public-meetings
-  - Commerce Department, National Oceanic and Atmospheric Administration — Notice — The South Atlantic Fishery Management Council (Council) will hold a public hearing pertaining to Regulatory Amendment 38 to the Fishery Management Plan (FMP) for the Snapper Grouper Fishery in the South Atlantic Region.
-- **1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz) FNPRM; Correction**
-  - when: 2026-12-28
-  - url: https://www.federalregister.gov/documents/2026/12/28/2026-26357/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz-fnprm-correction
-  - Federal Communications Commission — Proposed Rule — The Federal Communications Commission is correcting a proposed rule document that was published in the Federal Register on December 21, 2026. The document contained errors in the DATES section, as detailed below.
+- NEW · **Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit
+  - Treasury Department, Internal Revenue Service — Rule — This document contains final regulations that relate to the allocation of foreign taxes of foreign corporations affected by the repeal of the one-month deferral election and to the disallowance of foreign tax credits on certain distributions of previously taxed earnings and profits. The final regulations affect taxpayers that operate in foreign countries through certain foreign corporations and taxpayers that claim the foreign tax credit.
+- NEW · **Transition Rule for Applying Section 951(a)(2)(B)**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b
+  - Treasury Department, Internal Revenue Service — Rule — This document contains final regulations regarding the transition rule for dividends that modifies the application of section 951(a)(2)(B) of the Internal Revenue Code (Code) for certain taxable years of foreign corporations beginning before January 1, 2026. The final regulations affect a United States shareholder's calculation of its pro rata share of a controlled foreign corporation's subpart F income and tested items in connection with ce
+- NEW · **Notice of Removal of Designated Chinese Military Company**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company
+  - Defense Department, — Notice — The Deputy Secretary of Defense has decided to delist the entity listed in the SUPPLEMENTARY INFORMATION section of this notice from the list of Chinese military companies operating in the United States, without prejudice to relisting the company on additional or supplementary grounds.
+- NEW · **Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the
+  - Federal Communications Commission — Proposed Rule — In this document, the Commission refreshes the record of WT Docket No. 25-217 to seek comment on whether and how the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) informs the outcome of the Federal Communications Commission's (Commission's) Further Notice of Proposed Rulemaking (FNPRM) and ongoing rulemaking proceeding that considers changes to the agency's National Historic Preservation Act (NHPA) framework.
+- NEW · **Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple
+  - Treasury Department — Notice — The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.
+- NEW · **Assistance to States for the Education of Children With Disabilities**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities
+  - Education Department — Proposed Rule — The Secretary of Education proposes to rescind the significant disproportionality regulations in a portion of title 34 of the Code of Federal Regulations (CFR). The Department proposes to rescind these regulations to remove the federal methodological mandate and related requirements adopted in 2016, reduce administrative and fiscal burdens on States and LEAs, and restore State flexibility to select reasonable, data-based methodologies for making meaningful
+- NEW · **Cut-to-Length Carbon Steel Plate From China, Russia, and Ukraine; Determinations**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26489/cut-to-length-carbon-steel-plate-from-china-russia-and-ukraine-determinations
+  - International Trade Commission — Notice
+- NEW · **Columbia Gas Transmission, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed Central Virginia Capacity Project**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26488/columbia-gas-transmission-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues
+  - Energy Department, Federal Energy Regulatory Commission — Notice
+- NEW · **Combined Notice of Filings**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26487/combined-notice-of-filings
+  - Energy Department, Federal Energy Regulatory Commission — Notice
+- NEW · **Combined Notice of Filings #1**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26486/combined-notice-of-filings-1
+  - Energy Department, Federal Energy Regulatory Commission — Notice
+- NEW · **Dominion Energy South Carolina, Inc.; Notice of Reasonable Period of Time for Water Quality Certification Application**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26485/dominion-energy-south-carolina-inc-notice-of-reasonable-period-of-time-for-water-quality
+  - Energy Department, Federal Energy Regulatory Commission — Notice
+- NEW · **General Index; Notice of Filing**
+  - when: 2026-12-29
+  - url: https://www.federalregister.gov/documents/2026/12/29/2026-26484/general-index-notice-of-filing
+  - Energy Department, Federal Energy Regulatory Commission — Notice
 
 ## gao
-0 new of 20 since 2026-12-28.
+2 new of 20 since 2026-12-29.
 
+- NEW · **Terrorist Watchlist: Key Issues for Federal Agencies and Congress**
+  - when: Tue, 29 Dec 2026 07:16:04 -0500
+  - url: https://www.gao.gov/products/gao-27-109578
+  - pdf: https://www.gao.gov/assets/gao-27-109578.pdf
+  - Federal agencies and nonfederal partners use the terrorist watchlist, also known as the Terrorist Screening Dataset, to identify those with a nexus to terrorism who may pose a threat to national security. Challenges with the terrorist watchlist remain as do opportunities for federal agencies and Congress to address them. The Big Picture More than 25 years after the attacks on 9/11, the United States remains vigilant against potential acts of terrorism. In 2003, Homeland Security Presidential D
+- NEW · **Railway Noise: Actions Would Help DOT More Effectively Address Community Impacts**
+  - when: Tue, 29 Dec 2026 07:06:35 -0500
+  - url: https://www.gao.gov/products/gao-27-108875
+  - pdf: https://www.gao.gov/assets/gao-27-108875.pdf
+  - What GAO Found Selected stakeholders have used a variety of measures to mitigate railway noise and vibration, including quiet zones, railway design and operations, and noise barriers. These mitigation measures can address noise and vibration from various sources, including horns and engine systems. For example, a local government in California established quiet zones—in which trains do not routinely sound the horn at public highway-rail grade crossings—which led to a decrease in noise complaint
 - **Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response**
   - when: Tue, 22 Dec 2026 07:24:32 -0500
   - url: https://www.gao.gov/products/gao-27-108624
@@ -160,19 +170,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - url: https://www.gao.gov/products/gao-27-108626
   - pdf: https://www.gao.gov/assets/gao-27-108626.pdf
   - What GAO Found Grantee organizations and federal agencies GAO interviewed identified several strengths and weaknesses of Grants.gov. For example, users appreciated that the website provided a central location to find federal grants and offered helpful training materials. However, officials from most federal grantmaking agencies GAO interviewed reported that communication with the Department of Health and Human Services (HHS), which manages Grants.gov, regarding updates to the website had not be
-- **Intercity Passenger Rail: Some Lessons from the Northeast Corridor Commission Are Applicable to the Midwest**
-  - when: Fri, 18 Dec 2026 07:07:09 -0500
-  - url: https://www.gao.gov/products/gao-27-109006
-  - pdf: https://www.gao.gov/assets/gao-27-109006.pdf
-  - What GAO Found Passenger rail service provides important mobility and economic benefits across the nation, including in the Midwest and on the Northeast Corridor between Washington, D.C. and Boston. Passenger rail service in the Midwest differs from that on the Northeast Corridor in terms of rail ownership and route structure. For example, private freight railroads own most of the Midwest rail infrastructure such as tracks and signals, while rail infrastructure in the Northeast Corridor is gene
-- **Generic Drugs: Considerations as HHS Takes Actions to Support Domestic Manufacturing**
-  - when: Fri, 18 Dec 2026 08:43:17 -0500
-  - url: https://www.gao.gov/products/gao-27-108791
-  - pdf: https://www.gao.gov/assets/gao-27-108791.pdf
-  - What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmace
 
 ## doj-oig
-0 new of 10 since 2026-12-28.
+0 new of 10 since 2026-12-29.
 
 - **Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients**
   - when: Thu, 17 Dec 2026 15:00:00 +0000
@@ -216,9 +216,9 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4
 
 ## govinfo-crpt
-1 new of 20 since 2026-12-28.
+0 new of 20 since 2026-12-29.
 
-- NEW · **H. Rept. 119-896 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE JIMMY GOMEZ**
+- **H. Rept. 119-896 — IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE JIMMY GOMEZ**
   - when: 2026-11-24
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt896
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt896/pdf/CRPT-119hrpt896.pdf
@@ -280,59 +280,59 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Committee on Commerce, Science, and Transportation
 
 ## courtlistener
-10 new of 20 since 2026-12-28.
+20 new of 20 since 2026-12-29.
 
-- NEW · **United States v. Alexander**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456538/united-states-v-alexander/
-  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT UNITED STATES OF AMERICA, No. 24-5052 D.C. No. Plaintiff - Appellee, 4:21-cr-02972- v. JAS-EJM-1 MAURICE FITZGERALD ALEXANDER, Jr., AKA Maurice Fitzgerald Alexander, OPINION Original document
-- NEW · **DeSelle v. Lafayette City-Parish**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456673/deselle-v-lafayette-city-parish/
-  - Case: 26-30179 Document: 56-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED Original document
-- NEW · **Santiago-Cortes v. Commonwealth of Puerto Rico**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456505/santiago-cortes-v-commonwealth-of-puerto-rico/
-  - United States Court of Appeals For the First Circuit No. 24-1875 LUIS SANTIAGO-CORTÉS, Plaintiff, Appellant, v. COMMONWEALTH OF PUERTO RICO; PUERTO RICO POLICE DEPARTMENT; DAVID E. BEAUCHAMP-PAGAN, Defendants, Appellees, INSURANCE COMPANY XYZ; COMPANY ABC; JANE DOE, Defendants. APPEAL FROM THE UNITED Original document
-- NEW · **Willowbend at Marion LLC v. Rebecca Adelman**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456507/willowbend-at-marion-llc-v-rebecca-adelman/
-  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3238 ___________________________ Willowbend at Marion LLC, doing business as Willowbend Healthcare and Rehabilitation; Arkansas Elder Outreach of Little Rock, Inc.; AEO Holdings, LLC; Marion Healthcare Arkansas, LLC; Douglas M. Walsh; Jude C. Sittig; Todd C. Cole; Jennifer R. Taylor Original document
-- NEW · **Fisher v. Yellen**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456574/fisher-v-yellen/
-  - Original document
-- NEW · **Tarver v. Hernandez**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456670/tarver-v-hernandez/
-  - Case: 26-40070 Document: 67-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED Original document
-- NEW · **United States v. Zavion McGee**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456509/united-states-v-zavion-mcgee/
-  - United States Court of Appeals For the Eighth Circuit ______________________________ No. 25-1264 ______________________________ United States of America Plaintiff - Appellee v. Zavion McGee Original document
-- NEW · **Bryan Pennington v. Carl Hefner**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456514/bryan-pennington-v-carl-hefner/
-  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3374 ___________________________ Bryan O. Pennington; Tylla Pennington; B.P. 2, next friend Bryan O. Pennington; E.P., next friend Bryan O. Pennington; B.P. 1, next friend Bryan O. Pennington; S.P., next friend Bryan O. Pennington Original document
-- NEW · **United States v. Johnson**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456669/united-states-v-johnson/
-  - Case: 24-30442 Document: 150-1 Page: 1 Date Filed: 12/28/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED December 28, 2026 Original document
-- NEW · **Roldan-Cruz v. Commonwealth of Puerto Rico**
-  - when: 2026-12-28T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456506/roldan-cruz-v-commonwealth-of-puerto-rico/
-  - United States Court of Appeals For the First Circuit No. 24-1803 SYLVIA ROLDÁN-CRUZ, Plaintiff, Appellant, v. COMMONWEALTH OF PUERTO RICO; PUERTO RICO POLICE DEPARTMENT, Defendants, Appellees, AGENT SARMIENTO; AGENT SANTIAGO; AGENT PEÑA; AGENT ISAIAS ORTIZ VALENTIN; AGENT CARLOS CRUZ; INSURANCE COMPANY XYZ; COMPANY ABC; JOHN DOE; JANE DOE Original document
-- **Nicolas Talbott v. United States**
-  - when: 2026-12-27T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456467/nicolas-talbott-v-united-states/
-  - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT ____________ No. 26-5444 September Term, 2026 1:25-cv-00240-ACR Filed On: December 27, 2026 Nicolas Talbott, et al., Appellees v. United States of America Original document
-- **Talbott v. Trump**
-  - when: 2026-12-26T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11456391/talbott-v-trump/
-  - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA NICOLAS TALBOTT, et al., Plaintiffs, v. Civil Action No. 25-cv-240-ACR UNITED STATES, et al., Defendants. MEMORANDUM OPINION AND ORDER The Government reads the preliminary injunction as permitting the very conduct it prohibits Original document
+- NEW · **Brinkerhoff Restaurants v. Castle Pines Golf Club**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457143/brinkerhoff-restaurants-v-castle-pines-golf-club/
+  - Appellate Case: 25-1032 Document: 53-1 Date Filed: 12/29/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 29, 2026 Original document
+- NEW · **Stenson Tamaddon, LLC v. United States Internal Revenue Service**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457064/stenson-tamaddon-llc-v-united-states-internal-revenue-service/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT STENSON TAMADDON, LLC, No. 25-4217 D.C. No. Plaintiff - Appellant, 2:24-cv-01123- SPL v. UNITED STATES INTERNAL REVENUE SERVICE; UNITED OPINION STATES OF AMERICA; UNITED STATES DEPARTMENT OF THE TREASURY, in his official Original document
+- NEW · **Daniel Betty v. United States**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457337/daniel-betty-v-united-states/
+  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 23-1507 DANIEL A. BETTY, Petitioner-Appellant, v. UNITED STATES OF AMERICA, Respondent-Appellee. ____________________ Appeal from the United States District Court for the Central Original document
+- NEW · **United States v. Darion Halliburton**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457054/united-states-v-darion-halliburton/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-3263 ___________________________ United States of America, lllllllllllllllllllllPlaintiff - Appellee, v. Darion Martez Halliburton, lllllllllllllllllllllDefendant - Appellant Original document
+- NEW · **Sadam Ali v. Todd Blanche**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457504/sadam-ali-v-todd-blanche/
+  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 26-2944 SADAM KHALIF ALI, Petitioner-Appellant, v. TODD W. BLANCHE, et al., Respondents-Appellees. ____________________ Appeal from the United States District Court for Original document
+- NEW · **B.P. v. Burkburnett Indep Sch Dist**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457566/bp-v-burkburnett-indep-sch-dist/
+  - Case: 25-10962 Document: 97-1 Page: 1 Date Filed: 12/29/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals Fifth Circuit ____________ FILED December 29, 2026 No. 25-10962 Original document
+- NEW · **United States v. Emmanuel Howard**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457005/united-states-v-emmanuel-howard/
+  - In the United States Court of Appeals For the Seventh Circuit ____________________ Nos. 24-3343 &amp; 25-1002 UNITED STATES OF AMERICA, Plaintiﬀ-Appellee, v. EVANDER A. JORDAN and EMMANUEL LANCE HOWARD, Defendants-Appellants. ____________________ Appeals from the United States District Original document
+- NEW · **Mostafa v. Blanche**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457342/mostafa-v-blanche/
+  - Appellate Case: 25-1454 Document: 52 Date Filed: 12/29/2026 Page: 1 FILED United States Court of Appeals PUBLISH Tenth Circuit UNITED STATES COURT OF APPEALS December 29, 2026 Original document
+- NEW · **John Hassett v. UAL**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457006/john-hassett-v-ual/
+  - In the United States Court of Appeals For the Seventh Circuit ____________________ No. 25-3253 JOHN HASSETT, Plaintiﬀ-Appellant, v. UNITED AIRLINES, INC., Defendant-Appellee. ____________________ Appeal from the United States District Court for the Northern Original document
+- NEW · **United States v. Carl Von Garrett**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457055/united-states-v-carl-von-garrett/
+  - United States Court of Appeals For the Eighth Circuit ___________________________ No. 25-2793 ___________________________ United States of America Plaintiff - Appellee v. Carl Von Garrett Defendant - Appellant ___________________________ No. 25-2854 ___________________________ United States of America Plaintiff - Appellee Original document
+- NEW · **Emilia Kuentz v. CACI International Inc.**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457065/emilia-kuentz-v-caci-international-inc/
+  - United States Court of Appeals FOR THE DISTRICT OF COLUMBIA CIRCUIT Argued September 10, 2026 Decided December 29, 2026 No. 25-7171 EMILIA KUENTZ AND THOMAS CARPENTER, INDIVIDUALLY AND ON BEHALF OF ALL OTHERS SIMILARLY SITUATED, APPELLANTS v. CACI INTERNATIONAL INC., ET AL., APPELLEES Appeal from the United States District Court for the District Original document
+- NEW · **United States v. King**
+  - when: 2026-12-29T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11457062/united-states-v-king/
+  - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT UNITED STATES OF AMERICA, No. 24-6992 Plaintiff-Appellee, D.C. No. 2:20-cv- 00344-JAD-DJA v. OPINION KENTON HARDY KING, Defendant-Appellant. Appeal from the United States District Court for the District Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-28.
+0 new of 22 since 2026-12-29.
 
 - **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16

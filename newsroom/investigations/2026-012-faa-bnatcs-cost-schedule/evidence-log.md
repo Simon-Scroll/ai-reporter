@@ -65,6 +65,14 @@
 - Excerpt: FPDS latest totals sum to $321,696,257.12. USAspending child obligations sum to $315,144,325.12. Sixteen orders match. The two gaps are $6,444,000 and $107,932.
 - Boundary: Account-obligation fields match the lower USAspending award totals. They do not match the FPDS totals.
 
+## E10 — FPDS and USAspending obligation totals, 30 December 2026
+
+- See `evidence/2026-12-30-fpds-usaspending-obligation-gap.md`
+- Retrieved: 2026-12-30
+- Locator: FPDS P00003 on 693KA826F00053 and P00004 on 697DCK26F00350; USAspending award and transaction records for those two orders; paginated 18-order comparison
+- Excerpt: The December 26 hashes for the two gap orders, the IDV rollup, and the two transaction files were unchanged. FPDS latest totals still sum to $321,696,257.12. USAspending child obligations still sum to $315,144,325.12. Sixteen orders match. The two gaps remain $6,444,000 and $107,932. A third missing modification, 697DCK26F00265 P00005, is a $0 change order and does not change the dollar totals.
+- Boundary: Account-funding rows on the two gap orders stop at fiscal year 2026, month 12. They are not the finding.
+
 ## E8 — GAO ceiling footnote
 
 - URL: https://www.gao.gov/assets/gao-26-107992.pdf

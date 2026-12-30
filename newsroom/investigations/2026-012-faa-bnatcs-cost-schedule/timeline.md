@@ -12,3 +12,5 @@
 - 2026-12-22 — FPDS and USAspending both record 693KA826F00053 P00004, an administrative action of $0. USAspending still does not list P00003.
 - 2026-12-26 — FPDS and USAspending obligation totals differ by $6,551,932 on the two orders. Draft held for cadence.
 - 2026-12-28 — Draft still held. Cadence closed. The two orders were not re-fetched.
+- 2026-12-30 — Same-day re-fetch reproduced the $6,551,932 gap. A third missing modification, 697DCK26F00265 P00005, is a $0 change order. Piece published.
+
