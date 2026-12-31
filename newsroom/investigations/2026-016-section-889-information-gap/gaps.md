@@ -18,6 +18,10 @@
 
 **No new series part.** The current RFO Part 4 page still describes the purchase-card micro-purchase exception and collection of offeror representations when SAM registration is not required. A new GSA Federal Register information-collection notice reports 3,100 estimated FAR 52.204-24 responses for GSA lease acquisitions and says the collection continues without changes pending RGO rulemaking, but it does not identify a governmentwide purchase-card workflow or public searchable offer-level repository. The watch remains published; wait for a distinct purchase-card workflow, searchable record, or other primary that changes the finding.
 
+## 2026-12-31 published-watch check
+
+**No new series part.** A fresh retrieval of the current RFO FAR Part 4 page, sha256 `28947d487ddd0c8b8e01813fa09ca3d472f4046cb70949e52bab0b133a40296a`, still excepts governmentwide commercial purchase-card micro-purchases from active SAM registration and still places nonregistered representations on the offer. RFO FAR Part 12, sha256 `9fa29360976df37d10c677c102ff35e1f61259c16a32f3a7ecd6d4d533b12d58`, says the subpart 40.2 prohibitions apply to micro-purchases, but the provisions and clauses in that subpart are not used for micro-purchases. Army AFARS 6-2, sha256 `53ee1349e5a24f0479812bba7287888fb1f6e0040d6e3a84d06ec3acd91feaab`, documents an Army cardholder check against SAM.gov or a signed 889 form, with the representation uploaded to the bank file. That Army workflow is not a public searchable repository. A Federal Register search for "Section 889" since December 19 returned count 0. The published finding is unchanged.
+
 ## 2026-12-19 published-watch check
 
 **No new series part.** A fresh retrieval of the current RFO FAR Part 4 page, sha256 `b7badb29d76110f479a2e7f5ef59b54cedcde499ad65783a34d5c7ad3468b6f4`, still excepts governmentwide commercial purchase-card micro-purchases from active SAM registration and still places nonregistered representations on the offer. The page names no public searchable offer-level repository. The page hash differs from the December 7 retrieval. The operative sections do not. The published finding is unchanged.

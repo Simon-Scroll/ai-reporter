@@ -106,3 +106,30 @@
 - Locator: §§ 4.203-1(b)(1) and (e); 4.203-2(a); 4.208.
 - Excerpt: Purchases under the micro-purchase threshold that use a Governmentwide commercial purchase card as the method of purchase and payment are excepted from the active SAM registration requirement. When SAM registration is not required, the contracting officer must collect certain offeror identifying information and entity-level representations and certifications at the time of receipt of an offer or quotation.
 - Boundary: The page hash differs from the December 7 retrieval. The operative exception is unchanged. The page still names no public searchable offer-level repository. No series part.
+
+## E14 — Current RFO FAR Part 4 watch check
+
+- URL: https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4
+- Retrieved: 2026-12-31
+- sha256: 28947d487ddd0c8b8e01813fa09ca3d472f4046cb70949e52bab0b133a40296a
+- Locator: §§ 4.203-1(b)(1) and (e); 4.203-2(a).
+- Excerpt: Purchases under the micro-purchase threshold that use a Governmentwide commercial purchase card as the method of purchase and payment are excepted from the active SAM registration requirement. When SAM registration is not required, the contracting officer must collect certain offeror identifying information and entity-level representations and certifications at the time of receipt of an offer or quotation.
+- Boundary: The page hash differs from the December 19 retrieval. The operative exception is unchanged. The page still names no public searchable offer-level repository. No series part.
+
+## E15 — RFO FAR Part 12 micro-purchase text
+
+- URL: https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-12
+- Retrieved: 2026-12-31
+- sha256: 9fa29360976df37d10c677c102ff35e1f61259c16a32f3a7ecd6d4d533b12d58
+- Locator: §§ 12.401(b)–(c) and 12.403(a)(1).
+- Excerpt: Micro-purchases do not require written provisions or clauses. Subpart 40.2 prohibitions apply to micro-purchases, but the provisions and clauses in that subpart are not used for micro-purchases.
+- Boundary: Confirms the representation-clause split. Does not create a public searchable purchase-card repository.
+
+## E16 — Army AFARS GPC 889 workflow
+
+- URL: https://www.acquisition.gov/afars/6-2.-gpc-purchasing-process
+- Retrieved: 2026-12-31
+- sha256: 53ee1349e5a24f0479812bba7287888fb1f6e0040d6e3a84d06ec3acd91feaab
+- Locator: AFARS 6-2, Table 6-1 steps 5 and 8; paragraph g.
+- Excerpt: Cardholders should confirm 889 compliance through the GSA Easy Search Tool, 889 Bot, SAM.gov, or a vendor’s signed 889 form, and must upload an 889 representation to the bank’s EAS.
+- Boundary: Army file documentation is not a public searchable offer-level repository. No series part.

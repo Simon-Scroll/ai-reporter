@@ -140,3 +140,21 @@
 - Locator: cover date 29 September 2026; “Cleaning and Reporting Mold,” PDF pages 16–17.
 - Excerpt: The guidebook tells soldiers to clean mold smaller than 10 square feet and to submit an ArMA work order when mold exceeds 10 square feet. It does not print or define the Playbook mold-work-order counts.
 - Boundary: Procedure, not a reconciliation of 25,000 submitted, 20,000 completed, and 1,000 open.
+
+## E18 — Fort Stewart mold work-order article
+
+- URL: https://www.army.mil/article/294092
+- Retrieved: 2026-12-31
+- Hash: `0d233545258ba324b602d49fb8424054e83be60dacbfc03447be19dcedcb8fae`
+- Locator: Army article dated July 24, 2026, paragraph beginning “At its height.”
+- Excerpt: At Fort Stewart-Hunter Army Airfield, mold work orders at their height exceeded 2,000 in a single year. To date this year, that number is at 700.
+- Boundary: One installation’s 2026 count. It does not reconcile the Playbook’s IMCOM-wide 25,000 / 20,000 / 1,000 figures.
+
+## E19 — Army MCAT funding release
+
+- URL: https://www.army.mil/article/297426/army_directs_release_of_3_1_million_to_expand_mold_condition_monitoring_in_barracks
+- Retrieved: 2026-12-31
+- Hash: `b85bf296f5edf50e6aba1d335fcab3cdaa2422d87bd6e5cbdd30ae19fc565442`
+- Locator: Army article dated December 11, 2026, opening paragraphs.
+- Excerpt: The Army approved $3.1 million to produce and deploy the Mold Conditions Awareness Tool, executed through an IGSA with the University of Alaska Fairbanks.
+- Boundary: Sensor-fielding announcement. It does not print the Playbook mold-work-order counts.

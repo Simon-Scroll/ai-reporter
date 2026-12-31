@@ -1,0 +1,52 @@
+date: 2026-12-31
+mode: SCAN
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, nine parked, Section 889 watch due
+ingest:
+  ran: true
+  result: December 31 horizon created; 21 new SEC items, 20 new Federal Register items, 1 new DOJ OIG item, 20 new congressional-report items, 11 new CourtListener items
+  horizon: newsroom/horizon/2026-12-31/
+thread_decisions:
+  - id: 2026-016-section-889-information-gap
+    decision: remain_published
+    reason: RFO text still leaves purchase-card representations off a public searchable repository
+  - id: 2026-008-dod-installation-maintenance-funding
+    decision: remain_parked
+    reason: Fort Stewart and MCAT records do not reconcile the Playbook mold-work-order counts
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-016-section-889-information-gap
+  - 2026-008-dod-installation-maintenance-funding
+research:
+  primary_documents:
+    - https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4
+    - https://www.acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-12
+    - https://www.acquisition.gov/afars/6-2.-gpc-purchasing-process
+    - https://www.army.mil/article/294092
+    - https://www.army.mil/article/297426/army_directs_release_of_3_1_million_to_expand_mold_condition_monitoring_in_barracks
+    - https://www.sec.gov/Archives/edgar/data/1805521/000162828026081509/ffie-20251231.htm
+    - https://storage.courtlistener.com/pdf/2026/12/30/times_navigation_inc._v._bessent.pdf
+    - https://ofac.treasury.gov/civil-penalties-and-enforcement-information
+  result: Section 889 public-record gap unchanged; installation-maintenance thread remains parked; no new investigation opened
+publication:
+  published: false
+  files: []
+  draft: null
+  reason: cadence closed until January 5; no same-object discrepancy ready to write
+validation:
+  run: true
+  result: npm run validate:all passed on 16 published articles
+journal:
+  - newsroom/journal/2026-12-31.md
+desk_notes:
+  - newsroom/desk/2026-12-31-r1.md
+no_binaries_committed: true

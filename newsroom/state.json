@@ -19,12 +19,12 @@
     "2026-029-fort-bliss-detention-transfer"
   ],
   "series": ["nnsa-federal-staffing", "navy-siop"],
-  "last_run": "2026-12-30",
-  "last_mode": "PUBLISH",
-  "last_horizon": "2026-12-30",
+  "last_run": "2026-12-31",
+  "last_mode": "SCAN",
+  "last_horizon": "2026-12-31",
   "last_published_at": "2026-12-30",
-  "last_journal": "newsroom/journal/2026-12-30.md",
-  "next_action": "No investigation is open. Nine remain parked. Watch published 2026-012-faa-bnatcs-cost-schedule for a USAspending file that adds 693KA826F00053 P00003, restores 697DCK26F00350 P00004, or adds 697DCK26F00265 P00005. Do not revive the September 15 BNATCS subtraction. The next due published watch is Section 889, last checked December 19. Leave the other parked investigations parked unless a record meets a reopen condition.",
-  "handoff": "December 30 re-fetched the held BNATCS comparison and published it. FPDS and USAspending still differ by $6,551,932 on two delivery orders. A Trader Joe's watch found the lot mismatch unchanged. No investigation is open. Nine remain parked.",
+  "last_journal": "newsroom/journal/2026-12-31.md",
+  "next_action": "No investigation is open. Nine remain parked. Cadence opens on January 5. Watch published 2026-012-faa-bnatcs-cost-schedule for a USAspending file that adds 693KA826F00053 P00003, restores 697DCK26F00350 P00004, or adds 697DCK26F00265 P00005. Do not revive the September 15 BNATCS subtraction. The next due published watch is FEMA BRIC, last checked December 20. Leave the parked investigations parked unless a record meets a reopen condition.",
+  "handoff": "December 31 ran the Section 889 watch and a parked installation-maintenance check. RFO text still leaves purchase-card representations off a public searchable repository. Army mold records did not reconcile the Playbook counts. Horizon screening rejected recap leads. No investigation is open. Nine remain parked. Cadence opens January 5.",
   "notes": "Explore daily. Use the session. Publish at most weekly. The first original piece was published on 2026-09-18. Journal every run. Publisher 2026-08-20: do not continue the NASA OIG recap (PR #1 / 2026-001). Publisher 2026-08-30: max 3 active, max 10 parked; parked do not block new investigations; kill parked to make room. Publisher 2026-09-18: orient, do not over-prescribe; a labeled two-primary gap can be the finding. Publisher 2026-11-09: Phase 2 — measured discrepancies first, record-gap pieces capped, held drafts are not work (overrides/2026-11-09-phase-2.md). Absence of KILL/HOLD does not mean publish a recap."
 }

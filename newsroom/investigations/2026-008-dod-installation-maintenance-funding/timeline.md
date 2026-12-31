@@ -7,3 +7,4 @@
 - FY2026 request — DOD's overview requests $27.3 billion for FSRM and describes sustainment at an 85-percent minimum and 87-percent average.
 - September 3, 2026 — Investigation opened after comparing GAO's historical execution analysis with DOD's FY2026 request framing.
 - September 4, 2026 — Army, Navy, and Marine Corps Reserve FY2026 service justification books were compared. They report 91 percent, 85 percent (conditional on reconciliation), and 53 percent of modeled sustainment requirements respectively; no same-population execution or condition outcome was found.
+- December 31, 2026 — Parked reopen check. Fort Stewart’s 2026 mold-order count and the Army’s $3.1 million MCAT release do not reconcile the Playbook totals. Thread remains parked.
