@@ -28,6 +28,10 @@ Reopen only when a signed Fort Leonard Wood approval letter, cost-benefit analys
 
 Parked because the 2026-09-14 horizon supplied no new Army or IGSA execution record and the approval-channel retrieval action remained the same as the prior run. Reopen only when a signed approval letter, cost-benefit analysis, payment/reconciliation record, or statutory certification becomes public.
 
+## 2027-01-01 reopen check
+
+**Remain parked.** A USAspending spending-by-award search for the keyword "intergovernmental support agreement", contract awards, October 1, 2025 through December 31, 2026, returned six Air Force awards. sha256 `9983e5c1ebe633b327b7d77f8c27d680e1d424dd48c44d7a8fe343898517c722`. None is a Fort Leonard Wood agreement, and none states realized savings or a § 2679(e) certification. The IMCOM News Sampler PDF failed on both desk user agents. Congress.gov returned HTTP 403. The same-object test still fails.
+
 ## 2026-12-28 reopen check
 
 **Remain parked.** A Federal Register API search for the exact phrase "intergovernmental support agreement", publication date on or after 2026-12-23, returned count 0. sha256 `da2ab17022a66ff822481a75db62d372c0b6eacc210a3b2a57339ec71750cd45`. That window is later than the December 23 Playbook retrieval. No signed Fort Leonard Wood approval letter, cost-benefit analysis, payment record, or statutory certification was in the result. The same-object test still fails.

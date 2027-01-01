@@ -88,3 +88,12 @@
 - Locator: “Intergovernmental Support Agreements,” printed page 13.
 - Excerpt: Since 2018, 182 IGSAs approved and 168 executed. In FY24, three renewals and 41 new agreements, with annual cost savings of over $111 million. Anticipated total cost savings of close to $200 million by the end of 2026.
 - Boundary: Command-wide claims, not a Fort Leonard Wood approval, payment, or certification record.
+
+## E12 — USAspending IGSA keyword search, January 1
+
+- URL: https://api.usaspending.gov/api/v2/search/spending_by_award/
+- Retrieved: 2027-01-01
+- SHA-256: `9983e5c1ebe633b327b7d77f8c27d680e1d424dd48c44d7a8fe343898517c722`
+- Locator: six returned award rows.
+- Excerpt: The keyword search returned six Air Force IGSA awards, including Grand Forks refuse agreements and Altus installation-support agreements. None names Fort Leonard Wood or a realized-savings certification.
+- Boundary: Award descriptions are not the statutory certification or a Fort Leonard Wood approval file.

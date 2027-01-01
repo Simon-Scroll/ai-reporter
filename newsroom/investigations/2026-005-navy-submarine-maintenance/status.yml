@@ -1,9 +1,9 @@
 id: 2026-005-navy-submarine-maintenance
 opened: 2026-08-30
-updated: 2026-12-29
+updated: 2027-01-01
 status: parked
 mode: PARK
-next_action: Reopen only when a new public Navy or NAVSEA fleet-level execution record supplies a dated SSN maintenance-or-awaiting-maintenance count or stable denominator. Checked 2026-12-29. The CRS HTML edition of RL32418 is still dated January 26, 2026, hash unchanged from December 24. Version 296 returned HTTP 404. Do not repeat that HTML retrieval, the version-295 PDF, or the December 3 USS John Warner completion article, which is one boat.
+next_action: Reopen only when a new public Navy or NAVSEA fleet-level execution record supplies a dated SSN maintenance-or-awaiting-maintenance count or stable denominator. Checked 2027-01-01. CRS RL32418 version 296 still returned HTTP 404. Do not repeat the December 29 HTML retrieval, the version-295 PDF, the January 1 version-296 request, or the December 3 USS John Warner completion article, which is one boat.
 hypothesis: "The Navy's FY2026 maintenance funding and shipyard-capacity response may not yet demonstrate recovery of the attack-submarine maintenance backlog against its stated 20% maintenance benchmark."
 series: null
 part: null

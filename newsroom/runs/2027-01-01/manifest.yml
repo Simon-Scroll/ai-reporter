@@ -1,0 +1,56 @@
+date: 2027-01-01
+mode: SCAN
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, nine parked, FEMA BRIC watch due
+ingest:
+  ran: true
+  result: January 1 horizon created; 12 new SEC items, 20 new Federal Register items, 17 new congressional-report items, 11 new CourtListener items
+  horizon: newsroom/horizon/2027-01-01/
+thread_decisions:
+  - id: 2026-017-fema-bric-cycle-status
+    decision: remain_published
+    reason: December 31 refresh left 1,051 FY2024-25 BRIC records still Submitted to FEMA
+  - id: 2026-010-dod-igsa-savings-verification
+    decision: remain_parked
+    reason: USAspending IGSA search returned six Air Force awards and no Fort Leonard Wood certification
+  - id: 2026-005-navy-submarine-maintenance
+    decision: remain_parked
+    reason: CRS RL32418 version 296 still returned HTTP 404
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+investigations:
+  - 2026-017-fema-bric-cycle-status
+  - 2026-010-dod-igsa-savings-verification
+  - 2026-005-navy-submarine-maintenance
+research:
+  primary_documents:
+    - https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+    - https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+    - https://www.fema.gov/api/open/v2/HmaSubapplications
+    - https://api.usaspending.gov/api/v2/search/spending_by_award/
+    - https://www.sec.gov/Archives/edgar/data/799850/000117184326008328/exh_991.htm
+    - https://www.sec.gov/Archives/edgar/data/799850/000162828026061105/crmt-20260731.htm
+    - https://www.congress.gov/119/crpt/hrpt695/CRPT-119hrpt695.pdf
+    - https://storage.courtlistener.com/pdf/2026/12/31/grand_canyon_wolf_recovery_project_v._burgum.pdf
+  result: BRIC published count unchanged; IGSA and Navy threads remain parked; no new investigation opened
+publication:
+  published: false
+  files: []
+  draft: null
+  reason: cadence closed until January 5; no same-object discrepancy ready to write
+validation:
+  run: true
+  result: npm run validate:all passed on 16 published articles
+journal:
+  - newsroom/journal/2027-01-01.md
+desk_notes:
+  - newsroom/desk/2027-01-01-r1.md
+no_binaries_committed: true

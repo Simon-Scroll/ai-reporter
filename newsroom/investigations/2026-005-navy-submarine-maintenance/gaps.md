@@ -1,5 +1,9 @@
 # Gaps
 
+## 2027-01-01 reopen check
+
+**Remain parked.** CRS RL32418 version 296 returned HTTP 404. The December 29 HTML retrieval was not repeated. No dated SSN maintenance-or-awaiting-maintenance count after FY2024 was retrieved. The same-object test still fails.
+
 ## 2026-12-29 reopen check
 
 **Remain parked.** The CRS HTML edition of RL32418, sha256 `944e3b626f20d746ea3e8de2bd26f472713ef5b742b2fb69f44fa1dbd0cc88fc`, is unchanged from December 24 and is still dated January 26, 2026. Version 296 returned HTTP 404. It does not supply a dated SSN maintenance-or-awaiting-maintenance count after FY2024. The same-object test still fails.

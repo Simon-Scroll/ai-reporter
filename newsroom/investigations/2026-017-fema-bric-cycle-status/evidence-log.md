@@ -1,5 +1,28 @@
 # Evidence log
 
+## E16 — FEMA BRIC program page and OpenFEMA refresh, January 1
+
+- URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
+- Retrieved: 2027-01-01
+- SHA-256: b4623f17d0bf470a561433e3b0a50c30681ff3694d402fc1005909d6f3df8d92
+- Locator: “Fiscal Years 2024/2025 Funding Opportunity: Application Period Closed”; page last updated September 3, 2026.
+- Excerpt: FEMA says the July 23, 2026 deadline has passed, the agency is “currently reviewing submissions against program requirements and evaluation criteria,” and selections will be announced after the review process is complete. The page says $1 billion was available for the cycle.
+- Boundary: The page still supplies no selection list, award date, or record-level status history.
+
+- URL: https://www.fema.gov/openfema-data-page/hma-subapplications-v2
+- Retrieved: 2027-01-01
+- SHA-256: cd0e9eb4b88cf93dbd704c9fc3b644fa30c46b3da5a352956c4a813b45cd11c7
+- Locator: dataset metadata, Version 2, Last Data Refresh 12-31-2026; page last updated December 31, 2026.
+- Excerpt: The metadata page now lists a last data refresh of December 31, 2026. The December 20 capture listed December 19, 2026.
+- Boundary: A later refresh date is not itself a change in the current-cycle status count.
+
+- URL: https://www.fema.gov/api/open/v2/HmaSubapplications?$filter=program%20eq%20%27Building%20Resilient%20Infrastructure%20and%20Communities%27%20and%20fiscalYear%20ge%202024&$top=5000&$select=fiscalYear,status,selectionStatus
+- Retrieved: 2027-01-01
+- SHA-256: 2bdc1d65d003716676f5d8e2ee056d76db89da9094115298f0aee3b59ad6860a
+- Locator: response metadata rundate 2027-01-01T07:04:24.747Z; 1,051 returned rows.
+- Excerpt: Fiscal year 2024 has 97 rows and fiscal year 2025 has 954. All 1,051 have status Submitted to FEMA. selectionStatus is empty on every row.
+- Boundary: This repeats the December 20 status count after a new refresh date. It does not show a selection, an award, or a status change. The response was not committed.
+
 ## E15 — FEMA BRIC program page and OpenFEMA refresh, December 20
 
 - URL: https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities
