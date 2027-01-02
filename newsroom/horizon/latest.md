@@ -1,114 +1,114 @@
-# Horizon brief — 2027-01-01
+# Horizon brief — 2027-01-02
 
 Primary-source intake only (US federal, corporate, judicial, IG, and public-safety records). News articles are not listed here. Pick leads from documents, not coverage.
 Items marked NEW were not in the previous brief for that source; the rest were already seen.
 
 ## sec-edgar
-12 new of 29 since 2026-12-31.
+0 new of 29 since 2027-01-01.
 
-- NEW · **8-K - Eos SENOLYTIX, Inc. (0001574235) (Filer)**
+- **8-K - Eos SENOLYTIX, Inc. (0001574235) (Filer)**
   - when: 2026-12-31T17:28:55-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm
   - Filed: 2026-12-31 AccNo: 0001493152-26-059136 Size: 5 MB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers:
-- NEW · **8-K - PATRIOT NATIONAL BANCORP INC (0001098146) (Filer)**
+- **8-K - PATRIOT NATIONAL BANCORP INC (0001098146) (Filer)**
   - when: 2026-12-31T17:25:47-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1098146/000143774926040994/0001437749-26-040994-index.htm
   - Filed: 2026-12-31 AccNo: 0001437749-26-040994 Size: 505 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Silexion Therapeutics Corp (0002022416) (Filer)**
+- **8-K - Silexion Therapeutics Corp (0002022416) (Filer)**
   - when: 2026-12-31T17:25:42-05:00
   - url: https://www.sec.gov/Archives/edgar/data/2022416/000117891326005965/0001178913-26-005965-index.htm
   - Filed: 2026-12-31 AccNo: 0001178913-26-005965 Size: 248 KB Item 8.01: Other Events
-- NEW · **8-K - MANGOCEUTICALS, INC. (0001938046) (Filer)**
+- **8-K - MANGOCEUTICALS, INC. (0001938046) (Filer)**
   - when: 2026-12-31T17:25:16-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/0001493152-26-059133-index.htm
   - Filed: 2026-12-31 AccNo: 0001493152-26-059133 Size: 275 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Sports Entertainment Gaming Global Corp (0001673481) (Filer)**
+- **8-K - Sports Entertainment Gaming Global Corp (0001673481) (Filer)**
   - when: 2026-12-31T17:25:16-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/0001493152-26-059134-index.htm
   - Filed: 2026-12-31 AccNo: 0001493152-26-059134 Size: 234 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 3.03: Material Modifications to Rights of Security Holders Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - ExchangeRight Income Fund (0001771514) (Filer)**
+- **8-K - ExchangeRight Income Fund (0001771514) (Filer)**
   - when: 2026-12-31T17:25:15-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1771514/000119312526516461/0001193125-26-516461-index.htm
   - Filed: 2026-12-31 AccNo: 0001193125-26-516461 Size: 341 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - Zoned Properties, Inc. (0001279620) (Filer)**
+- **8-K - Zoned Properties, Inc. (0001279620) (Filer)**
   - when: 2026-12-31T17:23:29-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm
   - Filed: 2026-12-31 AccNo: 0001213900-26-134660 Size: 633 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 5.01: Changes in Control of Registrant Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03
-- NEW · **8-K - ASP Isotopes Inc. (0001921865) (Filer)**
+- **8-K - ASP Isotopes Inc. (0001921865) (Filer)**
   - when: 2026-12-31T17:22:09-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm
   - Filed: 2026-12-31 AccNo: 0001477932-26-007858 Size: 225 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - NANOVIRICIDES, INC. (0001379006) (Filer)**
+- **8-K - NANOVIRICIDES, INC. (0001379006) (Filer)**
   - when: 2026-12-31T17:20:19-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1379006/000110465926142023/0001104659-26-142023-index.htm
   - Filed: 2026-12-31 AccNo: 0001104659-26-142023 Size: 383 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - AMERICAS CARMART INC (0000799850) (Filer)**
+- **8-K - AMERICAS CARMART INC (0000799850) (Filer)**
   - when: 2026-12-31T17:18:27-05:00
   - url: https://www.sec.gov/Archives/edgar/data/799850/000117184326008328/0001171843-26-008328-index.htm
   - Filed: 2026-12-31 AccNo: 0001171843-26-008328 Size: 59 MB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - VIP Play, Inc. (0001832161) (Filer)**
+- **8-K - VIP Play, Inc. (0001832161) (Filer)**
   - when: 2026-12-31T17:15:41-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1832161/000149315226059130/0001493152-26-059130-index.htm
   - Filed: 2026-12-31 AccNo: 0001493152-26-059130 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 9.01: Financial Statements and Exhibits
-- NEW · **8-K - GRAN TIERRA ENERGY INC. (0001273441) (Filer)**
+- **8-K - GRAN TIERRA ENERGY INC. (0001273441) (Filer)**
   - when: 2026-12-31T17:11:32-05:00
   - url: https://www.sec.gov/Archives/edgar/data/1273441/000119312526516450/0001193125-26-516450-index.htm
   - Filed: 2026-12-31 AccNo: 0001193125-26-516450 Size: 162 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits
 
 ## federal-register
-20 new of 20 since 2026-12-31.
+20 new of 20 since 2027-01-01.
 
-- NEW · **Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using
-  - Commerce Department, National Oceanic and Atmospheric Administration — Rule — NMFS is prohibiting directed fishing for Pacific cod by catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the Gulf of Alaska (GOA). This action is necessary to prevent exceeding the 2026 total allowable catch (TAC) of Pacific cod allocated to catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the GOA.
-- NEW · **Strontium Chromate From France: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review
-  - Commerce Department, International Trade Administration — Notice — The U.S. Department of Commerce (Commerce) preliminarily determines that Soci[eacute]t[eacute] Nouvelle des Couleurs Zinciques (SNCZ) did not make sales of strontium chromate from France in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. Interested parties are invited to comment on these preliminary results of review.
-- NEW · **Community Reinvestment Act Regulations Asset-Size Thresholds**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26657/community-reinvestment-act-regulations-asset-size-thresholds
-  - Federal Reserve System, Federal Deposit Insurance Corporation — Notice — Under their Community Reinvestment Act (CRA) regulations, the Board and the FDIC (collectively, the Agencies) annually adjust the asset-size thresholds used to define "small bank" and "intermediate small bank." As required by their CRA regulations, the adjustment to the threshold amounts is based on the annual percentage change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI- W). Applying this a
-- NEW · **Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings Under the Equal Access to Justice Act**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses
-  - Commerce Department — Rule — By this rule, the Department updates its regulations governing the award of attorneys' fees and other expenses under the Equal Access to Justice Act to better reflect and align with underlying statutory text, removes regulatory language that is outdated, redundant, and/or otherwise unwarranted, streamlines certain regulatory sections, and makes other housekeeping changes. This action promotes fidelity to statutory text and regulatory accuracy and simplicity, thereby
-- NEW · **Agency Information Collection Activities; National Cooperative Geologic Mapping Program (EDMAP and STATEMAP)**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26655/agency-information-collection-activities-national-cooperative-geologic-mapping-program-edmap-and
-  - Interior Department, Geological Survey — Notice — In accordance with the Paperwork Reduction Act of 1995 (PRA), the U.S. Geological Survey (USGS) is proposing to renew an information collection.
-- NEW · **National Volcano Early Warning System Advisory Committee; Request for Nominations**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26654/national-volcano-early-warning-system-advisory-committee-request-for-nominations
-  - Interior Department, Geological Survey — Notice — The Department of the Interior (DOI) is seeking nominations to serve on the National Volcano Early Warning and Monitoring System Advisory Committee (NVEWSAC). The NVEWSAC will assist the Secretary in implementing the National Volcano Early Warning and Monitoring System (NVEWS) and provide an annual report to the Secretary that describes its activities and related scientific research.
-- NEW · **Granting of Requests for Early Termination of the Waiting Period Under the Premerger Notification Rules**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26653/granting-of-requests-for-early-termination-of-the-waiting-period-under-the-premerger-notification
-  - Federal Trade Commission — Notice
-- NEW · **Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Pink Mountain Limestone Quarry Project, Moapa Valley, Clark County, Nevada**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26652/notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-proposed-pink-mountain
-  - Interior Department, Land Management Bureau — Notice — In compliance with the National Environmental Policy Act of 1969, as amended (NEPA), the Federal Land Policy and Management Act of 1976, as amended (FLPMA), and the General Mining Law of 1872, the Bureau of Land Management (BLM), Las Vegas Field Office, intends to prepare an Environmental Impact Statement (EIS) to consider the effects of Bridgesource LLC's (BSL) proposed Plan of Operations (PoO), an associated utility right-of-way (ROW), and
-- NEW · **Qualification of Drivers; Exemption Applications; Implantable Cardioverter Defibrillator (ICD)**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26651/qualification-of-drivers-exemption-applications-implantable-cardioverter-defibrillator-icd
-  - Transportation Department, Federal Motor Carrier Safety Administration — Notice — FMCSA announces its decision to deny the applications of five individuals treated with an Implantable Cardioverter Defibrillator (ICD) who requested an exemption from the Federal Motor Carrier Safety Regulations (FMCSRs) prohibiting operation of a commercial motor vehicle (CMV) in interstate commerce by persons with a current clinical diagnosis of myocardial infarction, angina pectoris, coronary insufficiency, thro
-- NEW · **Name of Information Collection: Evaluation Surveys for NASA STEM Gateway**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26650/name-of-information-collection-evaluation-surveys-for-nasa-stem-gateway
-  - National Aeronautics and Space Administration — Notice — NASA, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections, as required by the Paperwork Reduction Act (PRA) of 1995.
-- NEW · **Change in Control**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control
-  - Energy Department — Notice — The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice of receipt of a Statement of Change in Control (Statement) filed jointly on November 20, 2026, by the following entities: Cameron LNG, LLC; ECA Liquefaction, S. de R.L. de C.V.; Energ[iacute]a Costa Azul, S. de R.L. de C.V.; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC; Sempra Gas & Power Marketing, LLC; Sempra LNG International, LLC; Sempra LNG Marketing, LLC;
-- NEW · **Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas**
-  - when: 2026-12-31
-  - url: https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied
-  - Energy Department — Notice — The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice (Notice) of receipt of an application (Application), filed on December 9, 2026, by Rio Grande LNG, LLC (RGLNG). RGLNG requests blanket authorization to export liquefied natural gas (LNG) previously imported into the United States by vessel from foreign sources in a volume equivalent to 6 billion cubic feet of natural gas on a cumulative basis over a two-year period. RG
+- NEW · **Airworthiness Directives; The Boeing Company Airplanes**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26711/airworthiness-directives-the-boeing-company-airplanes
+  - Transportation Department, Federal Aviation Administration — Proposed Rule — The FAA proposes to adopt a new airworthiness directive (AD) for certain The Boeing Company Model 737-700, -700C, -800, -900, and - 900ER series airplanes. This proposed AD was prompted by a determination that new or more restrictive airworthiness limitations are necessary. This proposed AD would require revising the existing maintenance or inspection program, as applicable, to incorporate new or more restrictive airwor
+- NEW · **Airworthiness Directives; Leonardo S.p.A. Helicopters**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26710/airworthiness-directives-leonardo-spa-helicopters
+  - Transportation Department, Federal Aviation Administration — Rule — The FAA is adopting a new airworthiness directive (AD) for certain Leonardo S.p.A. Model AB139 and AW139 helicopters. This AD was prompted by reports of passenger cabin window seals found installed in a reversed orientation on certain fuselages during production which could result in detachment of the passenger cabin window. This AD requires inspecting the affected passenger cabin window seals, and depending on the results, perf
+- NEW · **Airworthiness Directives; Bell Textron Canada Limited Helicopters**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26709/airworthiness-directives-bell-textron-canada-limited-helicopters
+  - Transportation Department, Federal Aviation Administration — Rule — The FAA is superseding Airworthiness Directives (AD) 2022-23- 02 and AD 2022-27-08, which applied to certain Bell Textron Canada Limited (Bell) Model 407 helicopters. AD 2022-23-02 required incorporating into existing maintenance records requirements (airworthiness limitations) as specified in the airworthiness limitations section. AD 2022-27-08 required inspecting the tail boom attachment structure and reporting the inspection
+- NEW · **Petition for Partial Rule Exemption by Dover Fueling Solutions**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26706/petition-for-partial-rule-exemption-by-dover-fueling-solutions
+  - Federal Trade Commission — Proposed Rule — Please take notice that the Federal Trade Commission ("Commission") received a petition for rulemaking from Dover Fueling Solutions and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.
+- NEW · **FY 2026 Annual Compliance Report**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26703/fy-2026-annual-compliance-report
+  - Postal Regulatory Commission — Notice — The Postal Service has filed an Annual Compliance Report on the costs, revenues, rates, and quality of service associated with its products in fiscal year 2026. Within 90 days, the Commission must evaluate that information and issue its determination as to whether rates were compliant and whether service standards in effect were met. To assist in this, the Commission seeks public comments on the Postal Service's Annual Compliance Report.
+- NEW · **Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of
+  - International Trade Commission — Notice — Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 30, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Colder Products Company of Arden Hills, Minnesota. A supplement was filed on December 17, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United S
+- NEW · **Agency Information Collection Activities: 30 CFR Parts 1227, 1228, and 1229, Delegated and Cooperative Activities With States and Indian Tribes**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26701/agency-information-collection-activities-30-cfr-parts-1227-1228-and-1229-delegated-and-cooperative
+  - Interior Department, Natural Resources Revenue Office — Notice — In accordance with the Paperwork Reduction Act of 1995 ("PRA"), ONRR is proposing to renew an information collection. ONRR uses the information collected in this Information Collection Request ("ICR") to: (1) review and approve delegation proposals from States seeking to perform royalty management functions, and (2) prepare a cooperative agreement with a State or Indian tribe seeking to perform royalty audits.
+- NEW · **Eliminating Accessibility Barriers**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26700/eliminating-accessibility-barriers
+  - Federal Communications Commission — Proposed Rule — In this document, the Consumer and Governmental Affairs Bureau (Bureau) extends the comment and reply comment periods of the Notice of Proposed Rulemaking (NPRM) previously released in the Federal Register to give commenters more time to develop more comprehensive responses.
+- NEW · **Notice of Intent To Prepare an Environmental Impact Statement for the Salt River Project-Central Arizona Project Interconnection Facility, Maricopa County, Arizona**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26699/notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-salt-river-project-central
+  - Interior Department, Reclamation Bureau — Notice — The Bureau of Reclamation (Reclamation) intends to prepare an environmental impact statement (EIS) for the proposed Salt River Project (SRP)--Central Arizona Project (CAP) Interconnection Facility (SCIF) located in the southeast quarter of Section 13 and the northeast quarter of Section 24, Township 2 North, Range 6 East, Gila and Salt River Meridian, Maricopa County, Arizona. The SCIF would connect two federal reclamation projects, the Salt Riv
+- NEW · **Safety Zone; Bodega Bay Bar Closure, Bodega Bay, CA**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26697/safety-zone-bodega-bay-bar-closure-bodega-bay-ca
+  - Homeland Security Department, Coast Guard — Rule — The Coast Guard is establishing a temporary safety zone for Bodega Bay bar between Tomales Point and Bodega Head. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with extreme weather and tidal conditions exceeding the operational limitations of Coast Guard Search and Rescue resources. This zone will be opened and closed via Broadcast Notice to Mariners pending current weather
+- NEW · **Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26696/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request
+  - Commerce Department, International Trade Administration — Notice
+- NEW · **Carbon Steel Butt-Weld Pipe Fittings From Brazil, China, Japan, Taiwan, and Thailand; Institution of Five-Year Reviews**
+  - when: 2027-01-04
+  - url: https://www.federalregister.gov/documents/2027/01/04/2026-26695/carbon-steel-butt-weld-pipe-fittings-from-brazil-china-japan-taiwan-and-thailand-institution-of
+  - International Trade Commission — Notice — The Commission hereby gives notice that it has instituted reviews pursuant to the Tariff Act of 1930, as amended, to determine whether revocation of the antidumping duty orders on carbon steel butt- weld pipe fittings from Brazil, China, Japan, Taiwan, and Thailand would be likely to lead to continuation or recurrence of material injury. Pursuant to the Act, interested parties are requested to respond to this notice by submitting the information specifie
 
 ## gao
-0 new of 20 since 2026-12-31.
+0 new of 20 since 2027-01-01.
 
 - **Terrorist Watchlist: Key Issues for Federal Agencies and Congress**
   - when: Tue, 29 Dec 2026 07:16:04 -0500
@@ -172,7 +172,7 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - What GAO Found Grantee organizations and federal agencies GAO interviewed identified several strengths and weaknesses of Grants.gov. For example, users appreciated that the website provided a central location to find federal grants and offered helpful training materials. However, officials from most federal grantmaking agencies GAO interviewed reported that communication with the Department of Health and Human Services (HHS), which manages Grants.gov, regarding updates to the website had not be
 
 ## doj-oig
-0 new of 10 since 2026-12-31.
+0 new of 10 since 2027-01-01.
 
 - **DOJ OIG Initiates Evaluation of the DOJ Office of Professional Responsibility**
   - when: Fri, 18 Dec 2026 17:05:22 +0000
@@ -216,123 +216,123 @@ Items marked NEW were not in the previous brief for that source; the rest were a
   - Audit of the Federal Prison Industries, Inc. Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:15 Posted Date November 24, 2026 Report Number 27-010 Component Other Component Report Type Audit Number of Recommendations 0
 
 ## govinfo-crpt
-17 new of 20 since 2026-12-31.
+0 new of 20 since 2027-01-01.
 
-- NEW · **H. Rept. 119-912 — ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT**
+- **H. Rept. 119-912 — ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT**
   - when: 2026-12-08
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt912
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt912/pdf/CRPT-119hrpt912.pdf
   - Committee on Natural Resources
-- NEW · **S. Rept. 119-149 — SHINGLE SPRINGS BAND OF MIWOK INDIANS LAND TRANSFER ACT OF 2025**
+- **S. Rept. 119-172 — EASTERN BAND OF CHEROKEE HISTORIC LANDS REACQUISITION ACT**
+  - when: 2026-12-02
+  - url: https://www.govinfo.gov/app/details/CRPT-119srpt172
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt172/pdf/CRPT-119srpt172.pdf
+  - Committee on Indian Affairs
+- **H. Rept. 119-890 — CIVIL INVESTIGATIVE DEMAND REFORM ACT OF 2026**
+  - when: 2026-11-24
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt890
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt890/pdf/CRPT-119hrpt890.pdf
+  - Committee on Financial Services
+- **H. Rept. 119-849 — SMALL BUSINESS PAYMENT FOR PERFORMANCE ACT OF 2026**
+  - when: 2026-10-09
+  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt849
+  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt849/pdf/CRPT-119hrpt849.pdf
+  - Committee on Small Business
+- **S. Rept. 119-149 — SHINGLE SPRINGS BAND OF MIWOK INDIANS LAND TRANSFER ACT OF 2025**
   - when: 2026-09-22
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt149
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt149/pdf/CRPT-119srpt149.pdf
   - Committee on Indian Affairs
-- NEW · **H. Rept. 119-823 — LOAD FORECASTING ENHANCEMENT ACT**
+- **H. Rept. 119-823 — LOAD FORECASTING ENHANCEMENT ACT**
   - when: 2026-09-14
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt823
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt823/pdf/CRPT-119hrpt823.pdf
   - Committee on Energy and Commerce
-- NEW · **H. Rept. 119-792 — STRENGTHENING TRANSACTION OVERSIGHT AND PREVENTING PAYMENTS FRAUD ACT OF 2026**
+- **H. Rept. 119-792 — STRENGTHENING TRANSACTION OVERSIGHT AND PREVENTING PAYMENTS FRAUD ACT OF 2026**
   - when: 2026-09-01
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt792
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt792/pdf/CRPT-119hrpt792.pdf
   - Committee on Financial Services
-- NEW · **H. Rept. 119-768 — STOPPING FOREIGN INFLUENCE IN ELECTIONS ACT OF 2026**
+- **H. Rept. 119-768 — STOPPING FOREIGN INFLUENCE IN ELECTIONS ACT OF 2026**
   - when: 2026-08-27
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt768
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt768/pdf/CRPT-119hrpt768.pdf
   - Committee on Ways and Means
-- NEW · **H. Rept. 119-702 — SMALL LENDERS EXEMPT FROM NEW DATA AND EXCESSIVE REPORTING ACT**
+- **H. Rept. 119-702 — SMALL LENDERS EXEMPT FROM NEW DATA AND EXCESSIVE REPORTING ACT**
   - when: 2026-06-18
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt702
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt702/pdf/CRPT-119hrpt702.pdf
   - Committee on Financial Services
-- NEW · **H. Rept. 119-695 — DISASTER LOAN ACCOUNTABILITY AND REFORM ACT**
+- **H. Rept. 119-695 — DISASTER LOAN ACCOUNTABILITY AND REFORM ACT**
   - when: 2026-06-11
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt695
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt695/pdf/CRPT-119hrpt695.pdf
   - Committee on Small Business
-- NEW · **H. Rept. 119-683 — FRAUD PREVENTION AND ACCOUNTABILITY ACT**
+- **H. Rept. 119-683 — FRAUD PREVENTION AND ACCOUNTABILITY ACT**
   - when: 2026-06-03
   - url: https://www.govinfo.gov/app/details/CRPT-119hrpt683
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt683/pdf/CRPT-119hrpt683.pdf
   - Committee on Oversight and Government Reform
-- NEW · **S. Rept. 119-123 — PROPER LEADERSHIP TO ALIGN NETWORKS FOR BROADBAND ACT**
+- **S. Rept. 119-123 — PROPER LEADERSHIP TO ALIGN NETWORKS FOR BROADBAND ACT**
   - when: 2026-06-01
   - url: https://www.govinfo.gov/app/details/CRPT-119srpt123
   - pdf: https://www.govinfo.gov/content/pkg/CRPT-119srpt123/pdf/CRPT-119srpt123.pdf
   - Committee on Commerce, Science, and Transportation
-- NEW · **H. Rept. 119-652 — COMMERCE, JUSTICE, SCIENCE, AND RELATED AGENCIES APPROPRIATIONS BILL, 2027**
-  - when: 2026-05-15
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt652
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt652/pdf/CRPT-119hrpt652.pdf
-  - Committee on Appropriations
-- NEW · **H. Rept. 119-625 — NEW SOURCE REVIEW PERMITTING IMPROVEMENT ACT**
-  - when: 2026-04-28
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt625
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt625/pdf/CRPT-119hrpt625.pdf
-  - Committee on Energy and Commerce
-- NEW · **H. Rept. 119-614 — AMERICAN BROADBAND DEPLOYMENT ACT OF 2025**
-  - when: 2026-04-15
-  - url: https://www.govinfo.gov/app/details/CRPT-119hrpt614
-  - pdf: https://www.govinfo.gov/content/pkg/CRPT-119hrpt614/pdf/CRPT-119hrpt614.pdf
-  - Committee on Energy and Commerce
 
 ## courtlistener
-11 new of 20 since 2026-12-31.
+0 new of 20 since 2027-01-01.
 
-- NEW · **Avila-Ordonez v. Waste Management, Inc.**
+- **Avila-Ordonez v. Waste Management, Inc.**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11458924/avila-ordonez-v-waste-management-inc/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA ) DOMENICA BELEN AVILA-ORDONEZ, ) ) Plaintiff, ) ) v. ) Civil Case No. 26-2309 (RJL) Original document
-- NEW · **Allick v. Federal Bureau of Investigations**
+- **Allick v. Federal Bureau of Investigations**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459105/allick-v-federal-bureau-of-investigations/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA SARAH ALLICK et al., Plaintiffs, v. Case No. 26-cv-3955 (CRC) FEDERAL BUREAU OF INVESTIGATION, Defendant. OPINION In October 2026, Plaintiff Sarah Allick, proceeding pro se, sued the FBI in the Superior Court of the District Original document
-- NEW · **Rhonda Moore v. Trinity Health Corporation**
+- **Rhonda Moore v. Trinity Health Corporation**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459102/rhonda-moore-v-trinity-health-corporation/
   - United States Court of Appeals For the Eighth Circuit ___________________________ No. 26-1902 ___________________________ Rhonda Moore Plaintiff - Appellant v. Trinity Health Corporation; Catholic Health Initiatives-Iowa, doing business as Original document
-- NEW · **Grand Canyon Wolf Recovery Project v. Burgum**
+- **Grand Canyon Wolf Recovery Project v. Burgum**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459172/grand-canyon-wolf-recovery-project-v-burgum/
   - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT GRAND CANYON WOLF No. 25-3936 RECOVERY PROJECT, a non-profit D.C. Nos. organization; NEW MEXICO 4:22-cv-00303- WILDERNESS ASSOCIATION, a SHR non-profit organization; WESTERN 4:22-cv-00453- WATERSHEDS PROJECT, a non- Original document
-- NEW · **United States v. Arredondo-Olmos**
+- **United States v. Arredondo-Olmos**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459569/united-states-v-arredondo-olmos/
   - Case: 24-50846 Document: 115-1 Page: 1 Date Filed: 12/31/2026 United States Court of Appeals for the Fifth Circuit United States Court of Appeals ____________ Fifth Circuit FILED No. 24-50846 December 31, 2026 Original document
-- NEW · **United States v. Coleman**
+- **United States v. Coleman**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459171/united-states-v-coleman/
   - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT UNITED STATES OF AMERICA, No. 25-2703 D.C. No. Plaintiff - Appellee, 3:21-cr-02627- CAB-1 v. MATTHEW TAYLOR COLEMAN, OPINION Defendant - Appellant. Appeal from the United States District Court Original document
-- NEW · **City of Huntington Beach v. Bonta**
+- **City of Huntington Beach v. Bonta**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459360/city-of-huntington-beach-v-bonta/
   - FOR PUBLICATION UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT CITY OF HUNTINGTON BEACH, a No. 25-3826 California Charter City, and Municipal Corporation; PARENTS 2A, 3A, 4A, D.C. No. 8:24-cv- 5A, 6A, 7A, 8A, and 10A, 02017-CBM-JDE Plaintiffs-Appellants, OPINION and PARENTS 1A and 9A, Plaintiffs, v. ROB BONTA, in his official capacity Original document
-- NEW · **Proctor v. Barclays Bank Delaware**
+- **Proctor v. Barclays Bank Delaware**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459540/proctor-v-barclays-bank-delaware/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA CHARNITA PROCTOR, Plaintiff, v. Case No. 26-cv-38 (CRC) BARCLAYS BANK DELAWARE, et al., Defendants. MEMORANDUM OPINION Plaintiff Charnita Proctor brings several Fair Credit Reporting Act (“FCRA”) claims against Defendants, a bank and Original document
-- NEW · **McAbee v. Lancaster**
+- **McAbee v. Lancaster**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459545/mcabee-v-lancaster/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA RONALD COLTON MCABEE, Plaintiff, Case No. 24-cv-1686 (JMC) v. CRYSTAL LANCASTER et al., Defendants. MEMORANDUM OPINION AND ORDER Ronald Colton McAbee was formerly detained at the District of Columbia Central Detention Facility (“D Original document
-- NEW · **United States v. Alonzo Johnson**
+- **United States v. Alonzo Johnson**
   - when: 2026-12-31T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11459358/united-states-v-alonzo-johnson/
   - UNITED STATES COURT OF APPEALS FOR THE THIRD CIRCUIT No. 24-1527 UNITED STATES OF AMERICA v. ALONZO LAMAR JOHNSON, Appellant _____________________________ On Appeal from the U.S. District Court, W.D. Pa. Judge Joy F. Conti, No. 2:08-cr-00374-013 ____________________________ Before: BIBAS, PORTER, and Original document
-- NEW · **Felix Mejia Rodriguez v. Todd Blanche**
-  - when: 2026-12-30T00:00:00-08:00
-  - url: https://www.courtlistener.com/opinion/11459538/felix-mejia-rodriguez-v-todd-blanche/
-  - USCA4 Appeal: 25-1464 Doc: 46 Filed: 12/30/2026 Pg: 1 of 21 PUBLISHED UNITED STATES COURT OF APPEALS FOR THE FOURTH CIRCUIT No. 25-1464 FELIX ANTONIO MEJIA RODRIGUEZ, Petitioner, v. TODD BLANCHE, Attorney General, Respondent Original document
 - **United States v. Isenberg**
   - when: 2026-12-30T00:00:00-08:00
   - url: https://www.courtlistener.com/opinion/11458428/united-states-v-isenberg/
   - UNITED STATES DISTRICT COURT FOR THE DISTRICT OF COLUMBIA UNITED STATES OF AMERICA, v. No. 26-cr-307 (DLF) GRAYSON ISENBERG, Defendant. MEMORANDUM OPINION I. BACKGROUND “In our society liberty is the norm, and detention prior to trial or without trial is the carefully limited exception.” 1 United Original document
+- **Solomon Btesh v. Isaac Btesh**
+  - when: 2026-12-30T00:00:00-08:00
+  - url: https://www.courtlistener.com/opinion/11458262/solomon-btesh-v-isaac-btesh/
+  - USCA11 Case: 25-11265 Document: 71-1 Date Filed: 12/30/2026 Page: 1 of 22 FOR PUBLICATION In the United States Court of Appeals For the Eleventh Circuit ____________________ No. 25-11265 ____________________ SALOMON BTESH, Original document
 
 ## fda-enforcement
-0 new of 22 since 2026-12-31.
+0 new of 22 since 2027-01-01.
 
 - **[DRUG Class II] EPM Packaging, Inc. — D-0225-2027**
   - when: 2026-12-16

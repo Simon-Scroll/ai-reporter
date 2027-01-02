@@ -1,0 +1,41 @@
+claims:
+  - id: C1
+    type: fact
+    text: "The FY 2025 ACD finds that 20 of 27 Market Dominant products/categories failed to meet their FY 2025 targets and directs USPS to achieve the applicable on-time targets in FY 2026 for the named products."
+    status: supported
+    evidence: [E1]
+  - id: C2
+    type: fact
+    text: "Appendix A of the FY 2025 ACD names the 20 products: Single-Piece Letters/Postcards 2-Day and 3-to-5-Day; Presorted Letters/Postcards Overnight; Flats Overnight, 2-Day, and 3-to-5-Day; Outbound Single-Piece First-Class Mail International; International Inbound Letter Post; Marketing Mail Letters, Parcels, Carrier Route, High Density and Saturation Letters, High Density and Saturation Flats/Parcels, and Flats; Periodicals Within County and Outside County; BPM Flats; BPM Parcels; Media Mail/Library Mail; and Post Office Box Service."
+    status: supported
+    evidence: [E1]
+  - id: C3
+    type: fact
+    text: "FY 2026 ACR Table 11 reports FY 2026 targets and scores for those products. Three of the 20 met the FY 2026 target: Single-Piece Letters/Postcards Three-to-Five-Day 84.7 against 81.75; High Density and Saturation Letters 96.0 against 96.00; Bound Printed Matter Parcels 99.4 against 99.20. Seventeen missed."
+    status: supported
+    evidence: [E2, E4]
+  - id: C4
+    type: fact
+    text: "Outbound Single-Piece First-Class Mail International scored 56.5 against a FY 2026 target of 80.00. FY 2026 ACR Table 12 reports the FY 2025 score as 67.7. The outbound measure stops at the final U.S. international processing scan."
+    status: supported
+    evidence: [E2, E3, E9]
+  - id: C5
+    type: fact
+    text: "Six of the 20 scored lower in FY 2026 than the FY 2025 scores in ACR Table 12: Presort Overnight 93.3 to 92.5; outbound international 67.7 to 56.5; Marketing Mail Parcels 97.9 to 97.8; High Density and Saturation Flats/Parcels 90.6 to 88.3; Marketing Mail Flats 80.1 to 78.9; Post Office Box Service 86.0 to 85.4."
+    status: supported
+    evidence: [E2]
+  - id: C6
+    type: fact
+    text: "USPS-FY26-29 Service Performance Report prints Single-Piece Letters/Postcards Two-Day 87.50 / 86.0 and Flats Two-Day 80.00 / 78.0. The First-Class spreadsheet prints Flats Two-Day 78.00278029."
+    status: supported
+    evidence: [E3, E4]
+  - id: C7
+    type: fact
+    text: "FY26 measured-volume workbook reports 30,574,850,157.97 First-Class Mail pieces and 19,955,077,404 pieces in measurement, 65.266 percent."
+    status: supported
+    evidence: [E5]
+  - id: C8
+    type: fact
+    text: "The FY 2026 Annual Report to Congress says its Single-Piece First-Class Mail measures cover letters, postcards, and flats, and reports Two-Day 85.77 against a target of 87.00."
+    status: supported
+    evidence: [E6]

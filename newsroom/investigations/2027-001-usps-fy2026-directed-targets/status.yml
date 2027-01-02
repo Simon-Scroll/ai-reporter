@@ -1,0 +1,11 @@
+id: 2027-001-usps-fy2026-directed-targets
+opened: 2027-01-02
+updated: 2027-01-02
+status: ready-to-write
+mode: WRITE
+next_action: "Hold the draft until cadence opens on January 5. Re-fetch ACR Tables 11 and 12 and USPS-FY26-29 before publish. Do not compare the Annual Report First-Class composites with the letters-and-cards product scores. Do not treat ACR Table 12 flats Two-Day 78.2 as the official score; Table 11, the service-performance report, and the spreadsheet print 78.0."
+hypothesis: "The Commission directed USPS to meet FY 2026 on-time targets for 20 products that missed FY 2025. The FY 2026 ACR may show that most of those 20 still missed."
+series: null
+part: null
+consecutive_continue_without_new_primary: 0
+last_decision: continue

@@ -158,3 +158,11 @@
 - Locator: Army article dated December 11, 2026, opening paragraphs.
 - Excerpt: The Army approved $3.1 million to produce and deploy the Mold Conditions Awareness Tool, executed through an IGSA with the University of Alaska Fairbanks.
 - Boundary: Sensor-fielding announcement. It does not print the Playbook mold-work-order counts.
+
+## E20 — Fort Bragg mold DMO count
+
+- `evidence/2027-01-02-fort-bragg-mold-dmos.md` — 536 mold DMOs at Fort Bragg from December 2025 through May 2026. One installation. Does not reconcile the Playbook totals.
+
+## E21 — Army barracks modernization article
+
+- `evidence/2027-01-02-barracks-task-force.md` — $59 million in work orders for lighting, plumbing, mold remediation, and door locks. Does not print the Playbook counts.

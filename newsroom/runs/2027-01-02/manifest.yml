@@ -1,0 +1,55 @@
+date: 2027-01-02
+mode: WRITE
+preflight:
+  exit_code: 0
+  action: AUTONOMOUS
+install:
+  ran: true
+  result: npm ci completed successfully
+desk_status:
+  ran: true
+  result: no open investigation, nine parked, Navy SIOP watch due
+ingest:
+  ran: true
+  result: January 2 horizon created; 20 new Federal Register items
+  horizon: newsroom/horizon/2027-01-02/
+thread_decisions:
+  - id: 2026-018-navy-siop-cost-oversight
+    decision: remain_published
+    reason: FPDS still ends at P00042; OICC page still says September 2027
+  - id: 2026-008-dod-installation-maintenance-funding
+    decision: park
+    reason: Fort Bragg DMO count and $59 million work-order total do not reconcile Playbook mold counts
+  - id: parked-board
+    decision: remain_parked
+    reason: horizon supplied no reopen record for the other parked investigations
+  - id: 2027-001-usps-fy2026-directed-targets
+    decision: continue
+    reason: opened; 17 of 20 Commission-named products missed FY 2026 targets; draft held for cadence
+investigations:
+  - 2026-018-navy-siop-cost-oversight
+  - 2026-008-dod-installation-maintenance-funding
+  - 2027-001-usps-fy2026-directed-targets
+research:
+  primary_documents:
+    - https://www.fpds.gov/ezsearch/FEEDS/ATOM?s=FPDS&FEEDNAME=PUBLIC&VERSION=1.5.3&q=PIID:%22N6274223F4007%22&start=0
+    - https://pacific.navfac.navy.mil/Facilities-Engineering-Commands/OICC-Pearl-Harbor-Naval-Shipyard/
+    - https://www.army.mil/article/292884/public_health_briefs_soldiers_on_mold_prevention_at_barracks_stakeholder_meeting
+    - https://www.prc.gov/sites/default/files/reports/Annual%20Compliance%20determination.pdf
+    - https://prc.arkcase.com/api/prc-dockets/filing/downloadFile?fileId=266643&inline=false
+    - https://prc.arkcase.com/api/prc-dockets/filing/downloadFile?fileId=266555&inline=false
+    - https://about.usps.com/what/financials/annual-reports/fy2026.pdf
+  result: SIOP watch unchanged; installation-maintenance remain parked; USPS directed-target draft held for cadence
+publication:
+  published: false
+  files: []
+  draft: newsroom/drafts/usps-17-of-20-directed-mail-targets-missed.md
+  reason: cadence closed until January 5; finding drafted and validated
+validation:
+  run: true
+  result: draft and 16 published articles passed
+journal:
+  - newsroom/journal/2027-01-02.md
+desk_notes:
+  - newsroom/desk/2027-01-02-r1.md
+no_binaries_committed: true

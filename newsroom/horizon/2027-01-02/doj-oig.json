@@ -2,6 +2,15 @@
   {
     "source": "doj-oig",
     "type": "government",
+    "title": "DOJ OIG Initiates Evaluation of the DOJ Office of Professional Responsibility",
+    "url": "https://oig.justice.gov/news/doj-oig-initiates-evaluation-doj-office-professional-responsibility",
+    "published": "Fri, 18 Dec 2026 17:05:22 +0000",
+    "summary": "DOJ OIG Initiates Evaluation of the DOJ Office of Professional Responsibility mbarnes Fri, 12/18/2026 - 12:05 The Department of Justice (DOJ) Office of the Inspector General (OIG) announced today the initiation of an evaluation of the operational capacity of the DOJ Office of Professional Responsibility (OPR). Our objective is to assess whether OPR's organizational structure, staffing, and operating procedures effectively support timely and efficient consideration of allegations of professional ",
+    "is_new": false
+  },
+  {
+    "source": "doj-oig",
+    "type": "government",
     "title": "Notification of Gaps Regarding the Whistleblower Reprisal Protections for Employees of Federal Bureau of Investigation Contractors, Grantees, and Subrecipients",
     "url": "https://oig.justice.gov/reports/notification-gaps-regarding-whistleblower-reprisal-protections-employees-federal-bureau",
     "published": "Thu, 17 Dec 2026 15:00:00 +0000",
@@ -78,15 +87,6 @@
     "url": "https://oig.justice.gov/reports/audit-federal-prison-industries-inc-annual-financial-statements-fiscal-year-2026",
     "published": "Tue, 24 Nov 2026 17:15:10 +0000",
     "summary": "Audit of the Federal Prison Industries, Inc. Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:15 Posted Date November 24, 2026 Report Number 27-010 Component Other Component Report Type Audit Number of Recommendations 0",
-    "is_new": false
-  },
-  {
-    "source": "doj-oig",
-    "type": "government",
-    "title": "Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026",
-    "url": "https://oig.justice.gov/reports/audit-assets-forfeiture-fund-and-seized-asset-deposit-fund-annual-financial-statements-12",
-    "published": "Tue, 24 Nov 2026 17:11:06 +0000",
-    "summary": "Audit of the Assets Forfeiture Fund and Seized Asset Deposit Fund Annual Financial Statements Fiscal Year 2026 @media only screen and (min-width: px) { { height: px; } } adomasik Tue, 11/24/2026 - 12:11 Posted Date November 24, 2026 Report Number 27-009 Component Other Component Report Type Audit Number of Recommendations 0 Number of Recommendations 4",
     "is_new": false
   }
 ]

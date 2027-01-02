@@ -32,6 +32,10 @@ The IMCOM FY2025 Playbook supplies a stronger Army execution lead: across IMCOM 
 
 **Park.** The 2026-09-07 horizon supplied no new Army or Navy execution workbook, obligation record, facility-condition record, or work-order result. The next action would have repeated the same inaccessible DD 1416 workbook retrieval from 2026-09-06, so the thread is blocked rather than disproven. Reopen only when the workbook or another distinct service-level outcome record is publicly retrievable.
 
+## 2027-01-02 decision
+
+**Remain parked.** A May 28 Army article reports 536 mold DMOs at Fort Bragg between December 2025 and May 2026. A May 18 Army article lists $59 million in work orders for lighting, plumbing, mold remediation, and door locks. Neither record defines or reconciles the Playbook's 25,000 submitted, 20,000 completed, and 1,000 open mold work orders. The Playbook itself already separates "mold work orders submitted" from "mold mitigation work orders completed" and "open." The same-object test still fails.
+
 ## 2026-12-31 decision
 
 **Remain parked.** The IMCOM public-affairs page listed publications and printed no definition of the Playbook mold-work-order counts. The December 3 news-sampler PDF failed on both desk user agents. A July 24 Army article reports about 700 mold work orders so far in 2026 at Fort Stewart-Hunter Army Airfield. A December 11 Army article released $3.1 million for MCAT sensors. Neither record defines or reconciles 25,000 submitted, 20,000 completed, and 1,000 open. The FY2025 Playbook and the FY27 guidebook were not refetched. The same-object test still fails.

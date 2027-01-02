@@ -48,3 +48,7 @@ The fresh Congress.gov and NAVFAC checks found no enacted FY2027 authorization o
 ## 2026-12-21
 
 - `evidence/2026-12-21-siop-watch.md` — the FPDS feed still ends at P00042 with completion on December 30, 2028, and the OICC page still says September 2027. No series part.
+
+## 2027-01-02
+
+- `evidence/2027-01-02-siop-watch.md` — FPDS hashes match December 21. The feed still ends at P00042 with December 30, 2028. The OICC page added a December 2026 progress heading and still says September 2027. No series part.

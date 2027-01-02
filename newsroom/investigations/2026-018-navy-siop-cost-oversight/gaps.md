@@ -1,5 +1,9 @@
 # Gaps
 
+## Decision — 2027-01-02
+
+**Remain published / no series part.** The FPDS feed still ends at P00042, and that modification still sets both completion dates to December 30, 2028. The OICC Pearl Harbor page now carries a December 2026 progress heading and still says the work is expected to be completed by September 2027. The published comparison did not gain a new number.
+
 ## Decision — 2026-12-21
 
 **Remain published / no series part.** The FPDS feed for N6274223F4007 still ends at P00042, and that modification still sets both completion dates to December 30, 2028. The OICC Pearl Harbor page still says the work is expected to be completed by September 2027. The published comparison did not gain a new number.
